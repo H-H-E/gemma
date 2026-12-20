@@ -1,0 +1,10 @@
+/work/
+/logs/
+/corpus/
+/results/*.f64
+/results/confirm/*.f64
+*.partial
+*.layout
+*.npz
+
+/results/**/*.f64

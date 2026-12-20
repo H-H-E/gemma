@@ -1,0 +1,49 @@
+category	id	text
+general	g01	When the ferry reached Port Townsend, the last passenger hurried back upstairs to collect a forgotten sketchbook.
+general	g02	A librarian in Cardiff found the missing chapter folded inside a railway timetable from 1937.
+general	g03	On warm evenings, the fruit sellers near Lake Victoria cover their mangoes with damp cotton cloths.
+general	g04	The orchestra postponed its Edinburgh concert after a burst pipe flooded the room beneath the stage.
+general	g05	Before dawn, the crew unloaded six wooden crates at the southern end of Wellington Harbour.
+general	g06	We stopped in Tucson for coffee and left with a map of the nearby desert trails.
+general	g07	By midwinter, the repaired clock above the entrance to Union Station had fallen nine minutes behind.
+general	g08	A newly arrived parcel from Rotterdam contained three identical keys and a handwritten list of addresses.
+general	g09	Several families along the Mississippi River still mark the height of past floods on their garage walls.
+general	g10	The invitation promised a sunrise walk through Kyoto, but the guide had accidentally printed the sunset time.
+general	g11	A gallery in Cape Town borrowed the charcoal drawings for an exhibition about ordinary working lives.
+general	g12	At the Oslo market, a potter was trading chipped bowls for bags of freshly ground coffee.
+code	c01	After the package upgrade, our build script still pointed to the Python interpreter inside the old virtual environment.
+code	c02	The CSV reader treated a comma inside a quoted street address as the beginning of a new column.
+code	c03	The browser sent an OPTIONS request before uploading the image to the storage service on another domain.
+code	c04	We traced the unexpected cache misses to a trailing slash that appeared only in the staging URLs.
+code	c05	The process writes a temporary file first, then calls os.replace to publish the completed index.
+code	c06	When the SQL query returned duplicate invoices, we checked whether each customer had several active billing addresses.
+code	c07	The expression items[::-1] returns a reversed copy of a Python list and leaves the original list untouched.
+code	c08	The application stores timestamps in UTC and converts them to local time when drawing the calendar.
+code	c09	A failed assertion in test_empty_queue exposed an off-by-one error in the circular buffer implementation.
+code	c10	To reproduce the bug, disable Wi-Fi halfway through the download and reconnect after the progress bar disappears.
+code	c11	The JSON response contained a null entry where the mobile client expected an array of invoice numbers.
+code	c12	After trying three different USB cables, we noticed that the device was waiting for a firmware update.
+names	n01	The station manager promised Réka Szőke that the missing suitcase would arrive on the afternoon train.
+names	n02	The scarf hanging behind the counter belongs to Małgorzata Żak, who left it there yesterday.
+names	n03	The program credited Şule Gökçe for the costumes and listed two volunteers who repaired the curtains.
+names	n04	We saved a copy of the seating plan for Anaïs Clément before making any further changes.
+names	n05	The sign painter asked whether Nguyễn Bảo Trâm wanted the family name in slightly larger letters.
+names	n06	The ceramic jar on the lowest shelf carries a tiny signature from Guðrún Þórsdóttir beneath its handle.
+names	n07	The parcel for ريم خليل arrived with a handwritten warning to keep the glass bottles upright.
+names	n08	The conference badge for 陳曉月 was printed twice because the first copy had a smudge.
+names	n09	The field guide identifies 佐藤葵 as the illustrator of the four moths on the opposite page.
+names	n10	The only spare camera was reserved for 이서현 until the end of the morning session.
+names	n11	When the loudspeaker failed, the referee asked Дарья Соколова to announce the result from the balcony.
+names	n12	The handwritten postcard from कविता मेहता showed a fishing boat tied to a tree beside the river.
+math	m01	Each carton holds seven jars, so filling four cartons and setting two jars aside requires thirty jars altogether.
+math	m02	If the second train departs twenty minutes later and arrives ten minutes earlier, its journey is shorter by half an hour.
+math	m03	A rectangle has perimeter 34 metres and width 6 metres, which leaves 11 metres for its length.
+math	m04	The volunteer chose one red marble from a bag containing three red marbles and five blue ones.
+math	m05	The ratio of pears to peaches stays constant when the vendor doubles the number of each fruit.
+math	m06	A cabinet has three shelves and its middle shelf is empty, so every shelved book is either above or below it.
+math	m07	With every turn of the handle, the carriage moves 2.5 millimetres closer to the end of the rail.
+math	m08	If every green ticket admits two people, then nine such tickets cover a group of eighteen.
+math	m09	When the same number is added to every observation, the range of the data stays unchanged.
+math	m10	The recipe uses three cups of flour for twelve rolls, so a batch of twenty requires five cups.
+math	m11	The fountain runs for fifteen minutes each hour, which amounts to six hours over an entire day.
+math	m12	A row of eleven equally spaced fence posts leaves ten gaps between the first post and the last.

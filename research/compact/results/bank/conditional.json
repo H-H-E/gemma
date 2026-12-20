@@ -1,0 +1,13 @@
+{
+  "rows": 9468,
+  "positions": 1839,
+  "exact_target_tokens": true,
+  "top_differences": 0,
+  "max_abs_nll_difference": 0.0,
+  "identical_chat_bytes_and_stops": 17,
+  "guard_bytes": 32768,
+  "package_bytes": 1311293623,
+  "control_prompt": "Antidisestablishmentarianism, electroencephalography and supercalifragilisticexpialidocious.",
+  "rejection_status": 41,
+  "refused_chat": 7
+}

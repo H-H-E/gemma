@@ -1,0 +1,30 @@
+{
+  "tag": "hot16",
+  "status": "pass",
+  "source_sha256": "31d3a3c630d4e71a7416498c42660dd3805066948acaec76a47e1ffac7010132",
+  "source_bytes": 3041378400,
+  "source_slots": 4647450147,
+  "retained_slots": 2445458467,
+  "slots_removed": 2201991680,
+  "file": {
+    "ids": 262144,
+    "distinct_retained": 16384,
+    "rows": 16386,
+    "bytes": 1528557728,
+    "header": 16868384,
+    "sha256": "05844f7f14417b6b6399669e08dfeed6af8be2fe737ab2b214ae93b886cd383f"
+  },
+  "unchanged_metadata": 56,
+  "unchanged_tensors": 600,
+  "unchanged_tensor_bytes": 1410750604,
+  "tied_rows_exact": 262144,
+  "ple_retained_rows_exact": 16384,
+  "ple_row_bytes": 6160,
+  "ple_routes_checked": 262144,
+  "shared_zero_row": 16384,
+  "shared_token_count": 245760,
+  "unreferenced_zero_row": 16385,
+  "ple_bytes_saved": 1513869280,
+  "header_bytes_added": 1048608,
+  "bytes_saved": 1512820672
+}

@@ -1,0 +1,30 @@
+{
+  "tag": "zu_12_0",
+  "status": "pass",
+  "source_sha256": "31d3a3c630d4e71a7416498c42660dd3805066948acaec76a47e1ffac7010132",
+  "source_bytes": 3041378400,
+  "file": {
+    "ids": 262144,
+    "distinct_retained": 31389,
+    "blocks": 1098616,
+    "bytes": 1622024960,
+    "header": 17916960,
+    "sha256": "b0084dc95d1e75f6d3e99e06d2403bfd7f128dfc1fe17ad512010451ceb6c659",
+    "pca": false
+  },
+  "unchanged_metadata": 56,
+  "unchanged_tensors": 600,
+  "unchanged_tensor_bytes": 1410750604,
+  "tied_rows_exact": 262144,
+  "directories_checked": 262144,
+  "depth_histogram": {
+    "0": 230755,
+    "35": 31389
+  },
+  "exact_prefix_blocks": 1098615,
+  "code_blocks": 0,
+  "padding_blocks": 1,
+  "ple_bytes_saved": 1421450624,
+  "header_bytes_added": 2097184,
+  "bytes_saved": 1419353440
+}

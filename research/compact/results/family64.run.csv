@@ -1,0 +1,2 @@
+vocab,load_ms,loss_ms,wall_ms,maxrss_KiB
+65536,239.138,42711.8,58086.3,1521664

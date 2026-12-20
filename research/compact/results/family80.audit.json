@@ -1,0 +1,38 @@
+{
+  "tag": "family80",
+  "status": "pass",
+  "source_sha256": "31d3a3c630d4e71a7416498c42660dd3805066948acaec76a47e1ffac7010132",
+  "source_bytes": 3041378400,
+  "source_slots": 4647450147,
+  "retained_slots": 2755819043,
+  "slots_removed": 1891631104,
+  "file": {
+    "ids": 81920,
+    "merges": 143915,
+    "bytes": 1764026240,
+    "header": 4360992,
+    "sha256": "f2863fb534f176b20f0ebba61475e14946c2b62ebb438eacb682d5a025818b36"
+  },
+  "tables": {
+    "per_layer_token_embd.weight": {
+      "checked_rows": 81920,
+      "row_bytes": 6160,
+      "checked_bytes": 504627200
+    },
+    "token_embd.weight": {
+      "checked_rows": 81920,
+      "row_bytes": 864,
+      "checked_bytes": 70778880
+    }
+  },
+  "non_embedding_tensors": 599,
+  "non_embedding_bytes_exact": 1184258188,
+  "embedding_bytes_saved": 1265893376,
+  "header_bytes_saved": 11458784,
+  "bytes_saved": 1277352160,
+  "unchanged_metadata": 52,
+  "original_merges": 514906,
+  "merges": 143915,
+  "token_bytes_types_scores_exact": true,
+  "all_non_normal_ids_retained": true
+}

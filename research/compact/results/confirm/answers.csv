@@ -1,0 +1,80 @@
+tag,id,category,gold,answer,correct
+base,qg07,general,W,W,1
+base,qg08,general,Mars,Mars,1
+base,qg09,general,bat,bat,1
+base,qg10,general,three,three,1
+base,qg11,general,oak,oak,1
+base,qg12,general,oxygen,oxygen,1
+base,qc07,code,GO,GO,1
+base,qc08,code,12,12,1
+base,qc09,code,False,False,1
+base,qc10,code,red,red,1
+base,qc11,code,5,5,1
+base,qc12,code,PDF,PDF,1
+base,qn07,names,Ṣadé,Ṣadé,1
+base,qn08,names,Đức,[Owner's Name],0
+base,qn09,names,Siân,[Actor's Name],0
+base,qn10,names,سُهى,سُهى,1
+base,qn11,names,한결,한결,1
+base,qn12,names,杜蕊,杜蕊,1
+base,qm07,math,36,"To find the least positive integer divisible by both 9 and 12,",0
+base,qm08,math,27,27,1
+base,qm09,math,45,36,0
+base,qm10,math,14,"Let the positive integer be $x$.
+According to the problem statement, when",0
+base,qm11,math,32,16,0
+base,qm12,math,29,29,1
+pm_64_0,qg07,general,W,W,1
+pm_64_0,qg08,general,Mars,Saturn,0
+pm_64_0,qg09,general,bat,bat,1
+pm_64_0,qg10,general,three,three,1
+pm_64_0,qg11,general,oak,oak,1
+pm_64_0,qg12,general,oxygen,oxygen,1
+pm_64_0,qc07,code,GO,GO,1
+pm_64_0,qc08,code,12,12,1
+pm_64_0,qc09,code,False,False,1
+pm_64_0,qc10,code,red,red,1
+pm_64_0,qc11,code,5,5,1
+pm_64_0,qc12,code,PDF,PDF,1
+pm_64_0,qn07,names,Ṣadé,Ṣadé,1
+pm_64_0,qn08,names,Đức,Dức,0
+pm_64_0,qn09,names,Siân,[Actor's Name],0
+pm_64_0,qn10,names,سُهى,سُهى,1
+pm_64_0,qn11,names,한결,한결,1
+pm_64_0,qn12,names,杜蕊,杜蕊,1
+pm_64_0,qm07,math,36,The problem asks for the least positive integer divisible by both 9 and 1,0
+pm_64_0,qm08,math,27,27,1
+pm_64_0,qm09,math,45,36,0
+pm_64_0,qm10,math,14,"Let the positive integer be $x$.
+
+The problem states that when the integer",0
+pm_64_0,qm11,math,32,16,0
+pm_64_0,qm12,math,29,29,1
+pu_12_0,qg07,general,W,W,1
+pu_12_0,qg08,general,Mars,Saturn,0
+pu_12_0,qg09,general,bat,bat,1
+pu_12_0,qg10,general,three,"The word ""banana"" has three syllables in standard pronunciation: **ba-na",0
+pu_12_0,qg11,general,oak,oak,1
+pu_12_0,qg12,general,oxygen,oxygen,1
+pu_12_0,qc07,code,GO,GO,1
+pu_12_0,qc08,code,12,12,1
+pu_12_0,qc09,code,False,False,1
+pu_12_0,qc10,code,red,red,1
+pu_12_0,qc11,code,5,5,1
+pu_12_0,qc12,code,PDF,PDF,1
+pu_12_0,qn07,names,Ṣadé,Ṣadé,1
+pu_12_0,qn08,names,Đức,Dức,0
+pu_12_0,qn09,names,Siân,[Actor's Name],0
+pu_12_0,qn10,names,سُهى,سُهى,1
+pu_12_0,qn11,names,한결,한결,1
+pu_12_0,qn12,names,杜蕊,杜蕊,1
+pu_12_0,qm07,math,36,"To find the least positive integer divisible by both 9 and 12,",0
+pu_12_0,qm08,math,27,27,1
+pu_12_0,qm09,math,45,"Here's how to calculate the new price:
+
+1. **Calculate the",0
+pu_12_0,qm10,math,14,"Let $x$ be the positive integer we are looking for.
+
+The problem",0
+pu_12_0,qm11,math,32,16,0
+pu_12_0,qm12,math,29,29,1

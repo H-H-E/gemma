@@ -1,5 +1,7 @@
 # Reconstructing the experiments
 
+For the new English study, see [the runnable compact model experiments](compact/README.md). The reconstruction notes below apply to the earlier pilot only.
+
 This directory is a source reconstruction of the latest pilot from the recorded experiment settings. The original machine disconnected before the working directory could be uploaded. The numerical results in [results](../results/) were obtained on the original implementation. These replacement sources are provided for review and reproduction and have not been compiled or run end to end. The size and recorded-reply checks need no model. The standalone source can be run against an original GGUF to generate a separate baseline.
 
 ## Inputs

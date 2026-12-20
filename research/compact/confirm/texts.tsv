@@ -1,0 +1,49 @@
+category	id	text
+general	g13	Drizzle softened the chalk outline of a peregrine falcon on the pavement outside the taxidermist’s workshop.
+general	g14	The apothecary kept a sprig of meadowsweet between the brittle leaves of an obsolete pharmacopoeia.
+general	g15	Even the taciturn groundskeeper chuckled when a wayward hedgehog interrupted the croquet final on the village green.
+general	g16	An unusually high spring tide left a necklace of bladderwrack across the threshold of our boathouse.
+general	g17	By the time the farrier arrived, the skittish filly had already slipped out of her halter.
+general	g18	Under raking light, the conservator could just discern an earlier inscription beneath the gilding on the reliquary.
+general	g19	The beekeeper blamed an unseasonable cold snap for the paucity of blossoms in the quince orchard.
+general	g20	Our neighbour fashioned a makeshift weathervane from a bent teaspoon and the lid of a biscuit tin.
+general	g21	A faint smell of turpentine lingered in the stairwell long after the last tenant vacated the garret.
+general	g22	Several mischievous jackdaws had stashed bright scraps of tinfoil in the belfry above the vestry.
+general	g23	The auctioneer paused midbid to ask whether the mahogany escritoire came with its original brass escutcheon.
+general	g24	Through a chink in the windbreak we watched a murmuration of starlings wheel above the estuary.
+code	c13	The image loader falls back to a chequerboard pattern whenever textureAtlas.resolveTile returns an invalid sprite reference.
+code	c14	Our nightly export writes the oldest unread sequence number to checkpoint_v7.tmp before rotating the application logs.
+code	c15	The stylesheet applies a thinner border to the active tab whenever the prefers-contrast media feature requests less contrast.
+code	c16	A missing call to drain_pending_frames() left the last few milliseconds of audio stranded in the encoder.
+code	c17	The debugger displayed a negative offset because the logging macro printed a uint32_t value as a signed integer.
+code	c18	We pinned the viewport height to 100dvh after the bottom toolbar covered part of the checkout button.
+code	c19	The compiler issued a warning when a local variable named rowStrideBytes shadowed a field in the outer scope.
+code	c20	The scheduler reads MAX_BATCH_MS from the environment before starting the first worker in the pool.
+code	c21	A mismatch between the two clients surfaced only when the server returned the field is_archived as a string.
+code	c22	To reduce flicker, the renderer defers its next redraw until the browser invokes the requestAnimationFrame callback.
+code	c23	The integration fixture placed a literal backslash immediately before the closing quotation mark in draft_09.toml.
+code	c24	The migration renamed the column acct_ref to account_reference without updating the view used by the reporting dashboard.
+names	n13	The carpenter cut a narrower handrail so that Łucja Wójcik could reach the latch from the landing.
+names	n14	Our host introduced Þórir Ásgeirsson as the only contestant who had built his own rowing shell.
+names	n15	The night porter recognised the initials of Đặng Thị Huyền on the inside of the umbrella handle.
+names	n16	A handwritten correction restored the second surname of Iñaki Muñoz Etxeberria to the festival programme.
+names	n17	At the rehearsal, Bożena Dąbrowska moved the lectern a few inches to the left of the spotlight.
+names	n18	The architects asked their assistant to send a replacement badge bearing the full name Eliška Novotná.
+names	n19	The first person to spot the stranded seal was ნინო ბერიძე, who had been counting shorebirds nearby.
+names	n20	For the last scene, ሰላም ተስፋዬ borrowed a scarlet shawl from the wardrobe department across the courtyard.
+names	n21	The old field notebook records a conversation with มะลิ ใจดี about planting rice after a prolonged drought.
+names	n22	The judges presented the engraved compass to মেঘলা বসু for completing the route without any outside help.
+names	n23	The baker set aside an extra loaf for Անի Կարապետյան before closing the shop for the holiday.
+names	n24	The technician left a note for יעל מזרחי explaining how to adjust the focus on the microscope.
+math	m13	A discount of one fifth followed by a surcharge of one quarter restores the original price exactly.
+math	m14	The median of five distinct measurements stays put if only the largest measurement increases by two units.
+math	m15	After three successive halvings, a nonzero sample retains exactly one eighth of its initial mass.
+math	m16	Two independent fair coin tosses give exactly one head in two of the four equally likely outcomes.
+math	m17	A regular hexagon inscribed in a circle has six sides, each as long as the radius.
+math	m18	When a clock shows half past two, its hour and minute hands form a smaller angle of 105 degrees.
+math	m19	A cyclist covering the same distance in three quarters of the time increases average speed by one third.
+math	m20	The sum of any three consecutive integers is exactly three times the middle integer, even for negative values.
+math	m21	The diagonal of a square with side length five is five times the square root of two.
+math	m22	A drum holding 2.4 litres of paint can fill exactly sixteen sample pots of 150 millilitres each.
+math	m23	If six teams each play every other team exactly once, the tournament requires fifteen matches in total.
+math	m24	A map scale of one to fifty thousand makes a distance of two centimetres represent one kilometre.

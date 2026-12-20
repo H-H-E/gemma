@@ -1,0 +1,9 @@
+{
+  "conditions": "In-sample replay after adding missing chat rows. No generalization inference.",
+  "original_rows": 9468,
+  "exact_rows": 9475,
+  "package_bytes": 1311330583,
+  "identical_loss_log": true,
+  "identical_chat_bytes_and_stops": 24,
+  "refused_chat": 0
+}

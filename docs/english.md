@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [All eight policies](../results/english.csv) · [Storage](storage.md)
 
+The [follow-up study](compact.md) tests real generation with rebuilt tokenizers and a separate method that keeps every token. This page records the earlier storage-only experiment.
+
 ## 712 MB less, with a coverage problem
 
 We physically packed **1,870,060,794 bytes**, a 27.57% saving against E2M and 38.51% against the original GGUF. The byte readback passed. Generation from this prototype was not verified. It is a storage result only.

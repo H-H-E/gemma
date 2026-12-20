@@ -23,7 +23,7 @@ The original release packages were built as standalone ZIPs. The reports and the
 | Compare archived report payloads to the extracted tables | Python 3 and this checkout |
 | Repeat the intervention on the original GGUF | Pinned upstream llama.cpp, compiler, NumPy, public PUD inputs and the specified checkpoint |
 | Repeat on the same E2M or export E2EN | The built Gemma-E2B-Stack workspace and pinned original GGUF |
-| Run the restricted English checkpoint | Unverified reader. The published packer only verifies storage |
+| Run the earlier E2EN prototype | Storage verification only. The new [English study](compact.md) has a separate tested reader |
 
 The last archive is the main dependency for exact mapped-model work. It includes build instructions, the model patch, frozen calibration arrays and the custom reader. The standalone reports preserve the historical outputs for review without that runtime.
 

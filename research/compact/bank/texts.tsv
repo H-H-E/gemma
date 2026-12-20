@@ -1,0 +1,49 @@
+category	id	text
+general	g25	The class compared two accounts of the eclipse and circled the details that both eyewitnesses remembered.
+general	g26	A prism separates white light into colours because the glass bends different wavelengths by different amounts.
+general	g27	To infer how the narrator feels, look at the verbs she uses when describing the empty playground.
+general	g28	When moist air cools sufficiently, water vapour can condense into tiny droplets on a cold window.
+general	g29	A footnote at the bottom of the page explained why the translator kept the original nickname.
+general	g30	Instead of copying the whole paragraph, underline the phrase that best supports your prediction about the ending.
+general	g31	The rocks beneath our feet once formed part of a seabed, as the embedded shells suggest.
+general	g32	Use the index to locate a page about pollination, then check the caption beneath the diagram.
+general	g33	The light from a distant star can take thousands of years to reach a telescope on Earth.
+general	g34	To hear the difference between a question and a statement, read the final line of dialogue aloud.
+general	g35	An echo reaches your ears after the original sound because the reflected wave travels a longer path.
+general	g36	The illustrator drew the same alley from two viewpoints to show how much the kitten could see.
+names	n25	Before presenting her book review, Rūta Žilinskaitė marked the passage that hinted at the unexpected ending.
+names	n26	The sketch by Bjørn Eikrem shows where the glacier left a ridge of gravel across the valley.
+names	n27	The spelling tutor asked Trần Dũng to read each unfamiliar adjective aloud before writing it from memory.
+names	n28	For her geography project, İdil Özkan traced the course of a winding tributary on transparent paper.
+names	n29	In the illustrated glossary, Eglė Šimkutė used a dandelion seed to demonstrate how wind disperses seeds.
+names	n30	The student editor credited João Peixoto with finding the missing stanza in an older edition of the poem.
+names	n31	At the science fair, 정다은 demonstrated how a narrow beam of light passes through a pinhole.
+names	n32	The reading journal kept by ლია მაისურაძე includes short summaries of each chapter and a character map.
+names	n33	For a lesson on time zones, دانش علی placed coloured stickers on a globe to mark four cities.
+names	n34	The teacher invited மாலதி to draw a food chain linking the grasshopper to its predators.
+names	n35	The map that 周静怡 drew for the class includes a legend for the symbols along the coastline.
+names	n36	During the listening exercise, Μαρίνα Λάμπρου wrote down every adjective that described the sound of thunder.
+code	c25	Ask your partner to predict which branch runs when the variable livesRemaining drops below one.
+code	c26	In our turtle graphics exercise, the function draw_spiral changes the pen colour after every complete revolution.
+code	c27	The robot turned too soon because its program measured travelTime in milliseconds while our worksheet used seconds.
+code	c28	Trace the value of running_total on paper after each pass through the loop that adds quiz scores.
+code	c29	The class built a tiny dictionary that maps each planet to the number of moons in our sample data.
+code	c30	Before pressing the green flag, check that the sprite starts at the coordinates specified on the activity sheet.
+code	c31	The example file weather_readings.csv has a header row followed by one temperature measurement for each day.
+code	c32	We put a breakpoint inside updateScore() so that the class could watch the counter change between rounds.
+code	c33	The label for the answer field needs a matching identifier so screen readers can announce its purpose.
+code	c34	In the music project, reducing the value of beat_delay makes the sequence of notes play faster.
+code	c35	The classroom simulator uses an array called seatGrid to represent the rows and columns of desks.
+code	c36	The lesson ends with a test that checks whether removing a book also updates the catalogue display.
+math	m25	To add two fractions with different denominators, first rewrite both using a common denominator.
+math	m26	If the thermometer rises from minus four degrees to plus three degrees, the increase is seven degrees.
+math	m27	A triangle with two equal angles also has two equal sides opposite those angles.
+math	m28	For each point on the graph, swapping its coordinates reflects it across the line y = x.
+math	m29	A box contains only pens and pencils, with twice as many pens as pencils, so pens make up two thirds of the contents.
+math	m30	The product of two negative numbers is positive, which helps explain the last entry in our multiplication table.
+math	m31	A decimal point separates the ones place from the tenths place in the number written on the board.
+math	m32	Converting five eighths to a decimal gives 0.625, slightly more than six tenths on the number line.
+math	m33	The difference between the squares of consecutive positive integers is always an odd number.
+math	m34	A sector that takes up one quarter of a circle has a central angle of ninety degrees.
+math	m35	When simplifying a ratio, divide both terms by the same positive factor to preserve the comparison.
+math	m36	Draw either diagonal of a square to divide it into a pair of congruent right triangles.

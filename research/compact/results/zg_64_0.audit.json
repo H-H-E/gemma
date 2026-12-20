@@ -1,0 +1,30 @@
+{
+  "tag": "zg_64_0",
+  "status": "pass",
+  "source_sha256": "31d3a3c630d4e71a7416498c42660dd3805066948acaec76a47e1ffac7010132",
+  "source_bytes": 3041378400,
+  "file": {
+    "ids": 262144,
+    "distinct_retained": 65536,
+    "blocks": 2293760,
+    "bytes": 1832370304,
+    "header": 17916960,
+    "sha256": "6155b72b8e6395cced24fed4d2d06a267e67f8007f3e81ba1f9465c7098619db",
+    "pca": false
+  },
+  "unchanged_metadata": 56,
+  "unchanged_tensors": 600,
+  "unchanged_tensor_bytes": 1410750604,
+  "tied_rows_exact": 262144,
+  "directories_checked": 262144,
+  "depth_histogram": {
+    "0": 196608,
+    "35": 65536
+  },
+  "exact_prefix_blocks": 2293760,
+  "code_blocks": 0,
+  "padding_blocks": 0,
+  "ple_bytes_saved": 1211105280,
+  "header_bytes_added": 2097184,
+  "bytes_saved": 1209008096
+}

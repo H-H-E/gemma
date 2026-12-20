@@ -1,0 +1,25 @@
+category	id	prompt
+general	qg13	What is the one-word English term for the process by which a liquid turns into a solid as it cools? Give a single lowercase word starting with f.
+general	qg14	In the sentence 'The sleepy dog yawned', which word is the verb? Copy that single lowercase word only.
+general	qg15	Which organ pumps blood around the human body? Give one lowercase English word only.
+general	qg16	The tortoise crossed the finish line before the hare. Which animal finished later? Write just one lowercase word.
+general	qg17	What is the English name for the force that pulls an apple toward Earth? Answer with one lowercase word only.
+general	qg18	What is the past tense of the English verb teach? Return just the single lowercase word.
+names	qn13	The reading group chose Jūratė as its note taker. Copy the note taker's name only, with both diacritics.
+names	qn14	The poem was read by Lærke. Copy just the reader's name exactly, including the joined letter.
+names	qn15	The science worksheet credits 顾欣 for the diagram. Copy only the illustrator's name without changing scripts.
+names	qn16	The student leading the warmup is नील. Copy the leader's name alone, preserving its original script.
+names	qn17	On the quiz roster, عُمَر is the team captain. Copy only the captain's name, including all vowel marks.
+names	qn18	The geometry notebook belongs to ვაჟა. Copy just the owner's name in the same alphabet.
+code	qc13	In Python, which three-letter keyword introduces a regular function definition? Give just the single lowercase word.
+code	qc14	Which HTML tag name creates a hyperlink when supplied with an href attribute? Give just the single lowercase letter without angle brackets.
+code	qc15	In Python, what does round(18.7) return? Give the number only.
+code	qc16	In Python, what word results from 'rain' + 'bow'? Reply with that single word alone, without quotes.
+code	qc17	In CSS, which property sets the foreground text colour of an element? Give only the single lowercase property name.
+code	qc18	What decimal integer does the Python expression int('1101', 2) return? Reply with that single number only.
+math	qm13	What is the third angle of a triangle in degrees if the other two angles are 35 and 65 degrees? Give a single number only.
+math	qm14	What is the next term in the arithmetic sequence 6, 11, 16, 21? Give only one number.
+math	qm15	How many minutes are in one hour and seventeen minutes? Respond with one number only.
+math	qm16	What is the greatest common divisor of 56 and 84? Give a single number only.
+math	qm17	A class has 40 pupils and three fifths of them walk to school. How many pupils walk to school? Reply with a single number only.
+math	qm18	Write 4.6 times ten squared as an ordinary whole number. Give that single number only.

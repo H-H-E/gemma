@@ -1,0 +1,25 @@
+category	id	gold	prompt
+general	qg01	otter	Which animal comes first alphabetically, zebra or otter? Give just the lowercase animal name.
+general	qg02	April	Which month follows March? Answer with only the full English month name.
+general	qg03	blue	The blue mug is full and the green mug is empty. Give only the lowercase color of the full mug.
+general	qg04	pages	What is the plural of the English noun page? Give just the lowercase word.
+general	qg05	south	If you face north and turn exactly 180 degrees, which way are you facing? Write one lowercase compass direction.
+general	qg06	violin	Which word is a musical instrument, violin or brick? Reply only with that lowercase word.
+code	qc01	4	In Python, what does len([3, 1, 3, 1]) return? Answer with a single digit.
+code	qc02	7	In Python, what is [5, 7, 9][1]? Give only the digit.
+code	qc03	0	What integer does Python's len([]) return? Give only the digit.
+code	qc04	3	In Python, what is the result of 17 % 7? Answer with a single digit.
+code	qc05	8	In Python, what does 2 ** 3 evaluate to? Give only the digit.
+code	qc06	6	In Python, what is the value of sum(range(4))? Give only the digit.
+names	qn01	Elowen	The brass tag reads Elowen. Copy just the name exactly, with no punctuation.
+names	qn02	Noémie	From the parcel label [Noémie] copy only the name, preserving the accent.
+names	qn03	Zdeněk	The guest signed as Zdeněk. Repeat only the given name exactly as written.
+names	qn04	林雪	The winner is listed as 林雪. Copy just the original name, without transliteration.
+names	qn05	حلا	The envelope says حلا. Output only the name in the same script.
+names	qn06	若葉	The artist signed the print 若葉. Copy only those two characters.
+math	qm01	23	A crate held 31 plums. Eight were sold. How many remain? Reply with digits only.
+math	qm02	42	There are seven tables with six chairs each. How many chairs in total? Answer with digits only.
+math	qm03	15	A 60 cm ribbon is cut into four equal pieces. How many centimetres long is one piece? Give digits only.
+math	qm04	18	A ticket costs 25 dollars before a discount of 7 dollars. What is the price in dollars after the discount? Reply with digits only.
+math	qm05	11	What integer lies exactly halfway between 8 and 14? Give only the digits.
+math	qm06	20	An empty bus takes on 13 passengers, loses 2, then takes on 9. How many passengers are aboard now? Give digits only.

@@ -1,0 +1,30 @@
+{
+  "tag": "z_16_4",
+  "status": "pass",
+  "source_sha256": "31d3a3c630d4e71a7416498c42660dd3805066948acaec76a47e1ffac7010132",
+  "source_bytes": 3041378400,
+  "file": {
+    "ids": 262144,
+    "distinct_retained": 16384,
+    "blocks": 1556480,
+    "bytes": 1702609024,
+    "header": 17916960,
+    "sha256": "061c9a4ea54e2206809252801eb5f42a57e5834cd3e5c3b90c552dd5f44482e5",
+    "pca": false
+  },
+  "unchanged_metadata": 56,
+  "unchanged_tensors": 600,
+  "unchanged_tensor_bytes": 1410750604,
+  "tied_rows_exact": 262144,
+  "directories_checked": 262144,
+  "depth_histogram": {
+    "4": 245760,
+    "35": 16384
+  },
+  "exact_prefix_blocks": 1556480,
+  "code_blocks": 0,
+  "padding_blocks": 0,
+  "ple_bytes_saved": 1340866560,
+  "header_bytes_added": 2097184,
+  "bytes_saved": 1338769376
+}

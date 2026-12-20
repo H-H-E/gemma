@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="525" viewBox="0 0 1100 525" role="img"><title>Initial English screening at fixed bit width</title>
+<rect width="1100" height="525" rx="15" fill="#f7f9f8"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#15383b">
+<text x="38" y="45" font-size="26" fill="#15383b" font-weight="700" text-anchor="start">Pruning the extra input table was less damaging</text>
+<text x="38" y="78" font-size="18" fill="#506b6c" font-weight="400" text-anchor="start">Change in bits per byte relative to the original, 88 screening passages. Lower is better.</text>
+<path d="M100.0 140 L100.0 427" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="100.0" y="455" font-size="15" fill="#526666" font-weight="400" text-anchor="middle">1.50</text>
+<path d="M213.1250000000001 140 L213.1250000000001 427" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="213.1250000000001" y="455" font-size="15" fill="#526666" font-weight="400" text-anchor="middle">1.55</text>
+<path d="M326.2500000000002 140 L326.2500000000002 427" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="326.2500000000002" y="455" font-size="15" fill="#526666" font-weight="400" text-anchor="middle">1.60</text>
+<path d="M439.3749999999998 140 L439.3749999999998 427" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="439.3749999999998" y="455" font-size="15" fill="#526666" font-weight="400" text-anchor="middle">1.65</text>
+<path d="M552.4999999999999 140 L552.4999999999999 427" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="552.4999999999999" y="455" font-size="15" fill="#526666" font-weight="400" text-anchor="middle">1.70</text>
+<path d="M665.625 140 L665.625 427" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="665.625" y="455" font-size="15" fill="#526666" font-weight="400" text-anchor="middle">1.75</text>
+<path d="M778.7500000000001 140 L778.7500000000001 427" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="778.7500000000001" y="455" font-size="15" fill="#526666" font-weight="400" text-anchor="middle">1.80</text>
+<path d="M891.8750000000001 140 L891.8750000000001 427" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="891.8750000000001" y="455" font-size="15" fill="#526666" font-weight="400" text-anchor="middle">1.85</text>
+<path d="M1004.9999999999998 140 L1004.9999999999998 427" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="1004.9999999999998" y="455" font-size="15" fill="#526666" font-weight="400" text-anchor="middle">1.90</text>
+<path d="M100 427.0 L1005 427.0" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="80" y="433.0" font-size="16" fill="#526666" font-weight="400" text-anchor="end">0%</text>
+<path d="M100 385.4 L1005 385.4" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="80" y="391.4" font-size="16" fill="#526666" font-weight="400" text-anchor="end">2%</text>
+<path d="M100 343.8 L1005 343.8" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="80" y="349.8" font-size="16" fill="#526666" font-weight="400" text-anchor="end">4%</text>
+<path d="M100 302.2 L1005 302.2" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="80" y="308.2" font-size="16" fill="#526666" font-weight="400" text-anchor="end">6%</text>
+<path d="M100 260.6 L1005 260.6" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="80" y="266.6" font-size="16" fill="#526666" font-weight="400" text-anchor="end">8%</text>
+<path d="M100 219.0 L1005 219.0" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="80" y="225.0" font-size="16" fill="#526666" font-weight="400" text-anchor="end">10%</text>
+<path d="M100 177.39999999999998 L1005 177.39999999999998" stroke="#d3dfdd" fill="none" stroke-width="1"/>
+<text x="80" y="183.39999999999998" font-size="16" fill="#526666" font-weight="400" text-anchor="end">12%</text>
+<path d="M100 406.2 L1005 406.2" stroke="#728c87" fill="none" stroke-width="1.4"/>
+<text x="552" y="495" font-size="18" fill="#15383b" font-weight="400" text-anchor="middle">GGUF size before lossless packing (GB)</text>
+<path d="M55 112 L88 112" stroke="#ae482c" fill="none" stroke-width="4"/>
+<text x="100" y="118" font-size="17" fill="#ae482c" font-weight="600" text-anchor="start">Vocabulary cut</text>
+<circle cx="434.45542" cy="221.92905600000003" r="6" fill="#ae482c" stroke="white" stroke-width="1.5"/>
+<path d="M434.45542 221.92905600000003 L697.3593679999999 313.032432" stroke="#ae482c" fill="none" stroke-width="3"/>
+<circle cx="697.3593679999999" cy="313.032432" r="6" fill="#ae482c" stroke="white" stroke-width="1.5"/>
+<path d="M697.3593679999999 313.032432 L960.30205 360.418368" stroke="#ae482c" fill="none" stroke-width="3"/>
+<circle cx="960.30205" cy="360.418368" r="6" fill="#ae482c" stroke="white" stroke-width="1.5"/>
+<path d="M298 112 L331 112" stroke="#725492" fill="none" stroke-width="4"/>
+<text x="343" y="118" font-size="17" fill="#725492" font-weight="600" text-anchor="start">Zero fallback</text>
+<circle cx="164.6118596" cy="292.48598400000003" r="6" fill="#725492" stroke="white" stroke-width="1.5"/>
+<path d="M164.6118596 292.48598400000003 L392.9556675999998 365.253952" stroke="#725492" fill="none" stroke-width="3"/>
+<circle cx="392.9556675999998" cy="365.253952" r="6" fill="#725492" stroke="white" stroke-width="1.5"/>
+<path d="M392.9556675999998 365.253952 L849.6432835999999 405.000672" stroke="#725492" fill="none" stroke-width="3"/>
+<circle cx="849.6432835999999" cy="405.000672" r="6" fill="#725492" stroke="white" stroke-width="1.5"/>
+<path d="M525 112 L558 112" stroke="#167c89" fill="none" stroke-width="4"/>
+<text x="570" y="118" font-size="17" fill="#167c89" font-weight="600" text-anchor="start">PCA fallback</text>
+<circle cx="268.3999383999999" cy="418.548128" r="6" fill="#167c89" stroke="white" stroke-width="1.5"/>
+<path d="M268.3999383999999 418.548128 L490.21963759999994 419.87433599999997" stroke="#167c89" fill="none" stroke-width="3"/>
+<circle cx="490.21963759999994" cy="419.87433599999997" r="6" fill="#167c89" stroke="white" stroke-width="1.5"/>
+<path d="M760 112 L793 112" stroke="#006447" fill="none" stroke-width="4"/>
+<text x="805" y="118" font-size="17" fill="#006447" font-weight="600" text-anchor="start">PCA + Unicode</text>
+<circle cx="416.18947919999994" cy="412.782576" r="6" fill="#006447" stroke="white" stroke-width="1.5"/>
+<path d="M416.18947919999994 412.782576 L471.54963240000006 420.706544" stroke="#006447" fill="none" stroke-width="3"/>
+<circle cx="471.54963240000006" cy="420.706544" r="6" fill="#006447" stroke="white" stroke-width="1.5"/>
+<text x="1000" y="397.2" font-size="15" fill="#466866" font-weight="400" text-anchor="end">1% pooled limit</text>
+</g></svg>

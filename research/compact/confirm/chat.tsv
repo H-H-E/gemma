@@ -1,0 +1,25 @@
+category	id	gold	prompt
+general	qg07	W	What is the chemical symbol for tungsten? Give only the symbol with correct capitalization.
+general	qg08	Mars	Which planet in our solar system has the moons Phobos and Deimos? Give only the planet's English name.
+general	qg09	bat	Which is a mammal, a bat or a swift? Answer with only the lowercase animal name.
+general	qg10	three	How many syllables does the English word banana have in standard pronunciation? Spell out the number in lowercase.
+general	qg11	oak	An acorn is the fruit of what type of tree? Give just the three-letter lowercase English word.
+general	qg12	oxygen	Which element has atomic number 8? Reply with its full lowercase English name only.
+code	qc07	GO	In Python, what string does 'go'.upper() produce? Output its contents only, without quotes.
+code	qc08	12	In Python 3, what is 101 // 8? Reply with only the integer.
+code	qc09	False	In Python, what Boolean does 2 < 5 < 4 produce? Give only the Python Boolean literal.
+code	qc10	red	In Python, what does {'ink': 'red'}.get('ink', 'tan') return? Give only the string contents, without quotes.
+code	qc11	5	In JavaScript, what number does Math.floor(5.99) return? Give just the digit.
+code	qc12	PDF	In Python, what is the last element of 'scan.final.PDF'.split('.')? Give only the exact text without quotes.
+names	qn07	Ṣadé	The name after the asterisk is *Ṣadé. Return the name alone, preserving both diacritics.
+names	qn08	Đức	A bicycle was registered to Đức in June. Print only the owner's name with its original spelling.
+names	qn09	Siân	The cast list puts Siân beside the role of the baker. Give only the actor's name exactly as printed.
+names	qn10	سُهى	The first entry in the register is سُهى. Reproduce only that name, including its vowel mark.
+names	qn11	한결	On the scoreboard, 한결 placed second. Write only the runner-up's name in its original script.
+names	qn12	杜蕊	The footnote credits 杜蕊 with the design. Return just the designer's two characters in the same order.
+math	qm07	36	What is the least positive integer divisible by both 9 and 12? Give digits only.
+math	qm08	27	A cube has edges of length 3 cm. What is its volume in cubic centimetres? Reply with digits only.
+math	qm09	45	A store raised a 36 dollar price by 25 percent. How many dollars is the new price? Return digits only.
+math	qm10	14	Find the positive integer that gives 51 when multiplied by 4 and then reduced by 5. Give digits only.
+math	qm11	32	A culture starts with two cells and doubles four times. How many cells are present at the end? Answer in digits only.
+math	qm12	29	What is the smallest prime number strictly greater than 24? Output only its digits.

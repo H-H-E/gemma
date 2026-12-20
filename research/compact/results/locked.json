@@ -1,0 +1,28 @@
+{
+  "tag": "pu_12_0",
+  "recipe_sha256": "6478d8b00a44900a6c8d33711723b0a03d482854e9e0ce297b65770eaec5304d",
+  "candidates": [
+    "base",
+    "family64",
+    "family80",
+    "family96",
+    "freq80",
+    "hot16",
+    "hot32",
+    "hot64",
+    "p_16_0",
+    "p_32_0",
+    "pm_32_0",
+    "pm_48_0",
+    "pu_12_0",
+    "pu_8_0",
+    "z_16_4",
+    "zg_64_0"
+  ],
+  "passes": [
+    "pm_32_0",
+    "pm_48_0",
+    "pu_12_0"
+  ],
+  "selection": "Minimum GGUF bytes among initial screen passes"
+}

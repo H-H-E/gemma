@@ -1,0 +1,93 @@
+{
+  "tag": "pm_64_0",
+  "suite": "confirm",
+  "source_sha256": {
+    "texts.tsv": "59707543374e621713c825a1212cb2ed24532f4c73fb3eda2486e231c24e9438",
+    "chat.tsv": "4099fb5273f5ae3db6653db4f2395cb22e5bb5d22b90eb99e200eb699117e1ac",
+    "test.conllu": "8c23ea47522ca67cca7d1783e536aaa11e01a4b28465b9c40b7d222bf64863d2"
+  },
+  "exposure": {
+    "docs_with_nonexact_targets": 55,
+    "nonexact_targets": 114,
+    "positions": 1899,
+    "unexposed": 1166,
+    "exposed": 733,
+    "top_changes_before": 0,
+    "top_changes_after": 140,
+    "max_abs_nll_drift_before": 0.0
+  },
+  "groups": {
+    "code": {
+      "documents": 12,
+      "bytes": 1352,
+      "positions": 263,
+      "baseline_bpb": 1.8875017701628434,
+      "candidate_bpb": 1.906136631956003,
+      "relative_change": 0.009872765200931137,
+      "changed_top": 18,
+      "pass_loss": true
+    },
+    "general": {
+      "documents": 12,
+      "bytes": 1225,
+      "positions": 260,
+      "baseline_bpb": 1.8574290322727276,
+      "candidate_bpb": 1.864352853572134,
+      "relative_change": 0.0037276370612849326,
+      "changed_top": 23,
+      "pass_loss": true
+    },
+    "math": {
+      "documents": 12,
+      "bytes": 1172,
+      "positions": 233,
+      "baseline_bpb": 1.5210958567492956,
+      "candidate_bpb": 1.529186772906509,
+      "relative_change": 0.0053191362801449414,
+      "changed_top": 9,
+      "pass_loss": true
+    },
+    "names": {
+      "documents": 12,
+      "bytes": 1299,
+      "positions": 265,
+      "baseline_bpb": 2.019947168565273,
+      "candidate_bpb": 2.165767335160991,
+      "relative_change": 0.07219008935728309,
+      "changed_top": 34,
+      "pass_loss": false
+    },
+    "pud": {
+      "documents": 40,
+      "bytes": 4043,
+      "positions": 878,
+      "baseline_bpb": 1.8107930697352443,
+      "candidate_bpb": 1.852681103592781,
+      "relative_change": 0.02313242443746553,
+      "changed_top": 56,
+      "pass_loss": false
+    },
+    "all": {
+      "documents": 88,
+      "bytes": 9091,
+      "positions": 1899,
+      "baseline_bpb": 1.8210235457936763,
+      "candidate_bpb": 1.8652356550518698,
+      "relative_change": 0.0242787136719443,
+      "changed_top": 140,
+      "pass_loss": false
+    }
+  },
+  "chat": {
+    "prompts": 24,
+    "baseline_correct": 18,
+    "candidate_correct": 17,
+    "candidate_finished": 22,
+    "lost": 1,
+    "gained": 0,
+    "changed": 4
+  },
+  "pass_screen": false,
+  "verified": true,
+  "scope": "Recomputed from logged NLL and replies. No new inference or full logit comparison."
+}
