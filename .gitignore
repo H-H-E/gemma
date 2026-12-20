@@ -28,3 +28,11 @@
 *.zip
 *.tar.gz
 *.log.tmp
+# Local pilot outputs
+/research/probe
+/research/run/
+/research/english/tokenize
+/research/english/masks.npz
+/research/english/policies.csv
+/research/english/coverage-rerun.csv
+/archives/

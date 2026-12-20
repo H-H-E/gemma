@@ -17,11 +17,11 @@ The CPU-tested build is **2.582 GB**, down **15.10%** from a 3.041 GB text check
 | Chinese-selective ablation | Chinese perplexity rose 16.60× | Zero bytes saved. Other languages changed too |
 | English vocabulary restriction | Another 711.95 MB saved from E2M | 95 of 1,000 English sentences used at least one omitted token |
 
-All savings use actual byte counts, with 1 MB = 1,000,000 bytes. The last two rows are separate experiments on the same checkpoint. The vocabulary experiment uses the unablated weights.
+The table uses measured file sizes and decimal units. The last two rows are separate experiments on the same checkpoint. The vocabulary experiment uses the unablated weights.
 
 ## What the tests say
 
-**Multilingual.** On the short second evaluation, all 48 greedy replies matched the original. Aggregate conditional perplexity rose 0.247% and accuracy dropped 0.078 percentage points. Some language slices regressed more. The sample is too small to claim no quality loss.
+**Multilingual.** On the short second evaluation, all 48 greedy replies matched the original. Aggregate conditional perplexity rose 0.247% and accuracy dropped 0.078 percentage points. Some language slices regressed more. Only 1,123 of the 114,431 modified token IDs were directly tested in the revision. Broad quality preservation remains unproven.
 
 **Mechanistic interpretability.** We recorded 337,920 feed-forward channels and disabled small groups during inference. In one Chinese question, the model changed its answer for Paris from **巴黎** to **파리**. It still translated four of five words into the requested Chinese form. The intervention affected language choice without reliably removing the ability.
 
@@ -46,9 +46,10 @@ The compact ledger uses only Python's standard library.
 git clone https://github.com/H-H-E/gemma.git
 cd gemma
 python3 tools/check_results.py
+python3 tools/extract_reports.py
 ~~~
 
-The [research directory](research/) contains the reconstructed activation probe and analysis. The [original seven reports](reports/) retain the figures and experimental details from the earlier rounds. Full historical ZIP contents and the mapped runtime are still separate.
+The [research directory](research/) contains the reconstructed activation probe and analysis. The [original seven reports](reports/) retain the figures and experimental details from the earlier rounds. The [archive inventory](docs/archives.md) lists the historical sources and runtime dependencies that remain separate.
 
 Start with [the actual replies](results/chat.csv), [ablation controls](results/neurons.csv) and [the eight vocabulary policies](results/english.csv). See the [research record](docs/research.md) for scope, release history and missing artifacts.
 

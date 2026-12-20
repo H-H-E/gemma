@@ -66,3 +66,9 @@ The spelling requirement matters. The reference used Chinese number words on two
 A six-document empty-mask replay had identical logits. A later control rewrote unchanged activations and checked them bit for bit. Comparing the instrumented reference with the uninstrumented graph found zero differences in 26,738,688 float entries. An independent implementation checked the fitted means, masks, token alignment and primary statistics without rerunning inference. The interval estimates condition on the selected masks. One control seed and twelve PUD topics cannot establish generalization.
 
 **Disk result.** Runtime masks save zero bytes. Each channel contributes 4,608 scalar slots across gate, up and down projections. The 1,024 mask represents 4,718,592 weights, about 2,673,120 gross bytes before coding. It contains zero complete original 32-column down-projection blocks. Physical removal would require a different layout and fresh tests.
+
+## Tokenizer overlap
+
+A separate vocabulary-only audit counted 350,931 original content positions in 12,000 PUD sentences. Of 262,144 IDs, 18,073 normal pieces consisted entirely of unified Han ideographs. The Chinese and Japanese samples shared 1,302 of those IDs. Han-only IDs occupied 8,313 of 28,477 Japanese positions, or 29.19%.
+
+The 2,647 strict Han IDs seen only in Chinese across these samples account for 18,583,552 gross weight bytes in the intermediate GGUF, including the tied table once. A further 13,164 Han-only pieces were unseen in the entire sample. Lack of overlap in this corpus cannot establish exclusivity. This audit used no model inference. The masks in the intervention were chosen independently of its results.

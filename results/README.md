@@ -18,7 +18,7 @@ These compact tables transcribe the recorded runs. Displayed values are rounded.
 * [Ten percent study](ten-percent.json) includes its languages and task evaluations.
 * [Fixed-width sweep](fixed-width-grid.csv) contains 507 design points. The protection count is in thousands. The final column gives the count of passed panels out of 12.
 
-The first candidate was called ling. Its revision was called safe. These are experiment labels. The second evaluation used different prompts. Comparing the two cohort scores directly does not isolate the effect of the revision.
+The archived run names below are literal IDs. The first candidate was called ling. Its revision was called safe. These are experiment labels. The second evaluation used different prompts. Comparing the two cohort scores directly does not isolate the effect of the revision.
 
 ## Coverage denominators
 
