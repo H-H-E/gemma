@@ -1,0 +1,30 @@
+# Compiled tools, dependencies and temporary runtime files
+**/__pycache__/
+*.py[cod]
+*.so
+*.so.*
+*.o
+.DS_Store
+.venv/
+**/build/
+**/llama/
+**/corpus/
+**/node_modules/
+.env
+.env.*
+# Large local checkpoints and regenerable model payloads
+*.gguf
+*.safetensors
+*.e2c
+*.e2m
+*.e2s
+*.e2en
+*.patch
+*.prefix
+*.q5
+*.delta
+*.extra
+*.f32
+*.zip
+*.tar.gz
+*.log.tmp
