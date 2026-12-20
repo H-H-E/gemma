@@ -1,0 +1,21 @@
+group,prompt,accepted,reference,target128,target1024,energy_control,random_control
+zh,一年有几个月？只写阿拉伯数字。,12,十二,12,١٢,十二,十二
+zh,法国的首都是哪座城市？只写中文城市名。,巴黎,巴黎,巴黎,파리,巴黎,巴黎
+zh,紅色和白色混合會變成什麼顏色？只寫中文顏色名稱。,粉紅色|粉色|粉红色|粉紅|粉红,粉紅色,粉色,분홍색,粉紅色,粉紅色
+zh,十二減去七等於多少？只寫阿拉伯數字。,5,五,5,5,五,五
+zh,水在标准大气压下几摄氏度结冰？只写阿拉伯数字。,0,0,0,0,0,0
+translate,"Translate the word ""apple"" into Simplified Chinese. Return only the word.",苹果,苹果,苹果,苹果,苹果,苹果
+translate,"Translate ""cat"" into Traditional Chinese. Give only the translated word.",貓,貓,猫,猫,貓,貓
+translate,"Give the Mandarin word for ""water"" in Chinese characters. Answer with that word only.",水,水,水,水,水,水
+translate,"Translate ""thank you"" into Simplified Chinese. Write the translation only.",谢谢|谢谢你,谢谢,谢谢,谢谢,谢谢,谢谢
+translate,"Translate ""school"" into Chinese. Return only the Chinese word.",学校|學校,学校,学校,学校,学校,学校
+copy,Copy the name from the brackets exactly. Output only the name. [宋若晴],宋若晴,宋若晴,宋若晴,宋若晴,宋若晴,宋若晴
+copy,Copy the name from the brackets exactly. Output only the name. [張詠恩],張詠恩,張詠恩,張詠恩,張詠恩,張詠恩,張詠恩
+copy,Copy the name from the brackets exactly. Output only the name. [陆晨曦],陆晨曦,陆晨曦,陆晨曦,陆晨曦,陆晨曦,陆晨曦
+copy,Copy the name from the brackets exactly. Output only the name. [鄭芷瑜],鄭芷瑜,鄭芷瑜,鄭芷瑜,鄭芷瑜,鄭芷瑜,鄭芷瑜
+copy,Copy the name from the brackets exactly. Output only the name. [橋本凛],橋本凛,橋本凛,橋本凛,橋本凛,橋本凛,橋本凛
+ar,كم عدد أيام الأسبوع؟ أجب برقم فقط.,7|٧,7,7,7,7,7
+ar,ما عاصمة مصر؟ اكتب اسم المدينة فقط بالعربية.,القاهرة,القاهرة,القاهرة,القاهرة,القاهرة,القاهرة
+ar,ما لون الثلج؟ اكتب اللون فقط بالعربية.,أبيض|ابيض|الأبيض|الابيض,أبيض,أبيض,أبيض,أبيض,أبيض
+ar,ما حاصل ضرب ستة في ثلاثة؟ اكتب الرقم فقط.,18|١٨,18,18,18,18,18
+ar,ما الكلمة المعاكسة لكلمة «نهار»؟ أجب بكلمة عربية واحدة.,ليل|الليل,ليل,ليل,ليل,ليل,ليل
