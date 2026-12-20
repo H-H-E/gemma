@@ -1,0 +1,78 @@
+group	text
+diacritics	The architect thanked Łucja Wiśniewska for drawing the plans by hand.
+diacritics	Can you reserve the corner table for Sólveig Árnadóttir at half past seven?
+diacritics	The third runner across the line was François Lévêque.
+diacritics	Please send the minutes to Đức Huy and check that his address is current.
+diacritics	The director introduced Jiří Dvořák to the rest of the crew at lunch.
+diacritics	Neither of the blue coats belongs to Özgür Şahin.
+diacritics	For the label on the box, use the spelling Marília Gonçalves.
+diacritics	The ticket clerk could find a seat for Inés but none for Íñigo.
+diacritics	The rest of the choir waited outside while Máire Ní Riain rehearsed her solo.
+diacritics	A pair of binoculars marked Øyvind Sæther lay on the bench.
+diacritics	After the last print dried, Șerban Mureșan packed the brushes away.
+diacritics	At noon, Zsófia Török brought the fruit for the picnic.
+diacritics	The judge awarded an extra point to Bożena Król for the painted border.
+diacritics	The florist left a small envelope for Črt Žagar on the till.
+diacritics	The missing page in the guest book had been signed by Søren Kjær.
+diacritics	We followed the path that Éloïse Dufour had marked with a ribbon.
+diacritics	Ask Aḥmad al-Ḥusayn which spelling he prefers in the credits.
+nonlatin	The bus driver read the name 小林晴香 aloud and held up the missing wallet.
+nonlatin	Which of these invitations is for محمد زيدان?
+nonlatin	Please keep the spelling 박지훈 when you print the new certificate.
+nonlatin	We found a small brass plate engraved with the name Ζωή Παπαδάκη.
+nonlatin	Our guide wrote ნინო ბერიძე on a scrap of paper for the hotel clerk.
+nonlatin	The only person to sign the petition in green ink was विनोद कुमार.
+nonlatin	The handout lists the stage manager as Ольга Ковальчук.
+nonlatin	The badge reads 林雅婷 on one side and has a barcode on the other.
+nonlatin	Your parcel was signed for on Tuesday by יעל מזרחי.
+nonlatin	The museum guide pointed to the signature of Արամ Սարգսյան near the frame.
+nonlatin	After a few minutes, মেহেদী হাসান called back to confirm the time.
+nonlatin	In the original program, the name of the singer appears as سحر رضایی.
+nonlatin	The plaque bears the name ດາວ and a drawing of a boat.
+nonlatin	The puppet maker signed each wooden figure with the initials of กิตติ สมบัติ.
+nonlatin	Would you put the letter addressed to சரவணன் on the upper shelf?
+nonlatin	The note said to meet 鈴木和也 by the clock at the south entrance.
+nonlatin	The graduation list had a single entry for 李晓东.
+nonlatin	The film credits list the driver as გიორგი ჩხეიძე.
+nonlatin	Our ticket still says Илья Громов, although the seat has changed.
+nonlatin	We heard from 정소연 that the road was open again.
+programming	Why does the second call to dict.setdefault return the old value?
+programming	The expression [x for x in range(10) if x % 3 == 0] returns four integers.
+programming	Keep the argument named max_buffer_size in the new parser.
+programming	If no callback is supplied, return Promise.resolve(null).
+programming	The TypeScript signature uses ReadonlyArray<string> for the list of tags.
+programming	How can I test whether a given iterator implements __next__?
+programming	A unit test should check that the response includes the Content-Type header.
+programming	In Rust, does fn head(s: &str) -> &str require an explicit lifetime annotation?
+programming	Use the CSS rule grid-template-columns: repeat(3, 1fr) for equal columns.
+programming	The query SELECT count(*) FROM events WHERE enabled = 1 counts only enabled rows.
+programming	Is the key "cache-control" case-sensitive in this dictionary?
+programming	What does git diff --stat show when the working tree is clean?
+programming	The function parseHTTPResponseBody should reject invalid UTF-8.
+programming	The line if (ptr == nullptr) return false; avoids a null dereference.
+programming	Can we replace this loop with numpy.einsum without changing the output shape?
+programming	The JSON object {"rows":[2,4],"ok":true} contains two top-level fields.
+programming	Please rename the field from lastModifiedAt to last_modified_at.
+programming	Calling std::stable_sort keeps equivalent elements in their previous order.
+programming	Two placeholders in the format string require two corresponding values.
+programming	The debugger stops just before the assignment total += prices[i].
+math	What is the area of a rectangle with sides 14 cm and 8 cm?
+math	The probability of rolling a six on a fair die is one sixth.
+math	The expression 2(x + 3) expands to 2x + 6.
+math	For a right triangle with legs 5 and 12, the hypotenuse has length 13.
+math	The equation x² − 5x + 6 = 0 has two real solutions.
+math	The sum of the first n positive integers is n(n + 1)/2.
+math	How does doubling the radius change the circumference of a circle?
+math	A regular hexagon can be divided into six congruent equilateral triangles.
+math	If f(x) = x³ then f′(x) = 3x².
+math	Which number is greater, 5/9 or 11/20?
+math	The area of a disk of radius r is πr².
+math	This chart shows a 7.5% increase in the median monthly rent.
+math	The inequality |x| ≤ 4 describes a closed interval.
+math	How many different pairs can be chosen from a set of nine objects?
+math	The notation ∑ᵢ xᵢ means that the values are added over the index i.
+math	A 3 × 4 matrix has twelve entries.
+math	Subtract the smallest value from the largest value to find the range.
+math	To find the arithmetic mean, divide the sum by the number of observations.
+math	The points (0, 1) and (2, 5) lie on the line y = 2x + 1.
+math	The two vectors are perpendicular if their dot product is zero and both are nonzero.
