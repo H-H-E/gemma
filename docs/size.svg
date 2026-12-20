@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="405" viewBox="0 0 1020 405" role="img" aria-labelledby="title desc">
+<title id="title">Gemma 4 E2B IT text file sizes</title>
+<desc id="desc">The original is 3.041 GB, the intermediate build is 2.806 GB, the CPU-tested mapped model is 2.582 GB. The English vocabulary prototype has a verified size of 1.870 GB. Its generation quality is unresolved.</desc>
+<rect width="1020" height="405" rx="14" fill="#f7f8f6"/>
+<g font-family="ui-sans-serif,system-ui,sans-serif" fill="#15363b">
+<text x="36" y="46" font-size="24" font-weight="700">File size at fixed numeric precision</text>
+<text x="36" y="77" fill="#556e72" font-size="17">Gemma 4 E2B IT · Text-only weights · Decimal gigabytes</text>
+<g transform="translate(0 125)"><text x="36" y="5" font-weight="600" font-size="18">Original GGUF</text><rect x="234" y="-17" rx="4" width="430" height="27" fill="#e6edea"/><rect x="234" y="-17" rx="4" width="430.00" height="27" fill="#708b99"/><text x="696" y="5" font-size="20" font-weight="700">3.041 GB</text><text x="846" y="4" font-size="16" fill="#708b99">Source</text></g>
+<g transform="translate(0 185)"><text x="36" y="5" font-weight="600" font-size="18">Structured GGUF</text><rect x="234" y="-17" rx="4" width="430" height="27" fill="#e6edea"/><rect x="234" y="-17" rx="4" width="396.67" height="27" fill="#467989"/><text x="696" y="5" font-size="20" font-weight="700">2.806 GB</text><text x="846" y="4" font-size="16" fill="#467989">Repacked</text></g>
+<g transform="translate(0 245)"><text x="36" y="5" font-weight="600" font-size="18">Mapped E2M</text><rect x="234" y="-17" rx="4" width="430" height="27" fill="#e6edea"/><rect x="234" y="-17" rx="4" width="365.05" height="27" fill="#04685d"/><text x="696" y="5" font-size="20" font-weight="700">2.582 GB</text><text x="846" y="4" font-size="16" fill="#04685d">CPU tested</text></g>
+<g transform="translate(0 305)"><text x="36" y="5" font-weight="600" font-size="18">English E2EN</text><rect x="234" y="-17" rx="4" width="430" height="27" fill="#e6edea"/><rect x="234" y="-17" rx="4" width="264.40" height="27" fill="#975117"/><text x="696" y="5" font-size="20" font-weight="700">1.870 GB</text><text x="846" y="4" font-size="16" fill="#975117">Readback only</text></g>
+<path d="M36 340H984" stroke="#c9d6d2"/><text x="36" y="375" font-size="16" fill="#435c61">The English file uses a restricted vocabulary. Its generation quality and runtime footprint remain unverified.</text></g></svg>
