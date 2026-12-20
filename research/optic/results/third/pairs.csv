@@ -1,0 +1,5 @@
+candidate,comparator,wins,losses,accuracy_gap,p_two_sided,retention_gap,low,high
+tier_restore,ref,3,8,-3.125,0.2265625,-4.86023,-11.27365,-1.10514
+tier_restore,optic,1,6,-3.125,0.125,-2.09223,-6.13979,1.29853
+tier_restore,tiered,1,5,-2.5,0.21875,-2.16717,-5.76939,1.64934
+tier_restore,restore,1,1,0.0,1.0,0.0,-3.15066,3.08651

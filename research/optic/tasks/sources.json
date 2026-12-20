@@ -1,0 +1,124 @@
+{
+  "seed": "optic-qa-20261220-v1",
+  "redux_subjects": [
+    "abstract_algebra",
+    "anatomy",
+    "astronomy",
+    "business_ethics",
+    "clinical_knowledge",
+    "college_biology",
+    "college_chemistry",
+    "college_computer_science",
+    "college_mathematics",
+    "college_medicine",
+    "college_physics",
+    "computer_security",
+    "conceptual_physics",
+    "econometrics",
+    "electrical_engineering",
+    "elementary_mathematics",
+    "formal_logic",
+    "global_facts",
+    "high_school_biology",
+    "high_school_chemistry",
+    "high_school_computer_science",
+    "high_school_european_history",
+    "high_school_geography",
+    "high_school_government_and_politics",
+    "high_school_macroeconomics",
+    "high_school_mathematics",
+    "high_school_microeconomics",
+    "high_school_physics",
+    "high_school_psychology",
+    "high_school_statistics",
+    "high_school_us_history",
+    "high_school_world_history",
+    "human_aging",
+    "human_sexuality",
+    "international_law",
+    "jurisprudence",
+    "logical_fallacies",
+    "machine_learning",
+    "management",
+    "marketing",
+    "medical_genetics",
+    "miscellaneous",
+    "moral_disputes",
+    "moral_scenarios",
+    "nutrition",
+    "philosophy",
+    "prehistory",
+    "professional_accounting",
+    "professional_law",
+    "professional_medicine",
+    "professional_psychology",
+    "public_relations",
+    "security_studies",
+    "sociology",
+    "us_foreign_policy",
+    "virology",
+    "world_religions"
+  ],
+  "files": {
+    "pq_zip": {
+      "url": "https://storage.googleapis.com/ai2-mosaic/public/physicaliqa/physicaliqa-train-dev.zip",
+      "sha256": "54d32a04f59a7e354396f321723c8d7ec35cc6b08506563d8d1ffcc15ce98ddd"
+    },
+    "arc": {
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/test-00000-of-00001.parquet",
+      "sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9"
+    },
+    "bool": {
+      "url": "https://huggingface.co/datasets/google/boolq/resolve/35b264d03638db9f4ce671b711558bf7ff0f80d5/data/validation-00000-of-00001.parquet",
+      "sha256": "52355d11524b4b874a9b9dcc278feb10f672d52c4f4eff9872e695ede59820f8"
+    },
+    "college_mathematics.arrow": {
+      "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0/resolve/372ea425445d51e1ba1188c56e5e893f8138621f/college_mathematics/data-00000-of-00001.arrow",
+      "sha256": "86d49192ad35f31bf9666ee194d43d3b852dd52f7463474e8b7b1d691e86cc37"
+    },
+    "high_school_biology.arrow": {
+      "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0/resolve/372ea425445d51e1ba1188c56e5e893f8138621f/high_school_biology/data-00000-of-00001.arrow",
+      "sha256": "7921b3460b8faacbe3125e09129f8c8b43d9115ac108b585c96d145af7559026"
+    },
+    "human_sexuality.arrow": {
+      "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0/resolve/372ea425445d51e1ba1188c56e5e893f8138621f/human_sexuality/data-00000-of-00001.arrow",
+      "sha256": "6aa24317b00dc19b2fbd60ad283f4bc1f9377bfab7de74b93cbc6cfdc191af56"
+    },
+    "astronomy.arrow": {
+      "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0/resolve/372ea425445d51e1ba1188c56e5e893f8138621f/astronomy/data-00000-of-00001.arrow",
+      "sha256": "14ce04c3ab6cce3041b72d5b669d5a2f02bb847e86ea37b45c248b189e5a7b04"
+    },
+    "formal_logic.arrow": {
+      "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0/resolve/372ea425445d51e1ba1188c56e5e893f8138621f/formal_logic/data-00000-of-00001.arrow",
+      "sha256": "9c1b0d50c4c871fe0e8e59d36b53e16f4e241fa6fdb21055336eac180273bb03"
+    },
+    "high_school_statistics.arrow": {
+      "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0/resolve/372ea425445d51e1ba1188c56e5e893f8138621f/high_school_statistics/data-00000-of-00001.arrow",
+      "sha256": "56b17e083f6a2a1603425108e84bace31a17003aa1a499d3feabbc14f5090ef5"
+    },
+    "logical_fallacies.arrow": {
+      "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0/resolve/372ea425445d51e1ba1188c56e5e893f8138621f/logical_fallacies/data-00000-of-00001.arrow",
+      "sha256": "38485e4408802f675196563d3e58f613c53b6481e0c78f54f4bc0411d839ac41"
+    },
+    "high_school_chemistry.arrow": {
+      "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0/resolve/372ea425445d51e1ba1188c56e5e893f8138621f/high_school_chemistry/data-00000-of-00001.arrow",
+      "sha256": "df3ac67951d86f992e997fae622ae8b07b4b54f60ef5cfefdc636880920f8706"
+    },
+    "high_school_world_history.arrow": {
+      "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0/resolve/372ea425445d51e1ba1188c56e5e893f8138621f/high_school_world_history/data-00000-of-00001.arrow",
+      "sha256": "e1cb493310b14c680342f67f0b7673543555fb16f4287a6fcd36f2cf39b08f79"
+    },
+    "prehistory.arrow": {
+      "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0/resolve/372ea425445d51e1ba1188c56e5e893f8138621f/prehistory/data-00000-of-00001.arrow",
+      "sha256": "0b19068bddbd35c09492fac5b446cdda08270e4eed2c7627d2f8832fdc6c3066"
+    },
+    "college_biology.arrow": {
+      "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0/resolve/372ea425445d51e1ba1188c56e5e893f8138621f/college_biology/data-00000-of-00001.arrow",
+      "sha256": "e1f6533faf45cc16a5931d73ef73a0f730604aeea55314a2c9304ddb91cefd12"
+    },
+    "computer_security.arrow": {
+      "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0/resolve/372ea425445d51e1ba1188c56e5e893f8138621f/computer_security/data-00000-of-00001.arrow",
+      "sha256": "c8c91dad780d00c0d6a51123bc870a0eb85fc6d9198b86d053e04c9036b23cf8"
+    }
+  }
+}

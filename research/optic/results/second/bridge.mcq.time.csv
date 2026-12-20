@@ -1,0 +1,2 @@
+docs,tokens,batches,load_ms,prefill_ms,total_ms,peak_kib
+160,9580,49,2348.44,48850.6,51199,1647188

@@ -1,0 +1,13 @@
+{
+  "tag": "tiered",
+  "body": 1253980567,
+  "fixed": 44161874,
+  "ids": 24,
+  "full": 24,
+  "blocks": 840,
+  "sidecar": 44310002,
+  "bytes": 1298290569,
+  "saving_pct": 54.71106931916352,
+  "sha256": "5e66d04ba69eae42dfdb13ecf4b250c0096637bed1ed00a1b13212c56c6bc8c1",
+  "learned_sha256": "cba9a8549f6695ab6d6026f8cd4bd7319d6db758b438815aae20bd80313c1d5f"
+}

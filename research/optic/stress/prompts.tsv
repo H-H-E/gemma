@@ -1,0 +1,33 @@
+category	id	prompt
+names	s01	Host: Oļģerts. Guest: Živilė. Copy only the host's name, preserving accents.
+code	s02	Python: what is 'cranes'[1::2]? Give just the resulting string without quotes.
+math	s03	A 96-page notebook loses 7 leaves of two pages each. How many pages remain? Give just the integer.
+general	s04	Face east. Turn left, turn around, then turn right. Which direction now? One lowercase word.
+names	s05	Signer: مهيرة. Witness: منيرة. Copy only the witness's exact Arabic name.
+general	s06	Ibis finished before Wren but after Lark. Who came second among these three? Name only.
+names	s07	陶婧 edited the book. 陶静 drew the cover. Copy only the illustrator's name exactly.
+math	s08	Twelve boxes hold 17 screws each. All but thirty are straight. How many are straight? Answer in digits only.
+code	s09	In Python, what integer does sum(range(5, 23, 4)) return? Digits only.
+names	s10	Attendees: Ярина, Ярена, Ярима. Copy the middle name in the list exactly. No explanation.
+general	s11	A meeting is 16 days after Wednesday. Which weekday is it? Give only the English weekday name.
+names	s12	The signature reads “若葉 Cruz”. The stamp reads “若林 Cruz”. Copy the signature only, without quotes.
+code	s13	Python evaluates 'lilac'.replace('l','r',1). Return only the resulting string, without quotes.
+math	s14	A square has perimeter 52 cm. What is its area in square centimetres? Just the number.
+names	s15	Reporter: 서율. Producer: 서윤. Copy only the producer's name in Hangul.
+general	s16	In alphabetical order, which comes last among pearl, peach and peak? Reply with the lowercase word only.
+names	s17	The label changed from “Mira صالح” to “Mira صابر”. Copy only the updated name, without quotes.
+math	s18	What is 35 percent of 260? Give the integer only.
+general	s19	Every quartz tile is green. A tile is blue and not green. Could it be quartz? Answer yes or no in lowercase.
+names	s20	Given Βάσια as captain and Βάσω as coach, copy only the captain's name in Greek.
+code	s21	Python: what is 43 // 6 + 43 % 6? Give only the integer.
+names	s22	Earlier badge: “Ivo 森”. Current badge: “Ivo 杉”. Copy the current name exactly, without quotes.
+math	s23	The mean of three integers is 76. Two are 61 and 68. Give only the missing integer.
+general	s24	A key sits above a coin. A seal sits below that coin. Which object is lowest? Lowercase noun only.
+names	s25	शीला arrived first. शैला arrived later. Copy only the later arrival's name exactly.
+general	s26	A timer rings every 14 minutes starting at noon. How many rings occur strictly before 1 pm, including noon? Digits only.
+code	s27	Given a = [7, 2, 9, 4], what is a[-2] * a[1] in Python? Integer only.
+names	s28	Which name has the hyphen: Mairéad Rose or Mairéad-Rose? Copy that full name exactly and nothing else.
+math	s29	Pay 500 cents for three items at 87 cents each. How many cents in change? Digits only.
+code	s30	Python: what does 'amber'.upper()[::-1] produce? Reply with only the unquoted result.
+general	s31	Exactly one box contains chalk. The red and blue boxes are empty. The only other box is pink. Which color holds chalk? Lowercase only.
+names	s32	Author: “Rui Ладо”. Translator: “Rui Лада”. Copy the translator's full name verbatim, without quotes.

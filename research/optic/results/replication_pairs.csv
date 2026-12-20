@@ -1,0 +1,17 @@
+panel,candidate,comparator,wins,losses,acc_gap,p_two_sided,retention_gap,low,high
+replication,spread,optic,9,9,0.0,1.0,-0.3434,-7.46833,7.69599
+replication,spread,tiered,8,13,-3.125,0.3833103,-1.86655,-9.38939,6.85695
+replication,spread,bridge,5,5,0.0,1.0,-0.18205,-5.45617,5.15565
+replication,spread,ref,3,9,-3.75,0.1459961,-7.65267,-15.16929,-3.09948
+replication,micro,optic,4,5,-0.625,1.0,-0.04026,-6.16338,5.79692
+replication,micro,tiered,5,11,-3.75,0.2101135,-1.56341,-8.85147,5.72762
+replication,micro,bridge,11,12,-0.625,1.0,0.12109,-8.70577,7.56212
+replication,micro,ref,8,15,-4.375,0.2100396,-7.34953,-17.23756,-1.50205
+pooled,spread,optic,17,19,-0.625,0.8679394,-1.43196,-4.87808,4.31412
+pooled,spread,tiered,18,22,-1.25,0.635828,-2.34114,-5.64882,3.33753
+pooled,spread,bridge,10,13,-0.9375,0.6776395,-1.19199,-4.58513,2.88205
+pooled,spread,ref,9,17,-2.5,0.1686375,-5.25532,-10.08059,-1.94267
+pooled,micro,optic,4,7,-0.9375,0.5488281,-1.03293,-3.38196,1.89695
+pooled,micro,tiered,9,14,-1.5625,0.4048729,-1.94211,-5.29534,2.27015
+pooled,micro,bridge,17,21,-1.25,0.6271026,-0.79296,-5.90466,3.42532
+pooled,micro,ref,19,28,-2.8125,0.2429602,-4.8563,-11.56136,-1.41728

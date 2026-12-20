@@ -2,11 +2,23 @@
 
 **How much smaller can Gemma 4 E2B IT get while keeping weight precision fixed?**
 
-**We reached 50% smaller files at the same bit width. We still measured quality regressions.** Relative to an equally packed original, the new 1.433 GB build saves 50.003% and keeps every token ID. It scored 23/32 against 24/32 on a fresh panel. Its text loss on names rose 5.26%.
+**The primary hybrid cut storage by 50.00% and retained 94.74% of the original score across 320 questions.** Local two-rate OPTIC saved 54.71% and retained 97.09%. Our hybrid kept more of the original correct answers, but it fixed fewer mistakes. The first test’s lead reversed on fresh questions. A follow-up two-rate hybrid saved 50.003% and retained 95.14% on another 160 questions, below both OPTIC controls.
 
-[Read the new study](docs/recovery.md) · [Build and run](research/recovery/README.md) · [Results](research/recovery/results/) · [Check the evidence](research/recovery/AUDIT.md)
+[Read the study](docs/optic.md) · [Run the experiment](research/optic/README.md) · [Check the paired results](research/optic/results/replication_pairs.csv) · [What transfers to 12B?](research/optic/TWELVE.md)
 
-## What did selective restoration buy?
+![Storage and benchmark retention for the original and five compressed Gemma 4 E2B IT builds](docs/optic.svg)
+
+The two controls are independent CPU fits based on [OPTIC](https://github.com/VILA-Lab/optic). This is a short text-only study. The results do not establish a win over the published seven-task evaluation. The file count includes every dictionary and exact exception. The model keeps all 262,144 IDs and the numerical weight types of the original mixed Q4_0 file.
+
+[Separate follow-up on 160 further questions](research/optic/results/third/summary.csv) · [CPU measurements](research/optic/results/hardware.csv) · [Independent verification](research/optic/independent_notes.md)
+
+## Earlier rare-token study
+
+**We reached 50% smaller files at the same bit width. We still measured quality regressions.** Relative to an equally packed original, the earlier 1.433 GB build saves 50.003% and keeps every token ID. It scored 23/32 against 24/32 on a fresh panel. Its text loss on names rose 5.26%.
+
+[Read the earlier study](docs/recovery.md) · [Build and run](research/recovery/README.md) · [Results](research/recovery/results/) · [Check the evidence](research/recovery/AUDIT.md)
+
+### What did selective restoration buy?
 
 | Model | On disk | Saved vs same format | Fresh answers | Text loss |
 |---|---:|---:|---:|---:|
@@ -15,7 +27,7 @@
 | **Spelling-aware** | **1.520 GB** | **46.97%** | **46/64, all successes kept** | **+0.75%** |
 | Lean | 1.412 GB | 50.74% | 46/64, all successes kept | +1.40% |
 
-The newer 1.433 GB model was designed after these tests. It has its [own 32-question evaluation](research/recovery/results/blind3/summary.csv). Mixing those questions into model selection would inflate the evidence.
+The 1.433 GB PCA model was designed after these tests. It has its [own 32-question evaluation](research/recovery/results/blind3/summary.csv). Mixing those questions into model selection would inflate the evidence.
 
 ![Matched-format storage savings, lost answers and paired text loss intervals](docs/recovery.svg)
 

@@ -1,0 +1,68 @@
+{
+  "status": "metadata only",
+  "source": "https://huggingface.co/unsloth/gemma-4-12B-it-GGUF/resolve/fc034cfff751157913579611efad8462ac1be606/gemma-4-12b-it-Q4_0.gguf",
+  "total_file_bytes": 6738475840,
+  "prefix_sha256": "4a1cd2391e6f620abda01ca875ea1b1755c14818eb11308cd34ebbd23f6ce9a4",
+  "gguf_header_bytes": 15824192,
+  "tensors": 667,
+  "per_layer_table": false,
+  "token_embd_bytes": 566231040,
+  "mlp_weights": 8493465600,
+  "mlp_tensor_bytes": 4799692800,
+  "types": {
+    "gate_Q4_0": 48,
+    "up_Q4_0": 48,
+    "down_Q4_1": 6,
+    "down_Q4_0": 42
+  },
+  "estimates": [
+    {
+      "pruned_pct": 5,
+      "removed_channels_per_layer": 768,
+      "remaining_channels": 14592,
+      "tensor_bytes_saved": 239984640,
+      "remaining_bytes_if_constant_overhead": 6498491200,
+      "total_pct": 3.561408
+    },
+    {
+      "pruned_pct": 10,
+      "removed_channels_per_layer": 1536,
+      "remaining_channels": 13824,
+      "tensor_bytes_saved": 479969280,
+      "remaining_bytes_if_constant_overhead": 6258506560,
+      "total_pct": 7.122817
+    },
+    {
+      "pruned_pct": 15,
+      "removed_channels_per_layer": 2304,
+      "remaining_channels": 13056,
+      "tensor_bytes_saved": 719953920,
+      "remaining_bytes_if_constant_overhead": 6018521920,
+      "total_pct": 10.684225
+    },
+    {
+      "pruned_pct": 20,
+      "removed_channels_per_layer": 3072,
+      "remaining_channels": 12288,
+      "tensor_bytes_saved": 959938560,
+      "remaining_bytes_if_constant_overhead": 5778537280,
+      "total_pct": 14.245633
+    },
+    {
+      "pruned_pct": 30,
+      "removed_channels_per_layer": 4608,
+      "remaining_channels": 10752,
+      "tensor_bytes_saved": 1439907840,
+      "remaining_bytes_if_constant_overhead": 5298568000,
+      "total_pct": 21.36845
+    },
+    {
+      "pruned_pct": 50,
+      "removed_channels_per_layer": 7680,
+      "remaining_channels": 7680,
+      "tensor_bytes_saved": 2399846400,
+      "remaining_bytes_if_constant_overhead": 4338629440,
+      "total_pct": 35.614083
+    }
+  ]
+}

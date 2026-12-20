@@ -1,0 +1,5 @@
+# Second panel
+
+The first four-task comparison of spread and single-rate OPTIC returned different rankings by total correct and capped retention. Before seeing the first tiered score, we added a disjoint 160-question replication to check both. No new model fit or change of thresholds. Report this second panel and a pooled 320-question description. Keep the original result visible.
+
+Repeat the original sampling rule with a new fixed seed and remove every previously used source row and normalized prompt hash. Both panels draw from the same short-text datasets. Test the original, both local OPTIC controls, spread as primary, micro at the tiered size, and the previous bridge. Use fixed choices and response positions. Report confidence intervals for paired differences, including sign changes between panels. This is a replication of a small local comparison. It cannot resolve the published seven-task result. Any exploratory winner chosen from the first nine models still requires an independent comparison.

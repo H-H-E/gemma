@@ -1,0 +1,13 @@
+{
+  "tag": "tier_restore",
+  "mask_recipe": "restore",
+  "weights": "tiered",
+  "ids": 22538,
+  "active_extra": 90722,
+  "body": 1253980567,
+  "sidecar": 179272756,
+  "bytes": 1433253323,
+  "saving_pct": 50.00309488235561,
+  "sha256": "2e95632453921269127f74b217f41ff57bf1e944697744e7e62899ac0f472b34",
+  "omitted_address_and_mask_bytes": 3993654
+}

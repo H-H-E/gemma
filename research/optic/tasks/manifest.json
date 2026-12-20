@@ -1,0 +1,60 @@
+{
+  "seed": "optic-qa-20261220-v1",
+  "tasks": {
+    "piqa": {
+      "filtered_source_rows": 1838,
+      "cap": 70,
+      "eligible": {
+        "A": 652,
+        "B": 650
+      },
+      "selected": 40,
+      "min_tokens": 20,
+      "max_tokens": 70,
+      "total_tokens": 1633
+    },
+    "mmlu_redux": {
+      "filtered_source_rows": 1121,
+      "cap": 70,
+      "eligible": {
+        "A": 95,
+        "B": 116,
+        "C": 140,
+        "D": 149
+      },
+      "selected": 40,
+      "min_tokens": 30,
+      "max_tokens": 70,
+      "total_tokens": 2002
+    },
+    "arc_challenge": {
+      "filtered_source_rows": 1144,
+      "cap": 70,
+      "eligible": {
+        "A": 176,
+        "B": 184,
+        "C": 207,
+        "D": 197
+      },
+      "selected": 40,
+      "min_tokens": 30,
+      "max_tokens": 69,
+      "total_tokens": 2149
+    },
+    "boolq": {
+      "filtered_source_rows": 3270,
+      "cap": 70,
+      "eligible": {
+        "A": 155,
+        "B": 99
+      },
+      "selected": 40,
+      "min_tokens": 42,
+      "max_tokens": 70,
+      "total_tokens": 2372
+    }
+  },
+  "index_sha256": "75a873b62b71643425c42a7d329a39a98bf9cec5d47d3c646a260acdc54ce4c5",
+  "test_sha256": "b01de46a5fd0a4defaa49876191a8da8d8944d1838a0a65e3b8d671188110386",
+  "sources_sha256": "65aa92af169d6d8bd7a267688ffae41a1e94cd78b681a0580fff18bd631e4e1b"
+}

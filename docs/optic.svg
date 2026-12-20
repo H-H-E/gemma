@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 622" width="1180" height="622" role="img" aria-labelledby="title desc">
+<title id="title">Gemma 4 E2B IT, independent panels of 160 questions</title>
+<desc id="desc">The chart compares two same-model controls, the previous PCA model and two OPTIC hybrids. Intervals are paired bootstrap estimates of capped retention.</desc>
+<rect width="1180" height="622" fill="#fafbf9"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" font-variant-numeric="tabular-nums">
+<text x="34" y="40" font-size="14" fill="#066860" font-weight="700" text-anchor="start">GEMMA 4 E2B IT     /     FIXED WEIGHT PRECISION     /     TWO DISJOINT PANELS</text>
+<text x="34" y="83" font-size="32" fill="#142a3e" font-weight="700" text-anchor="start">Storage and benchmark retention</text>
+<text x="34" y="113" font-size="17" fill="#476174" font-weight="400" text-anchor="start">The same four tasks appear in each panel. Correct answers and capped retention measure different things.</text>
+<text x="34" y="164" font-size="15" fill="#142a3e" font-weight="700" text-anchor="start">Model</text>
+<text x="295" y="164" font-size="15" fill="#142a3e" font-weight="700" text-anchor="end">File</text>
+<text x="388" y="164" font-size="15" fill="#142a3e" font-weight="700" text-anchor="end">Saved</text>
+<text x="499" y="164" font-size="15" fill="#142a3e" font-weight="700" text-anchor="end">First</text>
+<text x="599" y="164" font-size="15" fill="#142a3e" font-weight="700" text-anchor="end">Second</text>
+<text x="706" y="164" font-size="15" fill="#142a3e" font-weight="700" text-anchor="end">Pooled</text>
+<text x="754" y="164" font-size="15" fill="#142a3e" font-weight="700" text-anchor="start">Capped retention</text>
+<text x="295" y="186" font-size="13" fill="#476174" font-weight="400" text-anchor="end">GB</text>
+<text x="388" y="186" font-size="13" fill="#476174" font-weight="400" text-anchor="end">vs E2C</text>
+<text x="499" y="186" font-size="13" fill="#476174" font-weight="400" text-anchor="end">/160</text>
+<text x="599" y="186" font-size="13" fill="#476174" font-weight="400" text-anchor="end">/160</text>
+<text x="706" y="186" font-size="13" fill="#476174" font-weight="400" text-anchor="end">/320</text>
+<path d="M759.0 204 L759.0 501" stroke="#d9e2e4" stroke-width="1" stroke-linecap="round"/>
+<text x="759.0" y="186" font-size="13" fill="#476174" font-weight="600" text-anchor="middle">85%</text>
+<path d="M859.3333333333334 204 L859.3333333333334 501" stroke="#b5dad2" stroke-width="1" stroke-linecap="round"/>
+<text x="859.3333333333334" y="186" font-size="13" fill="#066860" font-weight="600" text-anchor="middle">90%</text>
+<path d="M959.6666666666666 204 L959.6666666666666 501" stroke="#d9e2e4" stroke-width="1" stroke-linecap="round"/>
+<text x="959.6666666666666" y="186" font-size="13" fill="#476174" font-weight="600" text-anchor="middle">95%</text>
+<path d="M1060.0 204 L1060.0 501" stroke="#d9e2e4" stroke-width="1" stroke-linecap="round"/>
+<text x="1060.0" y="186" font-size="13" fill="#476174" font-weight="600" text-anchor="middle">100%</text>
+<path d="M34 199 L1146 199" stroke="#a0b7ba" stroke-width="1" stroke-linecap="round"/>
+<text x="34" y="235" font-size="17" fill="#142a3e" font-weight="500" text-anchor="start">Original</text>
+<text x="295" y="235" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">2.867</text>
+<text x="388" y="235" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">0.00%</text>
+<text x="499" y="235" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">103</text>
+<text x="599" y="235" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">99</text>
+<text x="706" y="235" font-size="16" fill="#142a3e" font-weight="600" text-anchor="end">202</text>
+<circle cx="1060.0" cy="229" r="6.5" fill="#142a3e" stroke="#fafbf9" stroke-width="1.5"/>
+<text x="1146" y="235" font-size="16" fill="#142a3e" font-weight="700" text-anchor="end">100.0%</text>
+<path d="M34 254 L1146 254" stroke="#dfe6e6" stroke-width="1" stroke-linecap="round"/>
+<text x="34" y="285" font-size="17" fill="#142a3e" font-weight="500" text-anchor="start">Previous PCA</text>
+<text x="295" y="285" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">1.433</text>
+<text x="388" y="285" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">50.00%</text>
+<text x="499" y="285" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">104</text>
+<text x="599" y="285" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">93</text>
+<text x="706" y="285" font-size="16" fill="#142a3e" font-weight="600" text-anchor="end">197</text>
+<path d="M869.6955593333333 279 L1038.7624433333333 279" stroke="#142a3e" stroke-width="2" stroke-linecap="round"/>
+<path d="M869.6955593333333 274 L869.6955593333333 284" stroke="#142a3e" stroke-width="2" stroke-linecap="round"/>
+<path d="M1038.7624433333333 274 L1038.7624433333333 284" stroke="#142a3e" stroke-width="2" stroke-linecap="round"/>
+<circle cx="978.4625113333335" cy="279" r="6.5" fill="#142a3e" stroke="#fafbf9" stroke-width="1.5"/>
+<text x="1146" y="285" font-size="16" fill="#142a3e" font-weight="700" text-anchor="end">95.9%</text>
+<path d="M34 304 L1146 304" stroke="#dfe6e6" stroke-width="1" stroke-linecap="round"/>
+<text x="34" y="335" font-size="17" fill="#142a3e" font-weight="500" text-anchor="start">OPTIC · single</text>
+<text x="295" y="335" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">1.294</text>
+<text x="388" y="335" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">54.85%</text>
+<text x="499" y="335" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">103</text>
+<text x="599" y="335" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">93</text>
+<text x="706" y="335" font-size="16" fill="#142a3e" font-weight="600" text-anchor="end">196</text>
+<path d="M849.847218 329 L1032.05817 329" stroke="#142a3e" stroke-width="2" stroke-linecap="round"/>
+<path d="M849.847218 324 L849.847218 334" stroke="#142a3e" stroke-width="2" stroke-linecap="round"/>
+<path d="M1032.05817 324 L1032.05817 334" stroke="#142a3e" stroke-width="2" stroke-linecap="round"/>
+<circle cx="983.2779093333335" cy="329" r="6.5" fill="#142a3e" stroke="#fafbf9" stroke-width="1.5"/>
+<text x="1146" y="335" font-size="16" fill="#142a3e" font-weight="700" text-anchor="end">96.2%</text>
+<path d="M34 354 L1146 354" stroke="#dfe6e6" stroke-width="1" stroke-linecap="round"/>
+<text x="34" y="385" font-size="17" fill="#142a3e" font-weight="500" text-anchor="start">OPTIC · tiered</text>
+<text x="295" y="385" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">1.298</text>
+<text x="388" y="385" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">54.71%</text>
+<text x="499" y="385" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">100</text>
+<text x="599" y="385" font-size="16" fill="#142a3e" font-weight="400" text-anchor="end">98</text>
+<text x="706" y="385" font-size="16" fill="#142a3e" font-weight="600" text-anchor="end">198</text>
+<path d="M868.0699586666666 379 L1041.8382620000002 379" stroke="#142a3e" stroke-width="2" stroke-linecap="round"/>
+<path d="M868.0699586666666 374 L868.0699586666666 384" stroke="#142a3e" stroke-width="2" stroke-linecap="round"/>
+<path d="M1041.8382620000002 374 L1041.8382620000002 384" stroke="#142a3e" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1001.5219206666666" cy="379" r="6.5" fill="#142a3e" stroke="#fafbf9" stroke-width="1.5"/>
+<text x="1146" y="385" font-size="16" fill="#142a3e" font-weight="700" text-anchor="end">97.1%</text>
+<path d="M34 404 L1146 404" stroke="#dfe6e6" stroke-width="1" stroke-linecap="round"/>
+<rect x="24" y="404" width="1133" height="49" rx="7" fill="#e2f4ec" fill-opacity="0.7"/>
+<text x="34" y="435" font-size="17" fill="#066860" font-weight="700" text-anchor="start">Hybrid · primary</text>
+<text x="295" y="435" font-size="16" fill="#066860" font-weight="400" text-anchor="end">1.433</text>
+<text x="388" y="435" font-size="16" fill="#066860" font-weight="400" text-anchor="end">50.00%</text>
+<text x="499" y="435" font-size="16" fill="#066860" font-weight="400" text-anchor="end">101</text>
+<text x="599" y="435" font-size="16" fill="#066860" font-weight="400" text-anchor="end">93</text>
+<text x="706" y="435" font-size="16" fill="#066860" font-weight="600" text-anchor="end">194</text>
+<path d="M857.7161606666666 429 L1021.0170886666665 429" stroke="#066860" stroke-width="2" stroke-linecap="round"/>
+<path d="M857.7161606666666 424 L857.7161606666666 434" stroke="#066860" stroke-width="2" stroke-linecap="round"/>
+<path d="M1021.0170886666665 424 L1021.0170886666665 434" stroke="#066860" stroke-width="2" stroke-linecap="round"/>
+<circle cx="954.5432453333334" cy="429" r="6.5" fill="#066860" stroke="#fafbf9" stroke-width="1.5"/>
+<text x="1146" y="435" font-size="16" fill="#066860" font-weight="700" text-anchor="end">94.7%</text>
+<path d="M34 454 L1146 454" stroke="#dfe6e6" stroke-width="1" stroke-linecap="round"/>
+<text x="34" y="485" font-size="17" fill="#066860" font-weight="500" text-anchor="start">Hybrid · micro</text>
+<text x="295" y="485" font-size="16" fill="#066860" font-weight="400" text-anchor="end">1.298</text>
+<text x="388" y="485" font-size="16" fill="#066860" font-weight="400" text-anchor="end">54.71%</text>
+<text x="499" y="485" font-size="16" fill="#066860" font-weight="400" text-anchor="end">101</text>
+<text x="599" y="485" font-size="16" fill="#066860" font-weight="400" text-anchor="end">92</text>
+<text x="706" y="485" font-size="16" fill="#066860" font-weight="600" text-anchor="end">193</text>
+<path d="M828.0020426666667 479 L1031.5599146666666 479" stroke="#066860" stroke-width="2" stroke-linecap="round"/>
+<path d="M828.0020426666667 474 L828.0020426666667 484" stroke="#066860" stroke-width="2" stroke-linecap="round"/>
+<path d="M1031.5599146666666 474 L1031.5599146666666 484" stroke="#066860" stroke-width="2" stroke-linecap="round"/>
+<circle cx="962.5502466666666" cy="479" r="6.5" fill="#066860" stroke="#fafbf9" stroke-width="1.5"/>
+<text x="1146" y="485" font-size="16" fill="#066860" font-weight="700" text-anchor="end">95.1%</text>
+<path d="M34 504 L1146 504" stroke="#dfe6e6" stroke-width="1" stroke-linecap="round"/>
+<text x="34" y="545" font-size="16" fill="#476174" font-weight="400" text-anchor="start">Dots show pooled retention. Whiskers show 95% paired bootstrap intervals from 20,000 resamples.</text>
+<text x="34" y="575" font-size="16" fill="#476174" font-weight="400" text-anchor="start">Each task is capped at 100% before taking the geometric mean. Both OPTIC controls are local CPU fits.</text>
+</g></svg>

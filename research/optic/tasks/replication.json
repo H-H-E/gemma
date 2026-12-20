@@ -1,0 +1,59 @@
+{
+  "seed": "optic-replication-20261220-02",
+  "tasks": {
+    "piqa": {
+      "filtered_source_rows": 1798,
+      "cap": 70,
+      "eligible": {
+        "A": 632,
+        "B": 630
+      },
+      "selected": 40,
+      "min_tokens": 19,
+      "max_tokens": 70,
+      "total_tokens": 1812
+    },
+    "mmlu_redux": {
+      "filtered_source_rows": 1081,
+      "cap": 70,
+      "eligible": {
+        "A": 85,
+        "B": 106,
+        "C": 130,
+        "D": 139
+      },
+      "selected": 40,
+      "min_tokens": 27,
+      "max_tokens": 69,
+      "total_tokens": 1855
+    },
+    "arc_challenge": {
+      "filtered_source_rows": 1104,
+      "cap": 70,
+      "eligible": {
+        "A": 166,
+        "B": 174,
+        "C": 197,
+        "D": 187
+      },
+      "selected": 40,
+      "min_tokens": 28,
+      "max_tokens": 70,
+      "total_tokens": 2114
+    },
+    "boolq": {
+      "filtered_source_rows": 3230,
+      "cap": 70,
+      "eligible": {
+        "A": 135,
+        "B": 79
+      },
+      "selected": 40,
+      "min_tokens": 40,
+      "max_tokens": 70,
+      "total_tokens": 2359
+    }
+  },
+  "index_sha256": "65a3cde5178224fbcd8727611f819bff7e0e53967e95158d8513adb51ba1b86b",
+  "test_sha256": "42a44fb9fd9fa7b5e973aac242ff9a4dfb026c32be8b3a6617764f1f74232dd9"
+}

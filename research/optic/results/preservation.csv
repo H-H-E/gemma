@@ -1,0 +1,17 @@
+candidate,comparator,subset,n,candidate_correct,comparator_correct,wins,losses,p_unadjusted
+spread,optic,original_correct,202,185,174,15,4,0.0192108
+spread,optic,original_wrong,118,9,22,2,15,0.0023499
+spread,tiered,original_correct,202,185,174,16,5,0.0266037
+spread,tiered,original_wrong,118,9,24,2,17,0.0007286
+spread,bridge,original_correct,202,185,183,6,4,0.7539062
+spread,bridge,original_wrong,118,9,14,4,9,0.2668457
+micro,optic,original_correct,202,174,174,3,3,1.0
+micro,optic,original_wrong,118,19,22,1,4,0.375
+micro,tiered,original_correct,202,174,174,7,7,1.0
+micro,tiered,original_wrong,118,19,24,2,7,0.1796875
+micro,bridge,original_correct,202,174,183,5,14,0.0635681
+micro,bridge,original_wrong,118,19,14,12,7,0.3592834
+bridge,optic,original_correct,202,183,174,14,5,0.0635681
+bridge,optic,original_wrong,118,14,22,5,13,0.0962524
+bridge,tiered,original_correct,202,183,174,15,6,0.0783539
+bridge,tiered,original_wrong,118,14,24,4,14,0.0308838

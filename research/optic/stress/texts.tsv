@@ -1,0 +1,25 @@
+category	id	text
+language	t01	At the winter fair, Þórhildur embroidered a small silver moth on the velvet collar of a black coat.
+code	t02	When invoked with preserve_blank=true, our formatter preserves empty lines inside the body of a multiline string literal.
+factual	t03	A lunar eclipse occurs when the Moon passes through Earth's shadow during the full moon phase.
+code	t04	Setting retry_count to zero disables the second attempt in our sample client when the connection times out.
+language	t05	The gallery credits 周芷晴 for the inscription and Květa for the delicate ink border on the invitation.
+factual	t06	A flute changes pitch as the musician opens and closes holes along its tube, changing the effective length of the air column.
+language	t07	Outside the bakery, the hand-painted sign for خبز التنور caught Víctor's attention on his walk home.
+factual	t08	One complete turn around the center of a circle measures three hundred and sixty degrees in either direction.
+code	t09	The command line flag --dry-run lists proposed changes without updating the local file or its backup.
+language	t10	The invitation for İpek Aksoy arrived in a pale envelope with a handwritten address and a faded stamp.
+code	t11	Our tests compare the parsed timestamp against midnight in the specified time zone before calling saveEvent().
+factual	t12	Snow crystals grow as water vapor deposits directly onto their surfaces in cold clouds high above the ground.
+language	t13	From the balcony, ნატო watched the small procession cross the old stone bridge toward the cathedral.
+factual	t14	On an acoustic piano, pressing a key sends a felt hammer toward the strings inside the instrument.
+code	t15	In Python, assigning a number followed by a comma creates a single-element tuple, even without parentheses.
+language	t16	The prize for translation went to Aroha Te Rangi and the poet भास्कर at a spring festival.
+code	t17	The stack trace points to readHeader on line 41, just after the stream opens.
+language	t18	The choir director asked Seán Đỗ to repeat the final phrase at half speed during rehearsal.
+factual	t19	A globe represents the curved surface of Earth without the flattening required by a paper map of the whole world.
+language	t20	Inside the cover, the dedication to 윤슬 bore the faint imprint of a fern pressed between the chapters.
+code	t21	We renamed the variable from rawSize to byteLength after reviewing the binary format with a colleague.
+factual	t22	In a standard deck of playing cards, each suit contains thirteen cards, including an ace and three face cards.
+code	t23	For the query status=active, the search returns an empty array when no records match both filter conditions.
+factual	t24	An hourglass measures an interval by letting grains of sand fall through a narrow opening between two chambers.
