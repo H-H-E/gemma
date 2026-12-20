@@ -1,6 +1,6 @@
 # Measurements
 
-These compact tables transcribe the recorded runs. Displayed values are rounded. Use decimal MB and GB throughout. Blank digests indicate no digest supplied in this table.
+These compact tables transcribe the recorded runs. Displayed values are rounded. Use decimal MB and GB throughout. The storage digests identify the measured files.
 
 | File | Unit of analysis |
 |---|---|
@@ -10,6 +10,15 @@ These compact tables transcribe the recorded runs. Displayed values are rounded.
 | [contrasts.csv](contrasts.csv) | Change in Chinese mean log loss minus the equally weighted average change in five control languages, differenced between masks. |
 | [context.csv](context.csv) | Eight bracketed names. Energy is normalized within layer. KL measures the distribution of the token following each name piece. |
 | [chat.csv](chat.csv) | All 20 prompts and the five observed replies per prompt. The accepted strings use a vertical bar as separator. All 100 generations terminated within the 12-token cap. |
+
+## Data recovered directly from the original reports
+
+* [Full E2M results](stack.json) include both candidate runs, boot timings, archived byte layouts, decisions and paired outputs.
+* [Group scores](stack-scores.csv), [language slices](stack-languages.csv), [paired replies](stack-replies.csv) and [runtime medians](stack-perf.csv) expose the same observations as CSV files.
+* [Ten percent study](ten-percent.json) includes its languages and task evaluations.
+* [Fixed-width sweep](fixed-width-grid.csv) contains 507 design points. The protection count is in thousands. The final column gives the count of passed panels out of 12.
+
+The first candidate was called ling. Its revision was called safe. These are experiment labels. The second evaluation used different prompts. Comparing the two cohort scores directly does not isolate the effect of the revision.
 
 ## Coverage denominators
 

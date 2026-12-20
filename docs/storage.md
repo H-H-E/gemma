@@ -31,3 +31,9 @@ The runtime used a modified [llama.cpp revision 3e09b63](https://github.com/ggml
 The mapped version matched 48 short reference generations on the second cohort. Conditional perplexity rose by 0.247% overall. The accuracy difference was −0.078 percentage points. Hindi, Portuguese, Russian and Spanish each had a perplexity rise above 1%. These measurements do not establish equivalence or speedups on a Mac, mobile device or discrete GPU.
 
 The larger ablation study uses **E2M itself** as its reference. Its changes cannot be added to the original-versus-E2M changes without a fresh paired comparison.
+
+## Timings and alternative storage
+
+The revised model had a 6.94 s one-time header preparation and verification step. Median model load was 6.65 s, compared with 0.50 s originally. With preparation charged once, estimated cold time to first reply was 13.88 s versus 0.81 s. The measured RSS increase was 128.47 MiB. The throughput difference on the shared CPU is descriptive. See [timing data](../results/stack-perf.csv) and [header accounting](../results/stack.json).
+
+The optional fully coded E2S archive is 2,498,201,635 bytes (17.86% below the input) and requires decoding. Its saving overlaps E2M. The archive control for unmodified weights is 2,737,138,054 bytes (10.00% below input). That control preserves the exact original GGUF bytes. It is useful when transmission size matters more than running directly from disk.

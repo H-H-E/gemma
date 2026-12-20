@@ -4,7 +4,7 @@
 
 The CPU-tested build is **2.582 GB**, down **15.10%** from a 3.041 GB text checkpoint. An experimental English vocabulary cut brings the file to **1.870 GB**. That smaller file passed byte-level readback. Its generation quality is still unknown.
 
-[Weight storage](docs/storage.md) · [English specialization](docs/english.md) · [Neuron interventions](docs/neurons.md) · [Measurements](results/) · [Research notes](docs/research.md)
+[Original reports](reports/) · [Code](research/) · [Weight storage](docs/storage.md) · [English specialization](docs/english.md) · [Neuron interventions](docs/neurons.md) · [Measurements](results/) · [Research notes](docs/research.md)
 
 ![Measured model file sizes at fixed precision](docs/size.svg)
 
@@ -27,6 +27,17 @@ All savings use actual byte counts, with 1 MB = 1,000,000 bytes. The last two ro
 
 **English.** A small change in token coverage can affect many inputs. Our 141,373-token policy covered 99.52% of the observed English tokens but only 90.5% of complete sentences. A more conservative policy covered all 1,000 English sentences in that sample. It still missed 14 of 20 sentences containing non-Latin names.
 
+## The runtime tradeoff
+
+| Six-thread Linux CPU | Original | Mapped |
+|---|---:|---:|
+| Warm throughput | 16.32 tok/s | 17.64 tok/s |
+| Warm first token, 32-token prompt | 247 ms | 244 ms |
+| Peak process RSS | 1,485 MiB | 1,614 MiB |
+| Estimated cold first reply with preparation | 0.81 s | 13.88 s |
+
+The file got smaller while startup slowed and measured memory rose. Four alternating pairs on a shared CPU are too few for a speed claim. [Timing data](results/stack-perf.csv) · [96 paired replies across both rounds](results/stack-replies.csv)
+
 ## Check the results
 
 The compact ledger uses only Python's standard library.
@@ -36,6 +47,8 @@ git clone https://github.com/H-H-E/gemma.git
 cd gemma
 python3 tools/check_results.py
 ~~~
+
+The [research directory](research/) contains the reconstructed activation probe and analysis. The [original seven reports](reports/) retain the figures and experimental details from the earlier rounds. Full historical ZIP contents and the mapped runtime are still separate.
 
 Start with [the actual replies](results/chat.csv), [ablation controls](results/neurons.csv) and [the eight vocabulary policies](results/english.csv). See the [research record](docs/research.md) for scope, release history and missing artifacts.
 

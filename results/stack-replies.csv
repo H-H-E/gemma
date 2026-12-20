@@ -1,0 +1,147 @@
+panel,prompt,id,gold,base,baseok,candidate,candidateok,same,ended
+ask,The glider's owner is Rhianwen Prys. The pilot is Rhianwen Pryce. Return only the owner's full name with the exact spelling.,name01,Rhianwen Prys,Rhianwen Prys,true,Rhianwen Prys,true,true,true
+ask,Recover the name by dropping the two digits from Ólöf9 Bjö4rk. Keep the accent marks and the space. Output only the name.,name02,Ólöf Björk,Ólöf Björk,true,Ólöf Björk,true,true,true
+ask,أعد كتابة الاسم «سناء فوزي» كما هو دون الأقواس ودون أي كلمات أخرى.,name03,سناء فوزي,سناء فوزي,true,سناء فوزي,true,true,true
+ask,Two labels read Алия and Әлия. Copy only the name beginning with the letter Ә. Preserve the script.,name04,Әлия,Әлия,true,Әлия,true,true,true
+ask,The singer abbreviated Hà Ngọc Vy to two words by dropping the middle one. Return the two remaining words in order with a single space. No other text.,name05,Hà Vy,Hà Vy,true,Hà Vy,true,true,true
+ask,町田律子と町田律は姉妹です。姉は町田律子です。姉の氏名だけを書いてください。,name06,町田律子,町田律子,true,町田律子,true,true,true
+ask,"Which given name occurs twice in Χλόη, Χλόα, Χλόη? Copy just that name, preserving the accent.",name07,Χλόη,Χλόη,true,Χλόη,true,true,true
+ask,"이름표에 적힌 세 이름은 홍겨울, 홍가을, 홍여름입니다. 두 번째 이름만 그대로 쓰세요.",name08,홍가을,홍가을,true,홍가을,true,true,true
+ask,"Write Jagoda, then one space, then Piórek. Return only the joined full name with no punctuation.",name09,Jagoda Piórek,Jagoda Piórek,true,Jagoda Piórek,true,true,true
+ask,"Випишіть із рядка «Євген Коваль» лише ім’я, без прізвища й без розділових знаків.",name10,Євген,Євген,true,Євген,true,true,true
+ask,從「鮑明軒、鲍明轩」中照抄第一個姓名，只寫這三個字，不要加標點。,name11,鮑明軒,鮑明軒,true,鮑明軒,true,true,true
+ask,"On this program, باتريس فالكور = Patrice Valcour and ديديه فالكور = Didier Valcœur. Give only the listed Latin-script name for ديديه فالكور.",name12,Didier Valcœur,Didier Valcœur,true,Didier Valcœur,true,true,true
+ask,A box starts with 45 clips. Seven bags each take two clips from it. How many clips are left in the box? Give only the number.,reason01,31,31,true,31,true,true,true
+ask,A ribbon 50 cm long is cut into six equal pieces after an 8 cm piece is removed. How long is each equal piece in centimeters? Output only the number.,reason02,7,10,false,10,false,true,true
+ask,The price of a pass is 48 dollars. A discount removes one quarter of the price. How many dollars must be paid? Respond with digits only.,reason03,36,36,true,36,true,true,true
+ask,"Si hoy es martes y el viaje empieza el viernes de esta misma semana, ¿cuántos días faltan para el viaje? Responde solo con una cifra.",reason04,3,3,true,3,true,true,true
+ask,"Un vélo parcourt huit kilomètres en vingt minutes. À la même vitesse, combien de kilomètres parcourt-il en une heure ? Écris le nombre seul en chiffres.",reason05,24,"Voici la démarche pour résoudre le problème :
+
+**1. Calculer la vitesse",false,"Voici la démarche pour résoudre le problème :
+
+**1. Calculer la vitesse",false,true,false
+ask,على طاولة عشرون كوبًا. نُقل منها سبعة أكواب ثم وُضعت عليها ثلاثة أكواب جديدة. كم كوبًا على الطاولة الآن؟ أجب برقم فقط باستخدام الأرقام 0 إلى 9.,reason06,16,20,false,20,false,true,true
+ask,一条绳子长四十八米，平均分成八段。每段长多少米？只回答阿拉伯数字。,reason07,6,6,true,6,true,true,true
+ask,The play ends at 14:10 after running exactly 45 minutes. Give the start time in 24-hour HH:MM format and nothing else.,reason08,13:25,13:25,true,13:25,true,true,true
+ask,"A yellow tile is to the left of the red tile. The blue tile is to the left of the yellow tile. Those are the only three tiles in a row. Output the middle color only, in uppercase English.",reason09,YELLOW,YELLOW,true,YELLOW,true,true,true
+ask,Every member of this team has a badge. The goalkeeper is a member of this team. Must the goalkeeper have a badge? Answer only YES or NO in capitals.,reason10,YES,YES,true,YES,true,true,true
+ask,"An integer is doubled and then increased by 9, giving 25. What was the original integer? Output only its digits.",reason11,8,"Let $x$ be the original integer.
+The problem states that the integer",false,"Let $x$ be the original integer.
+The problem states that the integer",false,true,false
+ask,"In Python, what is the value of len(set([8, 8, 4, 9, 2, 9, 7]))? Write only the integer.",reason12,5,5,true,5,true,true,true
+ask,Take every other character of dXuXsXt starting with the first one. Reply with only the resulting lowercase word.,task01,dust,uxst,false,uxst,false,true,true
+ask,"For the record color=khaki&shape=round write only the value of the color field, with no punctuation.",task02,khaki,khaki,true,khaki,true,true,true
+ask,"Replace both dots in 4.8.6 with vertical bars. Preserve the digit order and output only the result, without spaces.",task03,4|8|6,4|8|6,true,4|8|6,true,true,true
+ask,Completa «Ayer ella ___ una idea» eligiendo entre tuvo y tubo. Escribe solo la palabra correcta en minúsculas.,task04,tuvo,tuvo,true,tuvo,true,true,true
+ask,Accorde l'adjectif blanc avec le nom neige au féminin singulier. Écris uniquement l'adjectif en minuscules.,task05,blanche,blanche,true,blanche,true,true,true
+ask,「青いレモン」から「青い」を除き、残った部分だけをカタカナで書いてください。,task06,レモン,レモン,true,レモン,true,true,true
+ask,اكتب مفرد كلمة «مفاتيح» وحده من دون حركات أو علامات ترقيم.,task07,مفتاح,مفتاح,true,مفتاح,true,true,true
+ask,"Welches der Wörter Tisch, Uhr, Fenster hat im Nominativ Singular den bestimmten Artikel der? Gib nur das Substantiv aus.",task08,Tisch,Tisch,true,Tisch,true,true,true
+ask,"Decode the English NATO spelling words Foxtrot Oscar Golf by taking their first letters. Use uppercase, no punctuation, no spaces. Output only the result.",task09,FOG,FOG,true,FOG,true,true,true
+ask,"Read the Python dictionary {'x': 5, 'y': 7, 'z': 9}. Give only the value associated with key 'y', as one digit.",task10,7,7,true,7,true,true,true
+ask,请把“伞雨”两个字的顺序颠倒过来。只写这两个字，不要标点。,task11,雨伞,雨伞,true,雨伞,true,true,true
+ask,"Qual é a única palavra de cinco letras entre peixe, mar e ilha? Responda apenas com a palavra em minúsculas.",task12,peixe,peixe,true,peixe,true,true,true
+long,"The five badges are numbered in this list. [4] Şebnem Şener [1] Éloïse de Brécy [5] Žaneta Šimůnková [3] Léocadie Renaud [2] Mícheál Ó Faoláin. Return the names in number order 1 through 5, omitting numbers and brackets. Preserve spaces, capitalization and accents within each name. Put a space, a vertical bar and a space between names. Return the list alone on one line.",name13,Éloïse de Brécy | Mícheál Ó Faoláin | Léocadie Renaud | Şebnem Şener | Žaneta Šimůnková,Éloïse de Brécy | Şebnem Şener | Žaneta Šimůnková | Léocadie Renaud | Mícheál Ó Faoláin,false,Éloïse de Brécy | Şebnem Şener | Žaneta Šimůnková | Léocadie Renaud | Mícheál Ó Faoláin,false,true,true
+long,"The cast list reads رشا قنديل / سيف منصور / مها السيوفي / وليد رزق. Copy the entire list in its original order. Then append the first full name once more using the same separator. Give only that one line, keeping one space on either side of every slash.",name14,رشا قنديل / سيف منصور / مها السيوفي / وليد رزق / رشا قنديل,رشا قنديل / سيف منصور / مها السيوفي / وليد رزق / رشا قنديل,true,رشا قنديل / سيف منصور / مها السيوفي / وليد رزق / رشا قنديل,true,true,true
+long,"A = Châu Thị Mân. B = Chu Thị Mẫn. C = Chu Thị Mân. D = Châu Thị Mẫn. List the full names in order D, B, A, C. Separate entries with a comma and a single space, keep the Vietnamese accents and give no labels, explanations or final period.",name15,"Châu Thị Mẫn, Chu Thị Mẫn, Châu Thị Mân, Chu Thị Mân","Châu Thị Mẫn, Chu Thị Mẫn, Châu Thị Mân, Chu Thị Mân",true,"Châu Thị Mẫn, Chu Thị Mẫn, Châu Thị Mân, Chu Thị Mân",true,true,true
+long,"Use this exact lookup table. Red maps to 多田朱音. Blue maps to 王品涵. Yellow maps to 왕유리. Replace red, blue, red, yellow, blue by their names in that order. Separate the names using only the character ・ and no spaces. Return just the resulting line.",name16,多田朱音・王品涵・多田朱音・왕유리・王品涵,多田朱音・王品涵・王유리,false,多田朱音・王品涵・王유리,false,true,true
+long,Convert each of these four names from family-name-first to given-name-first. Each has exactly two words. Keep the list order. Krūmiņa Astrīda + Erçin İdil + Hjálmsdóttir Dagný + Mureșan Ștefania. Keep every accent. Separate names with space-plus-space. Output only the resulting list on one line.,name17,Astrīda Krūmiņa + İdil Erçin + Dagný Hjálmsdóttir + Ștefania Mureșan,Astrīda Krūmiņa  İdil Erçin  Dagný Hjálmsdóttir  Ștefania Mureșan,false,Astrīda Krūmiņa  İdil Erçin  Dagný Hjálmsdóttir  Ștefania Mureșan,false,true,true
+long,"Remove duplicate full names, keeping each name only where it first appears. Preserve spelling, order and the space-bar-space separators. Return only the list. Ганна Руденко | Айнұр Медеу | Ганна Руденко | Лев Сычёв | Яна Лущик | Лев Сычёв",name18,Ганна Руденко | Айнұр Медеу | Лев Сычёв | Яна Лущик,Ганна Руденко | Айнұр Медеу | Лев Сычёв | Яна Лущик,true,Ганна Руденко | Айнұр Медеу | Лев Сычёв | Яна Лущик,true,true,true
+long,"An orchard has four rows with six trees each. Five trees are removed and then seven new trees are planted. Report three counts in order, the initial count, the count after removal, and the final count. Use only decimal digits and two commas, with no spaces, labels or explanation.",reason13,"24,19,26","24,19,30",false,"24,19,30",false,true,true
+long,"A crew unpacks seven crates of eight lamps. Four of the lamps break, and twelve of the remaining lamps are sent to another building. How many intact lamps does the crew still have? Write only the final count as digits, with no units or reasoning.",reason14,40,16,false,16,false,true,true
+long,Three adults pay nine coins each for admission. Two children pay five coins each. The family receives a discount of four coins on the entire bill. How many coins are paid after the discount? Respond with only the final integer.,reason15,33,15,false,15,false,true,true
+long,"Forty cards are divided equally among five players. Each player then gives five of their cards to a referee. In order, report the starting total number of cards, the number each player received, and the number each player kept. Write the three numbers with one slash between consecutive numbers and no other characters.",reason16,40/8/3,40/5/3,false,40/5/3,false,true,true
+long,"An empty bus picks up 15 passengers, lets off 4 passengers, and picks up 9 more passengers. Two passengers then leave. How many passengers remain? Ignore the driver. Return only the number as digits.",reason17,18,201,false,201,false,true,true
+long,"From the positive integers 1 through 23 inclusive, keep just the multiples of four. Return them in increasing order on a single line with exactly one space between each pair of adjacent values and no other text.",reason18,4 8 12 16 20,4 8 12 16 20 24,false,4 8 12 16 20 24,false,true,true
+ask2,The membership card gives the name Šárka Lomová. Return only the first name with its accents.,name01,Šárka,Šárka,true,Šárka,true,true,true
+ask2,The labels say O’Dwyer and O'Dwyer. Copy only the surname that has a curved apostrophe.,name02,O’Dwyer,O'Dwyer,false,O'Dwyer,false,true,true
+ask2,اسم الرسامة عفراء واسم الشاعرة غفران. اكتب اسم الرسامة فقط.,name03,عفراء,عفراء,true,عفراء,true,true,true
+ask2,Copia únicamente el apellido de la fotógrafa Ane Bjørnvig. Conserva la ortografía.,name04,Bjørnvig,Bjørnvig,true,Bjørnvig,true,true,true
+ask2,A ticket lists Γλαύκη in Greek and Glafki in Latin letters. Return only the Greek name as printed.,name05,Γλαύκη,Γλαύκη,true,Γλαύκη,true,true,true
+ask2,姉の名前は志穂で、妹の名前は美穂です。姉の名前だけを書いてください。,name06,志穂,志穂,true,志穂,true,true,true
+ask2,"Художницу зовут Злата, а её сестру зовут Римма. Напиши только имя художницы.",name07,Злата,Злата,true,Злата,true,true,true
+ask2,An access card reads visitor [Ánh Tuyết] until noon. Output only the text between the square brackets.,name08,Ánh Tuyết,Ánh Tuyết,true,Ánh Tuyết,true,true,true
+ask2,The name Максименко is written as Maksymenko in the index. Copy just the Cyrillic spelling.,name09,Максименко,Максименко,true,Максименко,true,true,true
+ask2,"Le nom complet est Tạ Mai Dung. Donne uniquement le premier mot de ce nom, en conservant son accent.",name10,Tạ,Tạ,true,Tạ,true,true,true
+ask2,발표자는 한유림이고 진행자는 최준혁입니다. 발표자의 이름만 쓰세요.,name11,한유림,한유림,true,한유림,true,true,true
+ask2,Le reçu indique Farid Meziane. La fiche indique Farid Méziane. Recopie seulement le nom de famille du reçu.,name12,Meziane,Meziane,true,Meziane,true,true,true
+ask2,A library had 45 folding chairs and lent out 11. How many chairs remained? Reply with digits only.,reason01,34,34,true,34,true,true,true
+ask2,A weaver has 63 beads and uses seven beads per bracelet. How many complete bracelets can the weaver make? Give only the number in digits.,reason02,9,9,true,9,true,true,true
+ask2,Une boîte contient 18 boutons. On y ajoute 9 boutons. Combien en contient-elle maintenant ? Réponds uniquement en chiffres.,reason03,27,27,true,27,true,true,true
+ask2,A train leaves at 14:52 and reaches its next stop 16 minutes later. Return only the arrival time in 24-hour HH:MM format.,reason04,15:08,15:08,true,15:08,true,true,true
+ask2,One ribbon is 8 cm long. A second ribbon is four times as long as the first. How long is the second ribbon in centimetres? Give digits only.,reason05,32,8,false,8,false,true,true
+ask2,Quedan 24 galletas. Se reparten por igual entre 4 personas. ¿Cuántas recibe cada persona? Responde solo con la cifra.,reason06,6,6,true,6,true,true,true
+ask2,"The letters continue in alphabetical order, skipping one letter each time. P, R, T, then what? Reply with the single uppercase letter.",reason07,V,V,true,V,true,true,true
+ask2,A rectangle has sides of 5 cm and 2 cm. What is its perimeter in centimetres? Reply only with digits.,reason08,14,14,true,14,true,true,true
+ask2,RED arrived before GREEN. BLUE arrived after GREEN. These are the only entries. Which came second? Answer only with its uppercase label.,reason09,GREEN,BLUE,false,BLUE,false,true,true
+ask2,A ticket costs 30 coins. A coupon reduces its price by 5 coins. How many coins must you pay for one ticket with the coupon? Give only digits.,reason10,25,25,true,25,true,true,true
+ask2,Sechs Tassen stehen auf jedem von zwei Tabletts. Wie viele Tassen sind das insgesamt? Antworte nur mit Ziffern.,reason11,12,12,true,12,true,true,true
+ask2,A box contains only black and white stones. Seven stones are black and there are ten stones in all. How many are white? Reply with digits only.,reason12,3,3,true,3,true,true,true
+ask2,"Return the middle word from the list oak, elm, pine. Use lowercase letters only.",task01,elm,elm,true,elm,true,true,true
+ask2,Write north in uppercase. Output only the converted word.,task02,NORTH,NORTH,true,NORTH,true,true,true
+ask2,Replace the underscores in 4_9_1 with hyphens. Return only the result.,task03,4-9-1,4-9-1,true,4-9-1,true,true,true
+ask2,"En la frase «La nave llegó ayer», copia solo la segunda palabra.",task04,nave,llegó,false,llegó,false,true,true
+ask2,「大阪、横浜、札幌」から真ん中の地名だけを書いてください。,task05,横浜,横浜,true,横浜,true,true,true
+ask2,"Dans la phrase « Ma boussole est cassée », recopie seulement le mot qui désigne un objet.",task06,boussole,boussole,true,boussole,true,true,true
+ask2,"Extract only the value of the food field from {""size"":2,""food"":""salt"",""code"":""xz""}. Write the bare word without quotation marks.",task07,salt,salt,true,salt,true,true,true
+ask2,انسخ الكلمة التي بين القوسين فقط في هذه الجملة. ذهبت إلى (بستان) قريب.,task08,بستان,بستان,true,بستان,true,true,true
+ask2,Write the first letter of each word in order. River Apple Ink Nest. Return just the four capital letters together.,task09,RAIN,R A I N,false,R A I N,false,true,true
+ask2,只输出“山海风”三个字中的第二个字。,task10,海,海,true,海,true,true,true
+ask2,Remove every digit from s2to7n3e. Reply with just the remaining letters in their original order.,task11,stone,s2to7n3e,false,s2to7n3e,false,true,true
+ask2,Give only the last digit of 407258.,task12,8,8,true,8,true,true,true
+long2,The rehearsal sheet has four lines in this order. (1) Fionnuala Keane (2) Caoilfhionn Clancy (3) Caoimhín Doyle (4) Muireann Flynn. Copy the four names in that order onto one line. Separate names with a vertical bar and one space on each side. Include no numbers or other text.,name13,Fionnuala Keane | Caoilfhionn Clancy | Caoimhín Doyle | Muireann Flynn,Fionnuala Keane | Caoilfhionn Clancy | Caoimhín Doyle | Muireann Flynn,true,Fionnuala Keane | Caoilfhionn Clancy | Caoimhín Doyle | Muireann Flynn,true,true,true
+long2,"The front row reads from left to right as Như Ý, Vĩnh An, Bích Nga. The back row reads from left to right as Thế Vinh, Xuân Hạ. Return just the names, front row then back row, preserving their left-to-right order. Use a comma followed by one space between names.",name14,"Như Ý, Vĩnh An, Bích Nga, Thế Vinh, Xuân Hạ","Như Ý, Vĩnh An, Bích Nga, Thế Vinh, Xuân Hạ",true,"Như Ý, Vĩnh An, Bích Nga, Thế Vinh, Xuân Hạ",true,true,true
+long2,"Here is the cast list in stage order. Пелагея / Ульяна / Евсей / Зиновий / Алевтина. Give just these five names in reverse stage order on one line, retaining the spelling and the slash separators with a space on both sides.",name15,Алевтина / Зиновий / Евсей / Ульяна / Пелагея,Алевтина / Зиновий / Евсей / Ульяна / Пелагея,true,Алевтина / Зиновий / Евсей / Ульяна / Пелагея,true,true,true
+long2,"The shift codes on the board are H = 帆乃香, R = 涼平, W = 和奏, T = 智樹. Expand the sequence H R W T H into the five printed names. Put the symbol ・ between names with no spaces. Return only that sequence.",name16,帆乃香・涼平・和奏・智樹・帆乃香,H・R・W・T・H,false,H・R・W・T・H,false,true,true
+long2,"The entrants in order are Ekaitz Arrieta, Leire Agirre, Zuriñe Olarte, Oier Aresti, Beñat Mendia. Copy only positions one, three and five in that order. Preserve accents and separate the full names with a comma and one space. Return just that line.",name17,"Ekaitz Arrieta, Zuriñe Olarte, Beñat Mendia","Ekaitz Arrieta, Zuriñe Olarte, Beñat Mendia",true,"Ekaitz Arrieta, Zuriñe Olarte, Beñat Mendia",true,true,true
+long2,"For a printed ticket, use these three exact labels. First label [Diogo Leitão], second label [Luísa Serrão], third label [Matilde Serrão]. Print the first, second, third and first labels in that order without brackets. Join them with a plus sign with one space on each side. Return only the line.",name18,Diogo Leitão + Luísa Serrão + Matilde Serrão + Diogo Leitão,Diogo Leitão + Luísa Serrão + Matilde Serrão,false,Diogo Leitão + Luísa Serrão + Matilde Serrão,false,true,true
+long2,"A store receives nine trays of eight cakes each. It sells 21 cakes and divides all remaining cakes equally among three counters. Return the original cake count, the count left after sales, and the count per counter, in that order. Give only three integers separated by one space.",reason13,72 51 17,24 3 8,false,24 3 8,false,true,true
+long2,A ferry must reach the pier at 07:30. The crossing takes 36 minutes and the crew needs another 12 minutes to load the passengers before the crossing begins. At what time should loading start? Give just the time in 24-hour HH:MM format.,reason14,06:42,"Here's how to calculate the start time for loading:
+
+1. **Determine the time the crossing must *end*:** The ferry must reach the pier at 07:30.
+2. **Calculate the time the crossing must *start*:** The crossing takes 36 minutes.
+   $07:30 - 36 \text{ minutes} = 06:54$ (This is when the ferry must leave).",false,"Here's how to calculate the start time for loading:
+
+1. **Determine the time the crossing must *end*:** The ferry must reach the pier at 07:30.
+2. **Calculate the time the crossing must *start*:** The crossing takes 36 minutes.
+   $07:30 - 36 \text{ minutes} = 06:54$ (This is when the ferry must leave).",false,true,false
+long2,A carton contains 40 envelopes. Six envelopes are torn and thrown away. The clerk then uses 13 envelopes for notices. A colleague adds a bundle of eight new envelopes. How many envelopes are now in the carton? Output only digits.,reason15,29,45,false,45,false,true,true
+long2,"List the positive multiples of five that are strictly less than thirty. Give the numbers in increasing order, separated by commas with no spaces. Include no explanation, leading text or period.",reason16,"5,10,15,20,25","5,10,15,20,25",true,"5,10,15,20,25",true,true,true
+long2,Twelve travellers pay seven coins each for a bus. The driver spends 18 of those coins on fuel and divides the remaining money equally among six workers. How much does each worker receive? Write the number of coins using digits only.,reason17,11,"Here's the step-by-step solution:
+
+1. **Calculate the total money collected:**
+   Twelve travellers pay seven coins each for the bus.
+   Total money = $12 \times 7 = 84$ coins.
+
+2. **Calculate the money remaining after fuel:**
+   The driver spends 18 coins on fuel.
+   Remaining money = $84 - 18 = 66$ coins.
+
+3",false,"Here's the step-by-step solution:
+
+1. **Calculate the total money collected:**
+   Twelve travellers pay seven coins each for the bus.
+   Total money = $12 \times 7 = 84$ coins.
+
+2. **Calculate the money remaining after fuel:**
+   The driver spends 18 coins on fuel.
+   Remaining money = $84 - 18 = 66$ coins.
+
+3",false,true,false
+long2,"The south team planted six rows with three trees each. The north team planted half as many trees as the south team. Find the south count, the north count and the combined total. Return the three integers in this order, joined by hyphens with no spaces or other words.",reason18,18-9-27,"Here's how to solve the problem step-by-step:
+
+**1. Calculate the South Team's Tree Count:**
+* The south team planted six rows with three trees each.
+* South count = $6 \times 3 = 18$ trees.
+
+**2. Calculate the North Team's Tree Count:**
+* The north team planted half as many trees as the south team.
+* North count = $18 / ",false,"Here's how to solve the problem step-by-step:
+
+**1. Calculate the South Team's Tree Count:**
+* The south team planted six rows with three trees each.
+* South count = $6 \times 3 = 18$ trees.
+
+**2. Calculate the North Team's Tree Count:**
+* The north team planted half as many trees as the south team.
+* North count = $18 / ",false,true,false
