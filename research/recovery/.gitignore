@@ -1,0 +1,5 @@
+work/
+logs/
+*.partial
+*.gguf
+*.e2c

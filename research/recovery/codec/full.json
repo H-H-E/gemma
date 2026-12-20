@@ -1,0 +1,99 @@
+{
+  "method": "GGRARC1",
+  "threads": 1,
+  "scope": "Storage only. Restore GGUF before inference. Model files only, excluding runtime and any adapters.",
+  "original": {
+    "gguf_bytes": 3041378400,
+    "archive_bytes": 2755765454,
+    "saved_bytes": 285612946,
+    "saved_pct": 9.39090466349074,
+    "gguf_sha256": "31d3a3c630d4e71a7416498c42660dd3805066948acaec76a47e1ffac7010132",
+    "archive_sha256": "f3fcaef9938486971519aeb9db057d620769357b390a9688b80ae7e1eabc4b39",
+    "verified_all_bytes": true,
+    "pack_wall_seconds": 33.992,
+    "verify_wall_seconds": 28.878,
+    "by_type": {
+      "998": {
+        "raw": 15826900,
+        "archive": 4380073
+      },
+      "30": {
+        "raw": 27525120,
+        "archive": 18428520
+      },
+      "0": {
+        "raw": 111263884,
+        "archive": 37752358
+      },
+      "13": {
+        "raw": 1614807040,
+        "archive": 1533336431
+      },
+      "12": {
+        "raw": 226492416,
+        "archive": 210981515
+      },
+      "2": {
+        "raw": 1021870080,
+        "archive": 929886552
+      },
+      "3": {
+        "raw": 23592960,
+        "archive": 20999993
+      }
+    },
+    "global_overhead_bytes": 12
+  },
+  "adaptive": {
+    "gguf_bytes": 1694876864,
+    "archive_bytes": 1475996641,
+    "saved_bytes": 218880223,
+    "saved_pct": 12.914225667310774,
+    "gguf_sha256": "196e73621035fce4f8a0bf37ecd42fe3db632a0c13d054aaeb090a45677480dd",
+    "archive_sha256": "eab881c70a5a76b479754caff54f8ab925b1a09fae3e0c26104c7d2ef0ece2d6",
+    "verified_all_bytes": true,
+    "pack_wall_seconds": 14.208,
+    "verify_wall_seconds": 13.204,
+    "by_type": {
+      "998": {
+        "raw": 19506272,
+        "archive": 6357412
+      },
+      "30": {
+        "raw": 27525120,
+        "archive": 18428520
+      },
+      "0": {
+        "raw": 111264864,
+        "archive": 37753338
+      },
+      "13": {
+        "raw": 264625152,
+        "archive": 251589299
+      },
+      "12": {
+        "raw": 226492416,
+        "archive": 210981515
+      },
+      "2": {
+        "raw": 1021870080,
+        "archive": 929886552
+      },
+      "3": {
+        "raw": 23592960,
+        "archive": 20999993
+      }
+    },
+    "global_overhead_bytes": 12,
+    "e2c_bytes": 1520182551,
+    "e2c_sha256": "ff3c4437caf93ed52d945888c4ed7e548ccfd7d4c703b46f9aae7add18ca1a7f",
+    "verified_e2c_to_gguf": true
+  },
+  "summary": {
+    "gguf_vs_gguf_saved_pct": 44.272739492067146,
+    "archive_vs_archive_saved_pct": 46.43968561048665,
+    "adaptive_archive_vs_original_gguf_saved_pct": 51.46948367227176,
+    "adaptive_archive_vs_e2c_saved_pct": 2.9066186801666505,
+    "adaptive_archive_vs_e2c_saved_bytes": 44185910
+  }
+}

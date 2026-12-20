@@ -1,0 +1,33 @@
+category	id	prompt
+general	qg35	The sign reads "Exit through the courtyard." Which word is the verb? Copy only that word as printed.
+general	qg36	A robin, a salmon and a lizard appear on a stamp. Which is a mammal? If none, write only none.
+general	qg37	June follows May. Which month comes immediately before May? Give only the full English month name.
+general	qg38	Jo faces east and turns left by a quarter turn. Write the resulting compass direction in lowercase.
+general	qg39	In the word sunlight, remove the first three letters. Give just the remaining lowercase word.
+general	qg40	A museum closes at five. Jo arrives at four and Max at six that afternoon. Name only the earlier visitor.
+general	qg41	Which word in "the small rug" describes size? Copy just that lowercase word.
+general	qg42	A wolf is a predator of deer. In this relationship, is the deer predator or prey? Give one lowercase word.
+code	qc35	A Python function executes return 17 % 5. What integer goes back to its caller? Output one digit only.
+code	qc36	In CSS, which property sets the size of text, font-size or font-weight? Output only the property name.
+code	qc37	What is the result of Python's 'dock'.upper()? Give the resulting letters only, without quotes.
+code	qc38	Given the Python list a = [3, 7, 5], what does a[-1] evaluate to? Reply with a single digit.
+code	qc39	In a SQL query, which clause filters individual rows before grouping, WHERE or HAVING? Give just the keyword.
+code	qc40	In Python, what integer does sum(range(1, 5)) return? Write digits only.
+code	qc41	A JavaScript variable starts at 9. After x = 9; x -= 4; what is x? Write just the number.
+code	qc42	What does len('ice cream') return in Python, including the space? Supply one digit and nothing else.
+math	qm35	A bag priced at 40 dollars is discounted by 25 percent. Give its sale price in dollars as digits only.
+math	qm36	A rectangle covers 63 square metres and is 7 metres wide. Give the length in metres using digits only.
+math	qm37	Which number is halfway between minus six and fourteen? Give the number alone as a digit.
+math	qm38	There are four rows of nine seats. Seven seats are empty. How many are occupied? Use only digits.
+math	qm39	From a fresh deck of 52 cards, remove all four aces and all four kings. How many remain? Digits only.
+math	qm40	A cyclist covers 18 km each hour. How far in kilometres will she ride in 90 minutes? Give digits only.
+math	qm41	Write only the positive integer whose cube is 125.
+math	qm42	Two identical tickets and a fee of 3 dollars cost 25 dollars together. Give the price per ticket as digits only.
+names	qn35	A ceramic bowl carries the maker's mark "Gülşen". Transcribe the name alone, keeping all accents.
+names	qn36	The register lists a pilot named Sæbjörn and a medic named Neil. Copy only the pilot's name exactly.
+names	qn37	Read "Translation by Żaneta" and reproduce only the translator's first name, with spelling unchanged.
+names	qn38	Mail slot five belongs to Llŷr and slot six to Kim. Return only the name for slot five, exactly as written.
+names	qn39	The ferry manifest lists the cook as हेमन्त. Write just the cook's name in the original script.
+names	qn40	In the credit "Costumes by שירה", which name follows by? Give only the original Hebrew name.
+names	qn41	A seal on the parcel bears the signature 怡萱. Copy the signature alone using exactly those characters.
+names	qn42	The violinist is Павло and the cellist is Mark. Give only the violinist's name in its original alphabet.

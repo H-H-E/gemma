@@ -1,0 +1,25 @@
+id	word	prompt	gold	category
+test-001	explanation	"Give the syllable count for ""explanation"" in English. Respond with a single lowercase number word."	four	syllables
+test-002	purple	When you pronounce purple, how many syllables are there? Use only a lowercase number word.	two	syllables
+test-003	bench	"Give the syllable count for ""bench"" in English. Respond with a single lowercase number word."	one	syllables
+test-004	school	How many syllables do you hear in school? Write only the number as a lowercase word.	one	syllables
+test-005	tornado	When you pronounce tornado, how many syllables are there? Use only a lowercase number word.	three	syllables
+test-006	guide	How many syllables do you hear in guide? Write only the number as a lowercase word.	one	syllables
+test-007	giraffe	How many syllables do you hear in giraffe? Write only the number as a lowercase word.	two	syllables
+test-008	volcano	"Give the syllable count for ""volcano"" in English. Respond with a single lowercase number word."	three	syllables
+test-009	reputation	When you pronounce reputation, how many syllables are there? Use only a lowercase number word.	four	syllables
+test-010	leaf	"Give the syllable count for ""leaf"" in English. Respond with a single lowercase number word."	one	syllables
+test-011	dinosaur	"Give the syllable count for ""dinosaur"" in English. Respond with a single lowercase number word."	three	syllables
+test-012	muffin	"Give the syllable count for ""muffin"" in English. Respond with a single lowercase number word."	two	syllables
+test-013	lavender	How many syllables do you hear in lavender? Write only the number as a lowercase word.	three	syllables
+test-014	cucumber	When you pronounce cucumber, how many syllables are there? Use only a lowercase number word.	three	syllables
+test-015	mouse	When you pronounce mouse, how many syllables are there? Use only a lowercase number word.	one	syllables
+test-016	technology	"Give the syllable count for ""technology"" in English. Respond with a single lowercase number word."	four	syllables
+test-017	clock	When you pronounce clock, how many syllables are there? Use only a lowercase number word.	one	syllables
+test-018	combination	How many syllables do you hear in combination? Write only the number as a lowercase word.	four	syllables
+test-019	democracy	When you pronounce democracy, how many syllables are there? Use only a lowercase number word.	four	syllables
+test-020	orchestra	How many syllables do you hear in orchestra? Write only the number as a lowercase word.	three	syllables
+test-021	kitchen	How many syllables do you hear in kitchen? Write only the number as a lowercase word.	two	syllables
+test-022	signal	"Give the syllable count for ""signal"" in English. Respond with a single lowercase number word."	two	syllables
+test-023	destination	How many syllables do you hear in destination? Write only the number as a lowercase word.	four	syllables
+test-024	turtle	When you pronounce turtle, how many syllables are there? Use only a lowercase number word.	two	syllables

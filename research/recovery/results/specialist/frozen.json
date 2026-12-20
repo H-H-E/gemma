@@ -1,0 +1,12 @@
+{
+  "recipes/guarded.json": "4278d8acf378fd5417a5389eaf55184c1a97eef4ff10320754b9967364d5f804",
+  "recipes/syllables.json": "9474252292a6ed52cdbe0399801403735fec88fd6fac36b31956594b0d1bbdca",
+  "special.cpp": "b6eac5090cf57121ccecbb528063b7ca62e6143f82c39fd5ce95f37ba4a1f371",
+  "special_fit.py": "ed92e76788b55d9632e4b8b4a6561c78e74a804232424fe2cca48f5d6bbd933e",
+  "special_inputs.py": "3d5c445ddeec01f34bcd9ece4b74c18690a6290e4af0ddd773131a101dbd3c65",
+  "results/specialist/validation.csv": "e4051afbc7e4298fc2e9f83c9060accad44cf630ee667f769f14807f91dace11",
+  "specialist/train.tsv": "9e75009ccbfebfaf946a791db1f44bf82e22c6b1e21a54f4b5e3416c8651382c",
+  "specialist/val.tsv": "52ac27a8a80e4702be83e30ad68e193adb59ebbad96b5a92424b3d6c60c8f1c3",
+  "specialist/test.tsv": "2f7f49772108955b8cbd0b8f068c00393d5ef83abeef2e71bd7a30f7d3fc89aa",
+  "specialist/test-controls.tsv": "f344c8f3af91b8c88e50e2a7f3ce386c2a17d22b71d0c4abcbc0c95318131195"
+}

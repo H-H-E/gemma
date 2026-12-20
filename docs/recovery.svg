@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="570" viewBox="0 0 1080 570" role="img"><title>Matched savings and text loss on 176 unseen texts</title><rect width="1080" height="570" fill="#fbfcfb"/>
+<text x="34" y="40" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="25" fill="#192f42" text-anchor="start">Gemma 4 E2B IT   /   Fixed-width restoration</text>
+<text x="34" y="71" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="18" fill="#506779" text-anchor="start">Same-format storage savings and changes in bits per byte on 176 texts</text>
+<text x="34" y="121" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="17" fill="#506779" text-anchor="start">Model</text>
+<text x="267" y="121" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="17" fill="#506779" text-anchor="start">Saved</text>
+<text x="384" y="121" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="17" fill="#506779" text-anchor="start">Lost¹</text>
+<text x="479" y="121" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="17" fill="#506779" text-anchor="start">Text loss with 95% interval</text>
+<text x="932" y="121" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="17" fill="#506779" text-anchor="start">Change</text>
+<rect x="24" y="334" width="1030" height="45" fill="#e0f2eb"/>
+<path d="M480 138 L480 477" stroke="#dae3e8" stroke-width="1"/>
+<text x="480" y="498" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="15" fill="#506779" text-anchor="middle">0%</text>
+<path d="M563.0 138 L563.0 477" stroke="#dae3e8" stroke-width="1"/>
+<text x="563.0" y="498" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="15" fill="#506779" text-anchor="middle">0.5%</text>
+<path d="M646 138 L646 477" stroke="#cc7042" stroke-width="2"/>
+<text x="646" y="498" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="15" fill="#506779" text-anchor="middle">1%</text>
+<path d="M729.0 138 L729.0 477" stroke="#dae3e8" stroke-width="1"/>
+<text x="729.0" y="498" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="15" fill="#506779" text-anchor="middle">1.5%</text>
+<path d="M812 138 L812 477" stroke="#dae3e8" stroke-width="1"/>
+<text x="812" y="498" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="15" fill="#506779" text-anchor="middle">2%</text>
+<path d="M895.0 138 L895.0 477" stroke="#dae3e8" stroke-width="1"/>
+<text x="895.0" y="498" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="15" fill="#506779" text-anchor="middle">2.5%</text>
+<text x="34" y="170" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="18" fill="#192f42" text-anchor="start">Old allocation</text>
+<text x="267" y="170" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="18" fill="#192f42" text-anchor="start">48.04%</text>
+<text x="404" y="170" font-family="DejaVu Sans,Arial,sans-serif" font-weight="600" font-size="18" fill="#192f42" text-anchor="middle">1</text>
+<path d="M573.6074 164 L851.6242 164" stroke="#192f42" stroke-width="2"/>
+<path d="M573.6074 159 L573.6074 169" stroke="#192f42" stroke-width="2"/>
+<path d="M851.6242 159 L851.6242 169" stroke="#192f42" stroke-width="2"/>
+<circle cx="709.22442" cy="164" r="6" fill="#192f42"/>
+<text x="932" y="170" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="18" fill="#192f42" text-anchor="start">+1.38%</text>
+<text x="34" y="218" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="18" fill="#192f42" text-anchor="start">Frequency</text>
+<text x="267" y="218" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="18" fill="#192f42" text-anchor="start">46.97%</text>
+<text x="404" y="218" font-family="DejaVu Sans,Arial,sans-serif" font-weight="600" font-size="18" fill="#192f42" text-anchor="middle">0</text>
+<path d="M564.6268 212 L820.0344 212" stroke="#192f42" stroke-width="2"/>
+<path d="M564.6268 207 L564.6268 217" stroke="#192f42" stroke-width="2"/>
+<path d="M820.0344 207 L820.0344 217" stroke="#192f42" stroke-width="2"/>
+<circle cx="685.23576" cy="212" r="6" fill="#192f42"/>
+<text x="932" y="218" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="18" fill="#192f42" text-anchor="start">+1.24%</text>
+<text x="34" y="266" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="18" fill="#192f42" text-anchor="start">Isolated impact</text>
+<text x="267" y="266" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="18" fill="#192f42" text-anchor="start">46.97%</text>
+<text x="404" y="266" font-family="DejaVu Sans,Arial,sans-serif" font-weight="600" font-size="18" fill="#192f42" text-anchor="middle">1</text>
+<path d="M558.0864 260 L812.1162 260" stroke="#192f42" stroke-width="2"/>
+<path d="M558.0864 255 L558.0864 265" stroke="#192f42" stroke-width="2"/>
+<path d="M812.1162 255 L812.1162 265" stroke="#192f42" stroke-width="2"/>
+<circle cx="679.32782" cy="260" r="6" fill="#192f42"/>
+<text x="932" y="266" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="18" fill="#192f42" text-anchor="start">+1.20%</text>
+<text x="34" y="314" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="18" fill="#192f42" text-anchor="start">Adaptive</text>
+<text x="267" y="314" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="18" fill="#192f42" text-anchor="start">46.97%</text>
+<text x="404" y="314" font-family="DejaVu Sans,Arial,sans-serif" font-weight="600" font-size="18" fill="#192f42" text-anchor="middle">0</text>
+<path d="M539.7102 308 L741.0516 308" stroke="#192f42" stroke-width="2"/>
+<path d="M539.7102 303 L539.7102 313" stroke="#192f42" stroke-width="2"/>
+<path d="M741.0516 303 L741.0516 313" stroke="#192f42" stroke-width="2"/>
+<circle cx="634.05796" cy="308" r="6" fill="#192f42"/>
+<text x="932" y="314" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="18" fill="#192f42" text-anchor="start">+0.93%</text>
+<text x="34" y="362" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="18" fill="#087765" text-anchor="start">Spelling-aware</text>
+<text x="267" y="362" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="18" fill="#087765" text-anchor="start">46.97%</text>
+<text x="404" y="362" font-family="DejaVu Sans,Arial,sans-serif" font-weight="600" font-size="18" fill="#087765" text-anchor="middle">0</text>
+<path d="M513.5154 356 L710.989 356" stroke="#087765" stroke-width="2"/>
+<path d="M513.5154 351 L513.5154 361" stroke="#087765" stroke-width="2"/>
+<path d="M710.989 351 L710.989 361" stroke="#087765" stroke-width="2"/>
+<circle cx="604.84362" cy="356" r="6" fill="#087765"/>
+<text x="932" y="362" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="18" fill="#087765" text-anchor="start">+0.75%</text>
+<text x="34" y="410" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="18" fill="#192f42" text-anchor="start">Lean</text>
+<text x="267" y="410" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="18" fill="#192f42" text-anchor="start">50.74%</text>
+<text x="404" y="410" font-family="DejaVu Sans,Arial,sans-serif" font-weight="600" font-size="18" fill="#192f42" text-anchor="middle">0</text>
+<path d="M584.9452 404 L850.0306 404" stroke="#192f42" stroke-width="2"/>
+<path d="M584.9452 399 L584.9452 409" stroke="#192f42" stroke-width="2"/>
+<path d="M850.0306 399 L850.0306 409" stroke="#192f42" stroke-width="2"/>
+<circle cx="712.33194" cy="404" r="6" fill="#192f42"/>
+<text x="932" y="410" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="18" fill="#192f42" text-anchor="start">+1.40%</text>
+<text x="34" y="458" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="18" fill="#192f42" text-anchor="start">Lean + rank 16</text>
+<text x="267" y="458" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="18" fill="#192f42" text-anchor="start">50.74%</text>
+<text x="404" y="458" font-family="DejaVu Sans,Arial,sans-serif" font-weight="600" font-size="18" fill="#192f42" text-anchor="middle">0</text>
+<path d="M589.1118 452 L856.6705999999999 452" stroke="#192f42" stroke-width="2"/>
+<path d="M589.1118 447 L589.1118 457" stroke="#192f42" stroke-width="2"/>
+<path d="M856.6705999999999 447 L856.6705999999999 457" stroke="#192f42" stroke-width="2"/>
+<circle cx="717.3268800000001" cy="452" r="6" fill="#192f42"/>
+<text x="932" y="458" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="18" fill="#192f42" text-anchor="start">+1.43%</text>
+<text x="34" y="533" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="16" fill="#506779" text-anchor="start">¹ Previously correct answers lost out of 46. Orange line marks the 1% pooled loss tolerance.</text>
+<text x="34" y="555" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="15" fill="#506779" text-anchor="start">Intervals use paired document resampling. Template dependence limits their interpretation.</text>
+</svg>

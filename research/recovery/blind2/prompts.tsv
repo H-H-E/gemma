@@ -1,0 +1,33 @@
+category	id	prompt
+general	qg27	In the phrase "a flock of geese", which single word is the collective noun? Return only the lowercase word.
+general	qg28	A parcel travels from Oslo to Bergen by way of Voss. Give only the name of the intermediate stop.
+general	qg29	What is the usual one-word English term for a young goat? Reply with just the three-letter lowercase word.
+general	qg30	The words "hear" and "here" sound alike. Which one means to perceive sound? Give only the lowercase spelling.
+general	qg31	A recipe calls for a citrus fruit. Choose between lemon and peach and write just the lowercase fruit name.
+general	qg32	If yesterday was Saturday, what day is tomorrow? Output only the full English weekday name.
+general	qg33	Supply the missing lowercase article in "We spotted ___ eagle above the ridge." Write only a or an.
+general	qg34	From the list tin, iron, silver, which metal has the chemical symbol Fe? Return its lowercase name only.
+code	qc27	What word is printed by Python's print('bread'.replace('b', 't'))? Give only the printed word.
+code	qc28	What is the decimal value of the hexadecimal integer 0x1F? Respond with digits alone.
+code	qc29	For the Python tuple (10, 20, 30, 40), what is the index of 30 when counting from zero? Write only the digit.
+code	qc30	Which HTML element name denotes an unordered list, ul or ol? Write just its two lowercase letters.
+code	qc31	JavaScript evaluates 4 === '4' to which Boolean literal? Give the single lowercase literal only.
+code	qc32	Which Python keyword immediately exits the innermost loop, break or continue? Give only the lowercase keyword.
+code	qc33	For a file opened in Python, which single-letter mode means append rather than overwrite? Return the lowercase letter alone.
+code	qc34	The Python expression 'notebook'.find('book') returns what integer? Give a single digit only.
+math	qm27	A rectangular mat is 9 cm by 12 cm. Give its diagonal length in centimetres as digits only.
+math	qm28	Four equal payments total 148 dollars. Write only the number of dollars in one payment.
+math	qm29	A diver moves from 7 metres below sea level to 2 metres above it. How many metres did the diver rise? Give a single digit.
+math	qm30	A box contains 4 green and 7 yellow beads. Without looking, how many must you take to guarantee at least one green bead? Give one digit.
+math	qm31	How many degrees does a minute hand turn in 20 minutes? Answer with the number alone.
+math	qm32	What is the median of 18, 4, 7, 30 and 11? Write only the digits.
+math	qm33	A tap fills 6 buckets in 8 minutes at a constant rate. How many buckets can it fill in 20 minutes? Write digits alone.
+math	qm34	If two identical notebooks and a 3 dollar pen cost 19 dollars together, what is the cost of one notebook in dollars? Reply with a single digit.
+names	qn27	A handwritten receipt gives the buyer as Łukasz. Transcribe only the buyer's name, keeping the first letter unchanged.
+names	qn28	The baker marked one loaf for Ásdís before opening the stall. Write only the intended recipient's name, preserving every accent.
+names	qn29	In the log entry "16:10 — arrived — Şirin", identify the arrival by copying only the name exactly.
+names	qn30	The entry marked "Soloist" contains the name Dženan. Repeat just that name with the original diacritic.
+names	qn31	Between the slashes in the route log is the pilot's name /민서/. Give only the two Korean characters.
+names	qn32	A tile in the courtyard is inscribed with the name Լուսինե. Reproduce that name alone in Armenian.
+names	qn33	The upper berth is occupied by יערה. Output only the occupant's name exactly as shown in Hebrew.
+names	qn34	The final line of a concert review reads "Photography by माधवी". Copy just the photographer's name using the original script.

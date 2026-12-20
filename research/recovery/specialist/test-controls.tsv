@@ -1,0 +1,13 @@
+id	word	prompt	gold	category
+test-controls-001	fox grape map	"Count the words in ""fox grape map"". Reply with a single lowercase number word."	three	control
+test-controls-002	fox	"Count the words in ""fox"". Reply with a single lowercase number word."	one	control
+test-controls-003	9-5	What is 9 minus 5? Give only one lowercase number word.	four	control
+test-controls-004	fox grape	"Count the words in ""fox grape"". Reply with a single lowercase number word."	two	control
+test-controls-005	fox grape map ink	"Count the words in ""fox grape map ink"". Reply with a single lowercase number word."	four	control
+test-controls-006	go	"How many letters are in ""go""? Reply with one lowercase number word."	two	control
+test-controls-007	9-7	What is 9 minus 7? Give only one lowercase number word.	two	control
+test-controls-008	7-4	What is 7 minus 4? Give only one lowercase number word.	three	control
+test-controls-009	8-7	What is 8 minus 7? Give only one lowercase number word.	one	control
+test-controls-010	a	"How many letters are in ""a""? Reply with one lowercase number word."	one	control
+test-controls-011	kite	"How many letters are in ""kite""? Reply with one lowercase number word."	four	control
+test-controls-012	red	"How many letters are in ""red""? Reply with one lowercase number word."	three	control

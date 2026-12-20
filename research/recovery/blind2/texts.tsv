@@ -1,0 +1,49 @@
+category	id	text
+general	g49	A red thread ran along the edge of the sail where the canvas had begun to fray.
+general	g50	The museum keeps a small drawer of unidentified photographs for visitors who might recognize a relative.
+general	g51	Even in the height of summer, a patch of snow lingered beneath the overhanging ledge.
+general	g52	The librarian slipped a thin strip of acid-free paper between the two brittle pages of the atlas.
+general	g53	At the sound of the first distant rumble, the cricketers carried their equipment into the pavilion.
+general	g54	The courier mistook the converted chapel for a house and pushed the invitation through the wrong letterbox.
+general	g55	A handful of dried mushrooms gave the broth a deeper flavour than I had expected.
+general	g56	The terraced fields look like narrow ribbons when viewed from the footpath above the valley.
+general	g57	By lunchtime the queue outside the repair shop had stretched around the corner of the block.
+general	g58	We noticed a faint smell of cedar as soon as the lid came off the old trunk.
+general	g59	The blank space at the end of the programme gave the audience room to jot down questions.
+general	g60	Sunlight caught the ripples on the canal and sent wavering reflections across the kitchen ceiling.
+code	c49	To reproduce the rendering bug, resize the sidebar until the longest filename wraps onto a second line.
+code	c50	The call to dict.fromkeys keeps only the first occurrence of each item in the ordered input.
+code	c51	Our nightly report groups the records by account_id before counting the number of successful deliveries.
+code	c52	Putting the cursor after the closing parenthesis made the editor highlight the corresponding opening bracket.
+code	c53	The command git diff --stat gives a short overview of changes in the working tree.
+code	c54	A missing await caused the browser to show the loading message after the data had arrived.
+code	c55	We store the telescope's calibration date as an ISO string and format it separately for display.
+code	c56	The query returned zero rows because the date in the test fixture fell outside the chosen interval.
+code	c57	With flex-wrap enabled, the last two buttons move below the search box on narrow screens.
+code	c58	A trailing newline in the expected output made an otherwise identical pair of files fail comparison.
+code	c59	The Rust compiler warned that the variable named current_depth was assigned a value it never read.
+code	c60	Three entries in the settings file override the default timeout for a slow connection.
+math	m49	If the third bar reaches forty on the vertical axis, the increase over the previous month is eight units.
+math	m50	We measured the diameter twice because the first reading seemed too large for the drawing.
+math	m51	The decimal expansion repeats after the first two digits to the right of the decimal point.
+math	m52	At a fixed rate of pay, the graph of total earnings against hours worked passes through the origin.
+math	m53	Each successive ring around the square tile adds four more tiles than the ring before it.
+math	m54	The first train had a longer journey, even though its average speed was higher.
+math	m55	A sheet of tracing paper made it easier to check whether the two triangles were congruent.
+math	m56	Multiplying both sides of the inequality by a negative number reverses the direction of the comparison.
+math	m57	Only a quarter of the original balance remained after the final instalment was withdrawn.
+math	m58	One of the survey responses was counted twice because the same person had used two different addresses.
+math	m59	Three consecutive odd integers always have a sum equal to three times the middle integer.
+math	m60	The ratio of shaded to unshaded squares stayed constant as we enlarged the checkerboard pattern.
+names	n49	The recipe for walnut bread came from Věra Havlíková, who wrote the quantities in the margin.
+names	n50	I promised to return the canoe to Pēteris Ozoliņš before the first storm of autumn.
+names	n51	At the far end of the workshop, Maëlle Guérin was testing a newly sharpened chisel.
+names	n52	Two letters from Jónína Sigurðardóttir reached the island on the last ferry before Christmas.
+names	n53	The volunteer coordinator asked Đỗ Quỳnh to translate the directions for the visiting musicians.
+names	n54	A copper engraving by Šime Kovačić hangs above the fireplace in the old dining room.
+names	n55	A photograph taken by زينب منصور shows the narrow footbridge before the flood washed it away.
+names	n56	The coach told Оксана Бондаренко to save her energy for the steep climb beyond the bend.
+names	n57	On the first page, 小野澪 drew a tiny sketch of a crane standing in the shallows.
+names	n58	The translator consulted ศิริพร about the precise wording of the inscription on the stone gate.
+names	n59	A folded card bearing the name അഞ്ജലി was tucked behind the frame of the mirror.
+names	n60	The research assistant sent the revised index to 謝文琪 before leaving the office on Friday.

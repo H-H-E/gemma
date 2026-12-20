@@ -1,0 +1,40 @@
+{
+  "tags": [
+    "orig",
+    "old",
+    "freq",
+    "impact",
+    "adaptive",
+    "script",
+    "lean",
+    "lean_lora"
+  ],
+  "primary": "script",
+  "selection": "development answer losses, screen failure, worst group delta, pooled delta in that order",
+  "files": {
+    "PROTOCOL.md": "0a2c8fc1f7dcdf9779b7849b74d6f5723cf12ecea8d4cc70f5eb27db91d003fe",
+    "prepare.py": "0842365233bd3884eee58233b6127c4e821016fdc564b615f448f722a371555b",
+    "score_model.cpp": "0215b55ef607051a9054b98dd8534fe2502ed546adeb1d8f5c7f92609751c074",
+    "model.hpp": "c2339bb3c4d5ef6d5bf219ba8cfc82b7f95c4b5ffd13618cb543a5a7c5e2edd8",
+    "fit.py": "44b8caf8e73bd55e5da7076105d969f67912d0151ea7803d560893e80342f554",
+    "build.py": "b4f921db3151e292b92db4cbd92502760f073a80349027fd0da870836087c86a",
+    "results/impact.csv": "09829f65eb821626f53946f01e103677a2202aa5df007a4d9458aa5afa55cdee",
+    "results/dev/summary.csv": "73e4444c8f4bd11a55dfcca2ac025a0e2708015cedafad65359e082751138411",
+    "results/dev/details.csv": "c6c05d3a169528847e7725935f6e3fc42a70b1138b7b47fdc29bc8ee817af452",
+    "recipes/freq.json": "97f8aa75e0b580e346af860b513242829d4ef4e704fb57972992c29091520898",
+    "recipes/impact.json": "93a52325d667dd781b7b8c0c064dde4dbbf69b85e742f7707de1af178ba9ac00",
+    "recipes/adaptive.json": "679c0084434aad550d2f3952a68dd52e71b5f46bed6c60e7a515f07a3ce66661",
+    "recipes/script.json": "c08c0cdeacb48f4eb718a71a692f6b12932fa8c67da897b541859a8ab5f01a17",
+    "recipes/lean.json": "42d53ef54abab319f30cbf8fc0904927b6545125dcdbe3986a0017b8d360a0e6",
+    "recipes/lean_lora.json": "2e87e24a743b893f7e9f00e94c1f8dc67771fa12f6bed32bb18bcd6b8a1f2852",
+    "blind1/prompts.tsv": "0dab8f0bd80972294b44f4d8cbbc366bc70811837789c8b8405a03e9cb9de55e",
+    "blind1/gold.tsv": "78d5d0f343b12c0c9f067fd943abcc0aeba12bcfe45452e95dec1cd8e0957669",
+    "blind1/texts.tsv": "f6a8b72dd6cd4857056cbbb2a0188b38f78f15209386bf20a19279df59e10ecd",
+    "blind2/prompts.tsv": "3138a5487c1bca7ab612135d5a40bd4d7f337eb286198dc4161df10c844233b4",
+    "blind2/gold.tsv": "9c056363b327e7cd4522a8a6ebee0d30e802d087db51151df14772b2c2581e8a",
+    "blind2/texts.tsv": "95cb69bfa1ea31b92a6b82db3df57b05f5ce1aceb855e7c27b6ec73ebdb112e6",
+    "synthetic/train.tsv": "fe91025cf9524713bc3e48f0c04593795c5221ae450ce661836e50828f6855a1",
+    "synthetic/train_chat.tsv": "c12aa046bd978c813d12ee3f1a65b6091e0e137c3e6793acff9f2f829852c734",
+    "synthetic/dev.tsv": "a402ab014b4d162bff297d21859f6139157e685197348bf25292435a3c339ba0"
+  }
+}

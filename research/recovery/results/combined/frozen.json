@@ -1,0 +1,10 @@
+{
+  "results/bridge_lock.json": "1cbce95e2d972aced36d46dee00abf41d3051d0397e0897d18dc451a4409240a",
+  "results/specialist/rep_frozen.json": "63ad0f25fb2fe347c661b96c183f7780bcaf9729632e68ded5c9b07458f82ddf",
+  "recipes/guarded.json": "4278d8acf378fd5417a5389eaf55184c1a97eef4ff10320754b9967364d5f804",
+  "recipes/bridge.json": "91a30fc394f124afdc393d91cd2249b45ed9841f63d93f5e4ec8a5993aa7da5b",
+  "special.cpp": "b6eac5090cf57121ccecbb528063b7ca62e6143f82c39fd5ce95f37ba4a1f371",
+  "combine.py": "329c2e6250c0b577fe9d57624e84481f7adedb2f56db30476fca5390eb722299",
+  "combine.sh": "20fafcee0dd573641d56fe2269ee7647d35d535033d5c2b718f04accfede2ce4",
+  "ordered_prompts_sha256": "5705eed6123b92ec8a0e575fe3c2e5a365a87021fc7da671ebbadd96076e7dd0"
+}

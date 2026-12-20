@@ -1,0 +1,49 @@
+category	id	text
+general	g37	By dawn the tide had exposed a row of weathered pilings that nobody remembered seeing last winter.
+general	g38	The watchmaker tipped a single brass cog from a paper envelope onto the square of black velvet.
+general	g39	After the power came back, every clock in the bakery showed a slightly different time.
+general	g40	Under the peeling wallpaper we found a pencilled list of heights and a date beside each one.
+general	g41	The conductor asked the second violins to play the opening phrase again, this time without vibrato.
+general	g42	Although the reservoir looked full from the road, a pale band of rock marked the old waterline.
+general	g43	An unsigned correction in the margin sent the archivist back to the ship's original passenger records.
+general	g44	When the kettle began to whistle, the parrot on the windowsill answered with a remarkably similar note.
+general	g45	The first crate of apricots arrived bruised, so we made preserves before unloading the rest.
+general	g46	Several small dents in the greenhouse roof were the only evidence of the overnight hailstorm.
+general	g47	I kept the wrinkled receipt because the shop had promised to replace the cracked handle free of charge.
+general	g48	A freshwater spring feeds the shaded pool at the base of the limestone cliff.
+code	c37	The spreadsheet importer should treat a comma inside a quoted field as part of the customer's address.
+code	c38	The option --dry-run prints the proposed filenames without writing anything to the destination folder.
+code	c39	A stale value in selectedRowId made the preview pane display the record above the highlighted one.
+code	c40	To keep the chart legible, the renderer skips every other tick label below 480px.
+code	c41	Running pytest -k invoice twice exposed a fixture that had left an extra line in the sample file.
+code	c42	Our parser reads the first two bytes as an unsigned little-endian integer before allocating the buffer.
+code	c43	The default branch of the switch statement reports an unknown colour instead of returning a blank swatch.
+code	c44	An empty JSON array and a missing attachments field should produce different icons in the message list.
+code	c45	Passing sep='|' to the reader fixed the column count but left trailing spaces in the last field.
+code	c46	The selector .gallery > figure matches direct children and leaves the nested illustrations alone.
+code	c47	A second call to requestAnimationFrame waits until the browser is ready to paint another frame.
+code	c48	After renaming the source directory, I had to update the relative path in the test runner.
+math	m37	The surveyor marked the midpoint of a diagonal before measuring its distance from each corner of the courtyard.
+math	m38	To compare the two bus routes fairly, we divided each total fare by the distance travelled.
+math	m39	On a map drawn at a scale of one to fifty thousand, a centimetre represents half a kilometre.
+math	m40	The two fractions have different denominators but cover the same length of the paper strip.
+math	m41	Our estimate of the median barely changed when the tallest sunflower grew another nine centimetres.
+math	m42	The second row of the table lists the cumulative number of tickets claimed by noon each day.
+math	m43	Rotating the hexagon through sixty degrees brings every vertex of the regular shape onto another vertex.
+math	m44	The tailor allowed an extra centimetre along both edges of each panel for the seam.
+math	m45	A negative slope means the water level fell as the number of minutes on the horizontal axis increased.
+math	m46	Because the sample included two identical readings, the dot plot shows a pair of points above eleven.
+math	m47	Doubling the radius of the circular pond would quadruple the area covered by water.
+math	m48	The probability of drawing a green bead changed after the first bead was set aside.
+names	n37	On the final evening of the residency, Åshild Mørk opened the studio to visitors from the village.
+names	n38	A handwritten dedication to Dāvis Kalniņš appears on the flyleaf beneath the owner's faded stamp.
+names	n39	Before boarding the night train, Işıl Yücel bought a newspaper and folded it into a fan.
+names	n40	After the last rehearsal, Gaëlle Bréard left the tuning fork in its padded case on the piano.
+names	n41	We first heard about the abandoned orchard from Cătălina Pârvu during a walk along the towpath.
+names	n42	The spare set of keys stayed with Błażej Górski while the neighbours were away for the weekend.
+names	n43	The only recording of the opening night belongs to მარიამ ჯაფარიძე, who sat near the aisle.
+names	n44	An hour before the draw, 오유진 counted the numbered slips and sealed them in a tin.
+names	n45	The stamp in the lower corner tells us that 王雨晴 inspected the porcelain before it left the kiln.
+names	n46	While the passengers looked for loose change, יונתן ברק held the lift for a woman carrying flowers.
+names	n47	I recognized the distinctive handwriting of Նարե Մելիքյան on the back of the folded map.
+names	n48	The final photograph shows رضوى أمين pointing out a distant sail beyond the harbour wall.

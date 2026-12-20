@@ -1,0 +1,17 @@
+id	word	prompt	gold	category
+val-001	comet	In spoken English, how many syllables are in comet? Give the lowercase number word only.	two	syllables
+val-002	conversation	"For the word ""conversation"", count its syllables. Return only the lowercase number word."	four	syllables
+val-003	zebra	"For the word ""zebra"", count its syllables. Return only the lowercase number word."	two	syllables
+val-004	napkin	In spoken English, how many syllables are in napkin? Give the lowercase number word only.	two	syllables
+val-005	book	"For the word ""book"", count its syllables. Return only the lowercase number word."	one	syllables
+val-006	button	"For the word ""button"", count its syllables. Return only the lowercase number word."	two	syllables
+val-007	gorilla	In spoken English, how many syllables are in gorilla? Give the lowercase number word only.	three	syllables
+val-008	kangaroo	In spoken English, how many syllables are in kangaroo? Give the lowercase number word only.	three	syllables
+val-009	knee	In spoken English, how many syllables are in knee? Give the lowercase number word only.	one	syllables
+val-010	moth	"For the word ""moth"", count its syllables. Return only the lowercase number word."	one	syllables
+val-011	operation	In spoken English, how many syllables are in operation? Give the lowercase number word only.	four	syllables
+val-012	paint	In spoken English, how many syllables are in paint? Give the lowercase number word only.	one	syllables
+val-013	melody	"For the word ""melody"", count its syllables. Return only the lowercase number word."	three	syllables
+val-014	caterpillar	"For the word ""caterpillar"", count its syllables. Return only the lowercase number word."	four	syllables
+val-015	buffalo	"For the word ""buffalo"", count its syllables. Return only the lowercase number word."	three	syllables
+val-016	transportation	In spoken English, how many syllables are in transportation? Give the lowercase number word only.	four	syllables

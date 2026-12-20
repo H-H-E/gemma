@@ -1,0 +1,65 @@
+id	word	prompt	gold	category
+train-001	harmonica	Say harmonica aloud. How many syllables? Respond only with the lowercase number word.	four	syllables
+train-002	music	Say music aloud. How many syllables? Respond only with the lowercase number word.	two	syllables
+train-003	tomato	How many syllables does the word tomato have? Answer with one lowercase number word.	three	syllables
+train-004	stone	"Count the syllables in ""stone"". Give just the number in lowercase English words."	one	syllables
+train-005	bicycle	"Count the syllables in ""bicycle"". Give just the number in lowercase English words."	three	syllables
+train-006	calendar	How many syllables are in calendar? Reply with one lowercase number word.	three	syllables
+train-007	elephant	How many syllables are in elephant? Reply with one lowercase number word.	three	syllables
+train-008	alligator	How many syllables are in alligator? Reply with one lowercase number word.	four	syllables
+train-009	umbrella	How many syllables does the word umbrella have? Answer with one lowercase number word.	three	syllables
+train-010	information	How many syllables does the word information have? Answer with one lowercase number word.	four	syllables
+train-011	population	Say population aloud. How many syllables? Respond only with the lowercase number word.	four	syllables
+train-012	asparagus	How many syllables does the word asparagus have? Answer with one lowercase number word.	four	syllables
+train-013	avocado	Say avocado aloud. How many syllables? Respond only with the lowercase number word.	four	syllables
+train-014	rocket	"Count the syllables in ""rocket"". Give just the number in lowercase English words."	two	syllables
+train-015	mint	How many syllables are in mint? Reply with one lowercase number word.	one	syllables
+train-016	holiday	"Count the syllables in ""holiday"". Give just the number in lowercase English words."	three	syllables
+train-017	night	"Count the syllables in ""night"". Give just the number in lowercase English words."	one	syllables
+train-018	lamp	How many syllables does the word lamp have? Answer with one lowercase number word.	one	syllables
+train-019	ribbon	How many syllables does the word ribbon have? Answer with one lowercase number word.	two	syllables
+train-020	gentle	How many syllables are in gentle? Reply with one lowercase number word.	two	syllables
+train-021	jacket	How many syllables are in jacket? Reply with one lowercase number word.	two	syllables
+train-022	butterfly	Say butterfly aloud. How many syllables? Respond only with the lowercase number word.	three	syllables
+train-023	lemon	Say lemon aloud. How many syllables? Respond only with the lowercase number word.	two	syllables
+train-024	macaroni	How many syllables does the word macaroni have? Answer with one lowercase number word.	four	syllables
+train-025	hospital	Say hospital aloud. How many syllables? Respond only with the lowercase number word.	three	syllables
+train-026	pencil	How many syllables are in pencil? Reply with one lowercase number word.	two	syllables
+train-027	calculator	"Count the syllables in ""calculator"". Give just the number in lowercase English words."	four	syllables
+train-028	elevator	How many syllables are in elevator? Reply with one lowercase number word.	four	syllables
+train-029	bridge	How many syllables are in bridge? Reply with one lowercase number word.	one	syllables
+train-030	chair	How many syllables does the word chair have? Answer with one lowercase number word.	one	syllables
+train-031	alphabet	How many syllables does the word alphabet have? Answer with one lowercase number word.	three	syllables
+train-032	thumb	"Count the syllables in ""thumb"". Give just the number in lowercase English words."	one	syllables
+train-033	invitation	How many syllables does the word invitation have? Answer with one lowercase number word.	four	syllables
+train-034	automatic	"Count the syllables in ""automatic"". Give just the number in lowercase English words."	four	syllables
+train-035	desk	How many syllables does the word desk have? Answer with one lowercase number word.	one	syllables
+train-036	monkey	How many syllables does the word monkey have? Answer with one lowercase number word.	two	syllables
+train-037	cinnamon	Say cinnamon aloud. How many syllables? Respond only with the lowercase number word.	three	syllables
+train-038	sharp	How many syllables are in sharp? Reply with one lowercase number word.	one	syllables
+train-039	competition	How many syllables are in competition? Reply with one lowercase number word.	four	syllables
+train-040	gold	Say gold aloud. How many syllables? Respond only with the lowercase number word.	one	syllables
+train-041	blue	How many syllables does the word blue have? Answer with one lowercase number word.	one	syllables
+train-042	animal	"Count the syllables in ""animal"". Give just the number in lowercase English words."	three	syllables
+train-043	coconut	How many syllables are in coconut? Reply with one lowercase number word.	three	syllables
+train-044	basket	"Count the syllables in ""basket"". Give just the number in lowercase English words."	two	syllables
+train-045	cactus	"Count the syllables in ""cactus"". Give just the number in lowercase English words."	two	syllables
+train-046	octopus	"Count the syllables in ""octopus"". Give just the number in lowercase English words."	three	syllables
+train-047	grain	"Count the syllables in ""grain"". Give just the number in lowercase English words."	one	syllables
+train-048	telephone	How many syllables are in telephone? Reply with one lowercase number word.	three	syllables
+train-049	helicopter	"Count the syllables in ""helicopter"". Give just the number in lowercase English words."	four	syllables
+train-050	breeze	How many syllables are in breeze? Reply with one lowercase number word.	one	syllables
+train-051	judge	Say judge aloud. How many syllables? Respond only with the lowercase number word.	one	syllables
+train-052	decoration	Say decoration aloud. How many syllables? Respond only with the lowercase number word.	four	syllables
+train-053	secret	Say secret aloud. How many syllables? Respond only with the lowercase number word.	two	syllables
+train-054	tiger	Say tiger aloud. How many syllables? Respond only with the lowercase number word.	two	syllables
+train-055	planet	How many syllables are in planet? Reply with one lowercase number word.	two	syllables
+train-056	spoon	Say spoon aloud. How many syllables? Respond only with the lowercase number word.	one	syllables
+train-057	robin	How many syllables does the word robin have? Answer with one lowercase number word.	two	syllables
+train-058	education	"Count the syllables in ""education"". Give just the number in lowercase English words."	four	syllables
+train-059	apple	"Count the syllables in ""apple"". Give just the number in lowercase English words."	two	syllables
+train-060	cliff	Say cliff aloud. How many syllables? Respond only with the lowercase number word.	one	syllables
+train-061	pelican	How many syllables does the word pelican have? Answer with one lowercase number word.	three	syllables
+train-062	celebration	How many syllables are in celebration? Reply with one lowercase number word.	four	syllables
+train-063	energy	Say energy aloud. How many syllables? Respond only with the lowercase number word.	three	syllables
+train-064	winter	How many syllables does the word winter have? Answer with one lowercase number word.	two	syllables

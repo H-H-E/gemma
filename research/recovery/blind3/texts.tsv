@@ -1,0 +1,49 @@
+category	id	text
+general	g61	The puppeteer kept a spare set of strings in a biscuit tin just behind the painted scenery.
+general	g62	By the end of the pottery class, a fine layer of clay had settled on the cuffs of my shirt.
+general	g63	At low tide you can still see the iron rings where fishing boats once tied up for the night.
+general	g64	Nobody noticed the missing tooth on the brass cog until the music box began to skip a note.
+general	g65	The stained glass was packed between sheets of cork for the journey back to the cathedral.
+general	g66	A century of readers had worn a shallow groove in the step outside the reference library.
+general	g67	After several hours in the sun, the wax seal softened enough to take the imprint of a thumb.
+general	g68	Fog muffled the clatter of hooves as the last carriage passed beneath the railway bridge.
+general	g69	The young hawk circled the orchard twice before landing on the handle of a rusty plough.
+general	g70	As the dough rose, a faint smell of rosemary drifted through the open door of the bakery.
+general	g71	Each witness gave a slightly different account of the moment the chandelier went dark.
+general	g72	The landlady had sewn a narrow pocket into the curtain to hold a lead weight at each end.
+code	c61	Our calendar widget shows the wrong weekday whenever the browser starts in a different time zone.
+code	c62	In a Unix pipeline, the vertical bar connects the output of one command to the input of the next.
+code	c63	The export job generated a valid archive, but its contents were sorted by date instead of path.
+code	c64	We put a breakpoint inside the event handler and clicked the blue icon to inspect the call stack.
+code	c65	The constructor accepts an optional callback that runs immediately after a successful upload.
+code	c66	An empty dictionary is a valid value here, so check for None before assigning the default.
+code	c67	One stray tab in the indentation made the Python interpreter reject the entire function.
+code	c68	Preview builds use a disposable database that the test runner fills with fictional customer records.
+code	c69	The last patch restored support for filenames containing spaces and leading punctuation.
+code	c70	Use the network inspector to confirm that the response includes a valid content type header.
+code	c71	The parser treats a pair of adjacent quotation marks as one literal quote inside a quoted field.
+code	c72	We moved the cursor to the beginning of the file before reading the first block a second time.
+math	m61	Each small cube has six faces, but some of those faces disappear from view when the cubes touch.
+math	m62	Halving the radius of a circular pond reduces its surface area to a quarter of the original.
+math	m63	When the two columns add up to different totals, start by checking the numbers in parentheses.
+math	m64	A negative slope means the line falls as you move from left to right across the coordinate grid.
+math	m65	The twins each saved a third of their allowance and spent the remainder on secondhand books.
+math	m66	All the fractions on the top row have the same denominator, so their numerators determine the order.
+math	m67	A tally mark in the final column represents ten more visitors than a mark in the first column.
+math	m68	The probability of drawing a red tile changed as soon as we put the blue tile back in the bag.
+math	m69	On the enlarged map, three centimetres separate two villages that lie six kilometres apart.
+math	m70	The missing angle in the triangle must be acute because one of the other angles is already obtuse.
+math	m71	Both teams finished with an even number of points despite scoring an odd number in each half.
+math	m72	To estimate the cost of the fence, we subtracted the width of the gate from the total perimeter.
+names	n61	When the bassoon fell silent, Šárka Křížová lifted her baton and asked the strings to begin again.
+names	n62	At the ferry office, Þórdís Bjarnadóttir pinned a handwoven ribbon to the notice board.
+names	n63	The faded photograph shows Đặng Thị Thắm carrying a basket of green mangoes up the steps.
+names	n64	As a child, Łucja Węgrzyn spent every winter holiday learning to carve tiny wooden animals.
+names	n65	The sound engineer, Dănuț Pârvu, held a microphone near the mouth of the old marble cistern.
+names	n66	Visitors can watch Ağabəy Əliyev polish the copper trays in his workshop on Friday mornings.
+names	n67	A pencilled note from ගීතා පෙරේරා reminded the editor to include a map inside the front cover.
+names	n68	The first person to try the restored printing press was a local bookbinder named Βάσω Λύτρα.
+names	n69	At the opening reception, ნინო ჩხეიძე served little pastries filled with walnuts and honey.
+names	n70	A folded theatre programme slipped out of the atlas that 윤희정 had borrowed from her uncle.
+names	n71	The station clerk asked سُهى نَصّار to put a luggage label on the outside of the violin case.
+names	n72	At sunrise, Անի Խաչատրյան took the first reading from a rain gauge on the hillside.

@@ -1,0 +1,4 @@
+tag,bytes,saved_pct,bpb,delta_pct,ci_low,ci_high,worst_pct,top_changed,positions,correct,prompts,lost,gained,replies_changed,first_ms,peak_kib,passes
+orig,3041378400,0.0,1.8079004,0.0,0.0,0.0,0.0,0,1829,24,32,0,0,0,244.95,2033836,0
+lean,1411991831,53.57395,1.8433737,1.96213,0.7364,3.4534,6.97454,246,1829,23,32,1,0,4,254.0,2100788,0
+bridge,1433246999,52.87508,1.8367856,1.59772,0.5736,2.7126,5.26233,225,1829,23,32,1,0,4,212.79,2101320,0

@@ -1,0 +1,5 @@
+# Matched-size follow-up
+
+After examining aggregate results on the first two panels, freeze a single intervention to test the cost of protecting short spellings at a stricter budget. Those two panels become exploratory for this follow-up. The budget is half the byte-verified E2C version of the original. Keep the 18,432 exact lean rows and add 3,552 from the script candidate using training traffic, Unicode combining marks and short orthographic units. The algorithm has no access to testing tokens. No tuning on the new test.
+
+Evaluate a fresh authored third panel with the same 48 texts, 32 questions and a further 40 PUD sentences at offset 2 mod 25. Use original, lean and bridge on the identical requests. Publish all outcomes. Preserve the previous quality thresholds and require both a measured same-codec reduction of at least 50% and no increase in bit width. Do not consider one new panel sufficient to reverse an earlier failure or prove quality equality. Separately test the unchanged specialist on the new model on the already used syllable diagnostics, if time permits, labeled as retrospective.

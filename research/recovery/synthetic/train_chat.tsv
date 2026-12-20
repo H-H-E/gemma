@@ -1,0 +1,161 @@
+category	id	prompt	gold
+general	chat-general-033	Study card: Triton → Neptune, Ganymede → Jupiter. Which label follows Triton? Reply with one word.	Neptune
+math	chat-math-008	I double 21 then subtract 4. What is the result? Give only the integer.	38
+code	chat-code-008	Python assigns exposureTime = 44. What is exposureTime // 6? Reply with the integer only.	7
+math	chat-math-033	I double 38 then subtract 13. What is the result? Give only the integer.	63
+code	chat-code-024	Python sets outputDir = 21 and invoice_total = 15. Evaluate outputDir % invoice_total. Give only the integer.	6
+math	chat-math-013	A rectangle has sides 3 cm and 42 cm. What is its area in square centimetres? Digits only.	126
+names	chat-names-027	Editor Alistair approved a sketch by दीपक. Return only the artist's name, preserving spelling.	दीपक
+general	chat-general-028	Study card: Ganymede → Jupiter, Triton → Neptune. Which label follows Ganymede? Reply with one word.	Jupiter
+code	chat-code-031	Python assigns loadJSON = 38. What is loadJSON // 6? Reply with the integer only.	6
+math	chat-math-006	I double 27 then subtract 9. What is the result? Give only the integer.	45
+general	chat-general-029	The list pairs quadrilateral with four and heptagon with seven. Which word belongs with heptagon? One word only.	seven
+code	chat-code-011	Python assigns tableRow = 31. What is tableRow // 3? Reply with the integer only.	10
+code	chat-code-018	Python assigns parseURL = 40. What is parseURL // 2? Reply with the integer only.	20
+code	chat-code-009	Python assigns parseURL = 48. What is parseURL // 5? Reply with the integer only.	9
+math	chat-math-012	A box has 35 ribbons. Add 11 then remove 3. How many remain? Answer in digits only.	43
+code	chat-code-035	Python assigns displayText = 10. What is displayText // 3? Reply with the integer only.	3
+math	chat-math-039	I double 32 then subtract 5. What is the result? Give only the integer.	59
+code	chat-code-007	Python assigns unit_cost = 8. What is unit_cost // 5? Reply with the integer only.	1
+code	chat-code-023	Python assigns workQueue = 21. What is workQueue // 5? Reply with the integer only.	4
+math	chat-math-001	I double 39 then subtract 4. What is the result? Give only the integer.	74
+math	chat-math-025	A box has 51 cartons. Add 14 then remove 4. How many remain? Answer in digits only.	61
+general	chat-general-005	Glossary entries are precipitation and neutron. Copy the alphabetically earlier entry. Give just that word.	neutron
+names	chat-names-036	Sender 佳音 wrote to recipient Matthias. Copy only the sender's exact name.	佳音
+math	chat-math-005	Júlio divides 18 stools equally between 6 tables. How many per table? Digits only.	3
+general	chat-general-009	Study card: Titan → Saturn, Callisto → Jupiter. Which label follows Titan? Reply with one word.	Saturn
+general	chat-general-013	Glossary entries are chlorophyll and chrysalis. Copy the alphabetically earlier entry. Give just that word.	chlorophyll
+code	chat-code-027	Python assigns itemCount = 39. What is itemCount // 3? Reply with the integer only.	13
+math	chat-math-020	A box has 13 buttons. Add 9 then remove 5. How many remain? Answer in digits only.	17
+code	chat-code-012	Python sets commandLine = 44 and readOnly = 14. Evaluate commandLine % readOnly. Give only the integer.	2
+general	chat-general-035	Glossary entries are archipelago and homonym. Copy the alphabetically earlier entry. Give just that word.	archipelago
+code	chat-code-005	Python sets pathName = 17 and httpStatus = 9. Evaluate pathName % httpStatus. Give only the integer.	8
+names	chat-names-007	Sender 健人 wrote to recipient அருண். Copy only the sender's exact name.	健人
+math	chat-math-017	A rectangle has sides 3 cm and 33 cm. What is its area in square centimetres? Digits only.	99
+math	chat-math-035	I double 33 then subtract 15. What is the result? Give only the integer.	51
+names	chat-names-033	The first visitor was Ольга. The second was نجوى. Repeat just the second name exactly.	نجوى
+names	chat-names-032	The first visitor was Soraya. The second was 도윤. Repeat just the second name exactly.	도윤
+general	chat-general-008	Glossary entries are radius and ribosome. Copy the alphabetically earlier entry. Give just that word.	radius
+math	chat-math-014	A box has 42 books. Add 4 then remove 2. How many remain? Answer in digits only.	44
+names	chat-names-003	Editor Фёдор approved a sketch by József. Return only the artist's name, preserving spelling.	József
+general	chat-general-018	Glossary entries are pollination and cytoplasm. Copy the alphabetically earlier entry. Give just that word.	cytoplasm
+math	chat-math-009	A box has 13 magnets. Add 14 then remove 5. How many remain? Answer in digits only.	22
+names	chat-names-014	Sender 建华 wrote to recipient 玲珑. Copy only the sender's exact name.	建华
+math	chat-math-032	A box has 13 apples. Add 14 then remove 4. How many remain? Answer in digits only.	23
+code	chat-code-036	Python assigns targetFPS = 46. What is targetFPS // 6? Reply with the integer only.	7
+code	chat-code-013	Python sets displayText = 32 and projectRoot = 14. Evaluate displayText % projectRoot. Give only the integer.	4
+names	chat-names-002	Sender 佩珊 wrote to recipient Özlem. Copy only the sender's exact name.	佩珊
+names	chat-names-010	Editor מיכל approved a sketch by 遥. Return only the artist's name, preserving spelling.	遥
+code	chat-code-029	Python assigns byteOffset = 17. What is byteOffset // 6? Reply with the integer only.	2
+general	chat-general-032	Glossary entries are antonym and pollination. Copy the alphabetically earlier entry. Give just that word.	antonym
+code	chat-code-002	Python sets basePath = 13 and minWidth = 4. Evaluate basePath % minWidth. Give only the integer.	1
+math	chat-math-027	I double 52 then subtract 6. What is the result? Give only the integer.	98
+general	chat-general-011	Study card: Io → Jupiter, Titan → Saturn. Which label follows Io? Reply with one word.	Jupiter
+names	chat-names-029	The first visitor was Саша. The second was दीपक. Repeat just the second name exactly.	दीपक
+code	chat-code-021	Python sets targetFPS = 10 and sample_rate = 14. Evaluate targetFPS % sample_rate. Give only the integer.	10
+general	chat-general-014	Glossary entries are velocity and hyphen. Copy the alphabetically earlier entry. Give just that word.	hyphen
+code	chat-code-014	Python assigns upload_path = 32. What is upload_path // 5? Reply with the integer only.	6
+code	chat-code-030	Python assigns searchTerm = 42. What is searchTerm // 6? Reply with the integer only.	7
+names	chat-names-031	Sender 高橋 wrote to recipient Khadija. Copy only the sender's exact name.	高橋
+code	chat-code-039	Python assigns widgetId = 27. What is widgetId // 3? Reply with the integer only.	9
+names	chat-names-025	Sender ரவி wrote to recipient 天宇. Copy only the sender's exact name.	ரவி
+math	chat-math-029	A rectangle has sides 7 cm and 15 cm. What is its area in square centimetres? Digits only.	105
+general	chat-general-027	The list pairs Triton with Neptune and Moon with Earth. Which word belongs with Moon? One word only.	Earth
+general	chat-general-015	The list pairs Moon with Earth and Triton with Neptune. Which word belongs with Triton? One word only.	Neptune
+names	chat-names-035	A parcel went from São Luís to Göteborg. Copy the destination exactly and nothing else.	Göteborg
+names	chat-names-026	Editor Xiǎolóng approved a sketch by Zdeňka. Return only the artist's name, preserving spelling.	Zdeňka
+math	chat-math-026	I double 13 then subtract 15. What is the result? Give only the integer.	11
+math	chat-math-022	Léandre divides 75 brochures equally between 5 tables. How many per table? Digits only.	15
+math	chat-math-040	佩珊 divides 15 brochures equally between 5 tables. How many per table? Digits only.	3
+math	chat-math-010	A rectangle has sides 9 cm and 9 cm. What is its area in square centimetres? Digits only.	81
+general	chat-general-030	Glossary entries are eclipse and troposphere. Copy the alphabetically earlier entry. Give just that word.	eclipse
+general	chat-general-031	Glossary entries are congruence and cell. Copy the alphabetically earlier entry. Give just that word.	cell
+names	chat-names-011	The first visitor was Ανδρέας. The second was مراد. Repeat just the second name exactly.	مراد
+code	chat-code-025	Python sets lineNumber = 24 and minWidth = 10. Evaluate lineNumber % minWidth. Give only the integer.	4
+math	chat-math-034	Søren divides 30 notebooks equally between 3 tables. How many per table? Digits only.	10
+math	chat-math-031	I double 39 then subtract 3. What is the result? Give only the integer.	75
+names	chat-names-004	Editor Guðrún approved a sketch by جلال. Return only the artist's name, preserving spelling.	جلال
+general	chat-general-006	Study card: Enceladus → Saturn, Phobos → Mars. Which label follows Enceladus? Reply with one word.	Saturn
+names	chat-names-005	Editor दीया approved a sketch by 준호. Return only the artist's name, preserving spelling.	준호
+general	chat-general-004	Glossary entries are canyon and chromosphere. Copy the alphabetically earlier entry. Give just that word.	canyon
+code	chat-code-004	Python sets firstName = 41 and temperatureC = 13. Evaluate firstName % temperatureC. Give only the integer.	2
+general	chat-general-039	Study card: C → carbon, N → nitrogen. Which label follows C? Reply with one word.	carbon
+names	chat-names-024	Sender Cécile wrote to recipient 소영. Copy only the sender's exact name.	Cécile
+math	chat-math-038	A rectangle has sides 10 cm and 32 cm. What is its area in square centimetres? Digits only.	320
+general	chat-general-036	Glossary entries are electron and equator. Copy the alphabetically earlier entry. Give just that word.	electron
+general	chat-general-022	Glossary entries are rhythm and weight. Copy the alphabetically earlier entry. Give just that word.	rhythm
+math	chat-math-028	A box has 22 spools. Add 8 then remove 6. How many remain? Answer in digits only.	24
+general	chat-general-025	Glossary entries are bibliography and volume. Copy the alphabetically earlier entry. Give just that word.	bibliography
+names	chat-names-038	The first visitor was Bhoomi. The second was Agnė. Repeat just the second name exactly.	Agnė
+names	chat-names-006	A parcel went from Córdoba to 大连. Copy the destination exactly and nothing else.	大连
+names	chat-names-018	Editor Ανδρέας approved a sketch by 彩花. Return only the artist's name, preserving spelling.	彩花
+names	chat-names-022	The first visitor was Rhiannon. The second was அருண். Repeat just the second name exactly.	அருண்
+names	chat-names-012	Sender Ілля wrote to recipient Søren. Copy only the sender's exact name.	Ілля
+general	chat-general-017	The list pairs Enceladus with Saturn and Ganymede with Jupiter. Which word belongs with Ganymede? One word only.	Jupiter
+math	chat-math-011	A box has 39 bookmarks. Add 7 then remove 3. How many remain? Answer in digits only.	43
+names	chat-names-015	The first visitor was दीपक. The second was Matthias. Repeat just the second name exactly.	Matthias
+names	chat-names-023	The first visitor was มาลี. The second was अजय. Repeat just the second name exactly.	अजय
+code	chat-code-032	Python assigns exposureTime = 38. What is exposureTime // 3? Reply with the integer only.	12
+names	chat-names-008	Editor 天宇 approved a sketch by Ειρήνη. Return only the artist's name, preserving spelling.	Ειρήνη
+general	chat-general-020	Glossary entries are counterpoint and eclipse. Copy the alphabetically earlier entry. Give just that word.	counterpoint
+general	chat-general-019	Glossary entries are amplitude and hemisphere. Copy the alphabetically earlier entry. Give just that word.	amplitude
+general	chat-general-038	Glossary entries are simile and comet. Copy the alphabetically earlier entry. Give just that word.	comet
+names	chat-names-034	The first visitor was शिखा. The second was Agnė. Repeat just the second name exactly.	Agnė
+names	chat-names-019	Editor מיכל approved a sketch by তনয়. Return only the artist's name, preserving spelling.	তনয়
+general	chat-general-021	Study card: Callisto → Jupiter, Phobos → Mars. Which label follows Callisto? Reply with one word.	Jupiter
+general	chat-general-024	Glossary entries are reflection and density. Copy the alphabetically earlier entry. Give just that word.	density
+math	chat-math-004	A rectangle has sides 7 cm and 31 cm. What is its area in square centimetres? Digits only.	217
+general	chat-general-010	Glossary entries are estuary and lithography. Copy the alphabetically earlier entry. Give just that word.	estuary
+code	chat-code-033	Python sets byteOffset = 52 and messageID = 3. Evaluate byteOffset % messageID. Give only the integer.	1
+general	chat-general-007	Glossary entries are solstice and timbre. Copy the alphabetically earlier entry. Give just that word.	solstice
+names	chat-names-017	Editor Θάνος approved a sketch by Matthias. Return only the artist's name, preserving spelling.	Matthias
+code	chat-code-038	Python assigns upload_path = 27. What is upload_path // 3? Reply with the integer only.	9
+general	chat-general-003	Study card: Moon → Earth, Phobos → Mars. Which label follows Moon? Reply with one word.	Earth
+math	chat-math-016	I double 14 then subtract 13. What is the result? Give only the integer.	15
+general	chat-general-023	Glossary entries are stalagmite and syncopation. Copy the alphabetically earlier entry. Give just that word.	stalagmite
+code	chat-code-028	Python sets socketTimeout = 44 and endTime = 6. Evaluate socketTimeout % endTime. Give only the integer.	2
+names	chat-names-040	Editor Արամ approved a sketch by عائشة. Return only the artist's name, preserving spelling.	عائشة
+names	chat-names-016	Sender Anouk wrote to recipient 현우. Copy only the sender's exact name.	Anouk
+general	chat-general-001	Study card: quadrilateral → four, heptagon → seven. Which label follows quadrilateral? Reply with one word.	four
+general	chat-general-002	Study card: Europa → Jupiter, Titan → Saturn. Which label follows Europa? Reply with one word.	Jupiter
+names	chat-names-037	Sender Shreya wrote to recipient سارة. Copy only the sender's exact name.	Shreya
+math	chat-math-015	A box has 14 coasters. Add 7 then remove 6. How many remain? Answer in digits only.	15
+math	chat-math-036	I double 15 then subtract 15. What is the result? Give only the integer.	15
+code	chat-code-017	Python sets defaultValue = 48 and sample_rate = 12. Evaluate defaultValue % sample_rate. Give only the integer.	0
+math	chat-math-023	I double 42 then subtract 3. What is the result? Give only the integer.	81
+code	chat-code-040	Python sets areaKm = 25 and readOnly = 14. Evaluate areaKm % readOnly. Give only the integer.	11
+names	chat-names-039	Editor 航太 approved a sketch by 민준. Return only the artist's name, preserving spelling.	민준
+math	chat-math-007	Ebru divides 40 oranges equally between 5 tables. How many per table? Digits only.	8
+math	chat-math-030	I double 38 then subtract 12. What is the result? Give only the integer.	64
+math	chat-math-021	I double 14 then subtract 12. What is the result? Give only the integer.	16
+code	chat-code-037	Python sets endTime = 31 and isActive = 13. Evaluate endTime % isActive. Give only the integer.	5
+code	chat-code-016	Python assigns logLevel = 32. What is logLevel // 3? Reply with the integer only.	10
+math	chat-math-002	A rectangle has sides 14 cm and 29 cm. What is its area in square centimetres? Digits only.	406
+general	chat-general-026	Glossary entries are radius and resonance. Copy the alphabetically earlier entry. Give just that word.	radius
+code	chat-code-001	Python assigns itemCount = 34. What is itemCount // 5? Reply with the integer only.	6
+names	chat-names-020	Sender दीपक wrote to recipient তনয়. Copy only the sender's exact name.	दीपक
+names	chat-names-009	The first visitor was Júlio. The second was رنا. Repeat just the second name exactly.	رنا
+names	chat-names-021	The first visitor was Renée. The second was Zahra. Repeat just the second name exactly.	Zahra
+code	chat-code-010	Python sets dueDate = 18 and lineNumber = 12. Evaluate dueDate % lineNumber. Give only the integer.	6
+names	chat-names-028	The first visitor was 하늘. The second was Ανδρέας. Repeat just the second name exactly.	Ανδρέας
+general	chat-general-012	Glossary entries are nucleus and cytoplasm. Copy the alphabetically earlier entry. Give just that word.	cytoplasm
+code	chat-code-034	Python assigns exposureTime = 22. What is exposureTime // 2? Reply with the integer only.	11
+code	chat-code-020	Python sets outputDir = 33 and orderBy = 6. Evaluate outputDir % orderBy. Give only the integer.	3
+code	chat-code-015	In Python, what does 'areaKm'.lower() return? Give just the string without quotes.	areakm
+math	chat-math-018	A box has 35 posters. Add 14 then remove 6. How many remain? Answer in digits only.	43
+general	chat-general-016	The list pairs Enceladus with Saturn and Callisto with Jupiter. Which word belongs with Callisto? One word only.	Jupiter
+code	chat-code-026	Python assigns searchTerm = 35. What is searchTerm // 6? Reply with the integer only.	5
+math	chat-math-037	A box has 14 calendars. Add 14 then remove 2. How many remain? Answer in digits only.	26
+code	chat-code-006	Python assigns exposureTime = 25. What is exposureTime // 3? Reply with the integer only.	8
+general	chat-general-040	Glossary entries are moraine and barometer. Copy the alphabetically earlier entry. Give just that word.	barometer
+general	chat-general-037	Glossary entries are semicolon and glacier. Copy the alphabetically earlier entry. Give just that word.	glacier
+names	chat-names-001	The first visitor was निधि. The second was نجوى. Repeat just the second name exactly.	نجوى
+math	chat-math-019	A rectangle has sides 14 cm and 22 cm. What is its area in square centimetres? Digits only.	308
+math	chat-math-024	I double 18 then subtract 3. What is the result? Give only the integer.	33
+code	chat-code-019	Python assigns fileSize = 17. What is fileSize // 4? Reply with the integer only.	4
+names	chat-names-013	The first visitor was Mpho. The second was তনয়. Repeat just the second name exactly.	তনয়
+general	chat-general-034	Glossary entries are viscosity and chlorophyll. Copy the alphabetically earlier entry. Give just that word.	chlorophyll
+names	chat-names-030	Sender Ævar wrote to recipient Anıl. Copy only the sender's exact name.	Ævar
+code	chat-code-022	Python assigns promptText = 25. What is promptText // 2? Reply with the integer only.	12
+math	chat-math-003	রীনা divides 42 spools equally between 3 tables. How many per table? Digits only.	14
+code	chat-code-003	Python assigns temperatureC = 48. What is temperatureC // 4? Reply with the integer only.	12

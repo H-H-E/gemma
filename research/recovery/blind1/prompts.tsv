@@ -1,0 +1,33 @@
+category	id	prompt
+general	qg19	Which of these words is a palindrome, level or lever? Reply with the lowercase word alone.
+general	qg20	Before dawn, a fox passed a barn. A badger followed it five minutes later. Name only the earlier animal in lowercase.
+general	qg21	Supply the missing word in the proverb "A stitch in time saves ___". Use just the lowercase English word.
+general	qg22	A rail pass is valid from Tuesday through Thursday inclusive. Which day falls strictly between those two days? Return just its English name.
+general	qg23	On a standard piano keyboard, which is lower in pitch, A3 or A4? Output only the two-character note label.
+general	qg24	Complete the analogy "hand is to glove as foot is to ___" using either sock or scarf. Output only the lowercase choice.
+general	qg25	Which English adjective means able to let light through so objects beyond can be seen clearly, opaque or transparent? Answer with one lowercase word.
+general	qg26	Change the English noun mouse to its irregular plural for the animal. Write only the lowercase plural.
+code	qc19	What is the Python string value of 'planet'[1:4]? Write only the resulting letters with no quotation marks.
+code	qc20	The Python set {4, 4, 7, 9, 9} has how many distinct members? Return one digit only.
+code	qc21	Name the SQL keyword that removes duplicate rows in SELECT DISTINCT city FROM stops. Write only the keyword in capitals.
+code	qc22	In a JavaScript array, which method adds an element at the end, push or shift? Give the method name only.
+code	qc23	In Python, what does 'aabbaba'.count('b') return? Give only the integer.
+code	qc24	Write only the Python Boolean value returned by all([True, False, True]).
+code	qc25	Identify the file extension in reports/daily.csv. Give only the lowercase letters after the dot.
+code	qc26	What integer is returned by the Python expression max([-8, 2, 14, 5])? Give digits alone.
+math	qm19	A rope forms a square with a perimeter of 52 metres. Give the side length in metres as digits only.
+math	qm20	A team earns five points per win and two per draw. With three wins and four draws, what is its score? Give digits only.
+math	qm21	Which number is missing from 18, 24, __, 36 if the gaps are equal? Answer with digits alone.
+math	qm22	A meeting starts at 14:35 and ends at 15:10 on the same day. Give the elapsed minutes as digits only.
+math	qm23	Find the arithmetic mean of 12, 17 and 25. Return just the number.
+math	qm24	A jar holds only black and white buttons in a ratio of 2 to 5. Of 49 buttons, how many are black? Return only digits.
+math	qm25	What is the smallest positive whole number that can be added to 87 to make a multiple of ten? Give one digit.
+math	qm26	One litre of juice fills five identical glasses equally. How many millilitres go in each glass? Write only the number.
+names	qn19	The cabin log says "Navigator — Aïna". Give only the navigator's name, retaining the two dots.
+names	qn20	From the reservation entry "table 6 / Žaneta / 8 pm", extract just the person's name with its original spelling.
+names	qn21	At the end of a voice message, the caller spells her name as Hồng. Return that name alone, preserving all marks.
+names	qn22	The label on the violin case reads "Property of Þórdís". Output only the owner's name exactly as printed.
+names	qn23	A banner welcomes the visiting poet ふみか to the festival. Copy only the poet's three hiragana characters.
+names	qn24	The schedule shows the first shift assigned to لیلا. Write only that name in the original script.
+names	qn25	In the line "Recorded by Θάλεια in May", reproduce the recorder's name only, with the accent intact.
+names	qn26	The program lists the narrator as অনন্যা and leaves the director field blank. Copy just the Bengali name.

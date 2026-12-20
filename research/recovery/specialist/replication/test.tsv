@@ -1,0 +1,97 @@
+id	word	prompt	gold	category
+r001	spaghetti	In English, spaghetti has how many syllables? Reply only with a lowercase number word.	three	syllables
+r002	security	I need the syllable count of security. Write just a lowercase number word.	four	syllables
+r003	drum	In English, drum has how many syllables? Reply only with a lowercase number word.	one	syllables
+r004	blossom	I need the syllable count of blossom. Write just a lowercase number word.	two	syllables
+r005	complicated	In English, complicated has how many syllables? Reply only with a lowercase number word.	four	syllables
+r006	magician	I need the syllable count of magician. Write just a lowercase number word.	three	syllables
+r007	window	"If you clap once per syllable of ""window"", how many claps? Only a lowercase number word."	two	syllables
+r008	wrist	I need the syllable count of wrist. Write just a lowercase number word.	one	syllables
+r009	shark	In English, shark has how many syllables? Reply only with a lowercase number word.	one	syllables
+r010	philosophy	In English, philosophy has how many syllables? Reply only with a lowercase number word.	four	syllables
+r011	sunset	I need the syllable count of sunset. Write just a lowercase number word.	two	syllables
+r012	invisible	"If you clap once per syllable of ""invisible"", how many claps? Only a lowercase number word."	four	syllables
+r013	festival	I need the syllable count of festival. Write just a lowercase number word.	three	syllables
+r014	bread	Pronunciation quiz. Count the syllables in “bread” and give a lowercase number word only.	one	syllables
+r015	scissors	I need the syllable count of scissors. Write just a lowercase number word.	two	syllables
+r016	independent	Pronunciation quiz. Count the syllables in “independent” and give a lowercase number word only.	four	syllables
+r017	cheese	I need the syllable count of cheese. Write just a lowercase number word.	one	syllables
+r018	agriculture	In English, agriculture has how many syllables? Reply only with a lowercase number word.	four	syllables
+r019	biology	Pronunciation quiz. Count the syllables in “biology” and give a lowercase number word only.	four	syllables
+r020	incredible	I need the syllable count of incredible. Write just a lowercase number word.	four	syllables
+r021	flute	I need the syllable count of flute. Write just a lowercase number word.	one	syllables
+r022	mathematics	"If you clap once per syllable of ""mathematics"", how many claps? Only a lowercase number word."	four	syllables
+r023	quilt	I need the syllable count of quilt. Write just a lowercase number word.	one	syllables
+r024	smile	I need the syllable count of smile. Write just a lowercase number word.	one	syllables
+r025	visitor	"If you clap once per syllable of ""visitor"", how many claps? Only a lowercase number word."	three	syllables
+r026	brush	"If you clap once per syllable of ""brush"", how many claps? Only a lowercase number word."	one	syllables
+r027	domino	In English, domino has how many syllables? Reply only with a lowercase number word.	three	syllables
+r028	balloon	I need the syllable count of balloon. Write just a lowercase number word.	two	syllables
+r029	splash	Pronunciation quiz. Count the syllables in “splash” and give a lowercase number word only.	one	syllables
+r030	pocket	I need the syllable count of pocket. Write just a lowercase number word.	two	syllables
+r031	diversity	Pronunciation quiz. Count the syllables in “diversity” and give a lowercase number word only.	four	syllables
+r032	chalk	"If you clap once per syllable of ""chalk"", how many claps? Only a lowercase number word."	one	syllables
+r033	arrow	In English, arrow has how many syllables? Reply only with a lowercase number word.	two	syllables
+r034	certificate	Pronunciation quiz. Count the syllables in “certificate” and give a lowercase number word only.	four	syllables
+r035	stripe	In English, stripe has how many syllables? Reply only with a lowercase number word.	one	syllables
+r036	cinema	Pronunciation quiz. Count the syllables in “cinema” and give a lowercase number word only.	three	syllables
+r037	adventure	Pronunciation quiz. Count the syllables in “adventure” and give a lowercase number word only.	three	syllables
+r038	spectacular	In English, spectacular has how many syllables? Reply only with a lowercase number word.	four	syllables
+r039	hurricane	Pronunciation quiz. Count the syllables in “hurricane” and give a lowercase number word only.	three	syllables
+r040	rope	In English, rope has how many syllables? Reply only with a lowercase number word.	one	syllables
+r041	parrot	In English, parrot has how many syllables? Reply only with a lowercase number word.	two	syllables
+r042	envelope	"If you clap once per syllable of ""envelope"", how many claps? Only a lowercase number word."	three	syllables
+r043	emotional	"If you clap once per syllable of ""emotional"", how many claps? Only a lowercase number word."	four	syllables
+r044	gift	"If you clap once per syllable of ""gift"", how many claps? Only a lowercase number word."	one	syllables
+r045	hotel	In English, hotel has how many syllables? Reply only with a lowercase number word.	two	syllables
+r046	lesson	Pronunciation quiz. Count the syllables in “lesson” and give a lowercase number word only.	two	syllables
+r047	intelligence	Pronunciation quiz. Count the syllables in “intelligence” and give a lowercase number word only.	four	syllables
+r048	furniture	"If you clap once per syllable of ""furniture"", how many claps? Only a lowercase number word."	three	syllables
+r049	original	Pronunciation quiz. Count the syllables in “original” and give a lowercase number word only.	four	syllables
+r050	ladder	Pronunciation quiz. Count the syllables in “ladder” and give a lowercase number word only.	two	syllables
+r051	apron	"If you clap once per syllable of ""apron"", how many claps? Only a lowercase number word."	two	syllables
+r052	dragon	"If you clap once per syllable of ""dragon"", how many claps? Only a lowercase number word."	two	syllables
+r053	donkey	In English, donkey has how many syllables? Reply only with a lowercase number word.	two	syllables
+r054	nickel	"If you clap once per syllable of ""nickel"", how many claps? Only a lowercase number word."	two	syllables
+r055	teapot	In English, teapot has how many syllables? Reply only with a lowercase number word.	two	syllables
+r056	coast	I need the syllable count of coast. Write just a lowercase number word.	one	syllables
+r057	sheep	"If you clap once per syllable of ""sheep"", how many claps? Only a lowercase number word."	one	syllables
+r058	arithmetic	"If you clap once per syllable of ""arithmetic"", how many claps? Only a lowercase number word."	four	syllables
+r059	identical	In English, identical has how many syllables? Reply only with a lowercase number word.	four	syllables
+r060	community	I need the syllable count of community. Write just a lowercase number word.	four	syllables
+r061	architecture	I need the syllable count of architecture. Write just a lowercase number word.	four	syllables
+r062	meadow	"If you clap once per syllable of ""meadow"", how many claps? Only a lowercase number word."	two	syllables
+r063	swing	Pronunciation quiz. Count the syllables in “swing” and give a lowercase number word only.	one	syllables
+r064	uniform	In English, uniform has how many syllables? Reply only with a lowercase number word.	three	syllables
+r065	computer	In English, computer has how many syllables? Reply only with a lowercase number word.	three	syllables
+r066	beautiful	I need the syllable count of beautiful. Write just a lowercase number word.	three	syllables
+r067	garden	Pronunciation quiz. Count the syllables in “garden” and give a lowercase number word only.	two	syllables
+r068	thermometer	"If you clap once per syllable of ""thermometer"", how many claps? Only a lowercase number word."	four	syllables
+r069	delicious	"If you clap once per syllable of ""delicious"", how many claps? Only a lowercase number word."	three	syllables
+r070	monument	Pronunciation quiz. Count the syllables in “monument” and give a lowercase number word only.	three	syllables
+r071	afternoon	Pronunciation quiz. Count the syllables in “afternoon” and give a lowercase number word only.	three	syllables
+r072	mosquito	"If you clap once per syllable of ""mosquito"", how many claps? Only a lowercase number word."	three	syllables
+r073	laugh	Pronunciation quiz. Count the syllables in “laugh” and give a lowercase number word only.	one	syllables
+r074	grape	"If you clap once per syllable of ""grape"", how many claps? Only a lowercase number word."	one	syllables
+r075	detective	Pronunciation quiz. Count the syllables in “detective” and give a lowercase number word only.	three	syllables
+r076	humidity	In English, humidity has how many syllables? Reply only with a lowercase number word.	four	syllables
+r077	ambulance	In English, ambulance has how many syllables? Reply only with a lowercase number word.	three	syllables
+r078	pharmacy	I need the syllable count of pharmacy. Write just a lowercase number word.	three	syllables
+r079	fabric	"If you clap once per syllable of ""fabric"", how many claps? Only a lowercase number word."	two	syllables
+r080	souvenir	I need the syllable count of souvenir. Write just a lowercase number word.	three	syllables
+r081	rabbit	Pronunciation quiz. Count the syllables in “rabbit” and give a lowercase number word only.	two	syllables
+r082	blanket	I need the syllable count of blanket. Write just a lowercase number word.	two	syllables
+r083	economy	"If you clap once per syllable of ""economy"", how many claps? Only a lowercase number word."	four	syllables
+r084	throat	In English, throat has how many syllables? Reply only with a lowercase number word.	one	syllables
+r085	peach	Pronunciation quiz. Count the syllables in “peach” and give a lowercase number word only.	one	syllables
+r086	duck	In English, duck has how many syllables? Reply only with a lowercase number word.	one	syllables
+r087	coffee	Pronunciation quiz. Count the syllables in “coffee” and give a lowercase number word only.	two	syllables
+r088	satellite	I need the syllable count of satellite. Write just a lowercase number word.	three	syllables
+r089	automobile	I need the syllable count of automobile. Write just a lowercase number word.	four	syllables
+r090	shade	Pronunciation quiz. Count the syllables in “shade” and give a lowercase number word only.	one	syllables
+r091	stream	"If you clap once per syllable of ""stream"", how many claps? Only a lowercase number word."	one	syllables
+r092	authority	I need the syllable count of authority. Write just a lowercase number word.	four	syllables
+r093	innocent	In English, innocent has how many syllables? Reply only with a lowercase number word.	three	syllables
+r094	otter	In English, otter has how many syllables? Reply only with a lowercase number word.	two	syllables
+r095	peanut	Pronunciation quiz. Count the syllables in “peanut” and give a lowercase number word only.	two	syllables
+r096	residence	"If you clap once per syllable of ""residence"", how many claps? Only a lowercase number word."	three	syllables

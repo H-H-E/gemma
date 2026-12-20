@@ -1,0 +1,17 @@
+id	word	prompt	gold	category
+c001	number	What is the smallest odd number greater than zero and divisible by three? Reply with a lowercase number word only.	three	control
+c002	number	What is the remainder when the number seventeen is divided by four? Reply with a lowercase number word only.	one	control
+c003	letter	Take the last letter of the alphabetically first word in this list: plum, hazel, maple, cedar. Give only the lowercase letter.	r	control
+c004	number	"Take the number of letters in ""number"" and subtract five. Reply with a lowercase number word only."	one	control
+c005	count	Count backwards by three from thirteen. What number follows seven? Reply with a lowercase number word only.	four	control
+c006	number	"Sort the letters of ""number"" alphabetically. Which letter comes second? Give only the lowercase letter."	e	control
+c007	count	If we count one point for each red or blue flag, what is the score for red, green, blue, red? Reply with a lowercase number word only.	three	control
+c008	syllable	"How many times does the letter l appear in ""syllable""? Reply with a lowercase number word only."	three	control
+c009	letter	"In ""letter"", how many distinct characters occur more than once? Reply with a lowercase number word only."	two	control
+c010	syllable	"In the sentence ""Her syllable chart fell down"", which word immediately follows ""chart""? Give just the word."	fell	control
+c011	letter	A letter is mailed on Monday and arrives two days later. Name the day in lowercase.	wednesday	control
+c012	count	"Starting at the final t in ""count"", move two letters left. Where are you? Give only the lowercase letter."	u	control
+c013	syllable / letter	"Which letter appears once in ""syllable"" and twice in ""letter""? Give only the lowercase letter."	e	control
+c014	count	"Which comes immediately after ""count"" alphabetically among count, coast, crown and crane? Write only that word."	crane	control
+c015	syllable	"Count the distinct letters shared by ""syllable"" and ""label"". Reply with a lowercase number word only."	four	control
+c016	count	"How many words in ""birds count bright stars"" begin with the same letter as ""blue""? Reply with a lowercase number word only."	two	control

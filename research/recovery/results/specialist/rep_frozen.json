@@ -1,0 +1,8 @@
+{
+  "work/rep.prompts": "97e2576249040f55596398e9e52ca1e5e9fb74e98acddfa4d27c3c879a3eb4d6",
+  "recipes/guarded.json": "4278d8acf378fd5417a5389eaf55184c1a97eef4ff10320754b9967364d5f804",
+  "recipes/syllables.json": "9474252292a6ed52cdbe0399801403735fec88fd6fac36b31956594b0d1bbdca",
+  "specialist/replication/SHA256SUMS": "12a430c2072faac20d5d60d77870a623eeafcaf50b4cb9320f359173248b1e81",
+  "recipes/lean.json": "42d53ef54abab319f30cbf8fc0904927b6545125dcdbe3986a0017b8d360a0e6",
+  "special.cpp": "b6eac5090cf57121ccecbb528063b7ca62e6143f82c39fd5ce95f37ba4a1f371"
+}

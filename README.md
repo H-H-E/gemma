@@ -2,13 +2,36 @@
 
 **How much smaller can Gemma 4 E2B IT get while keeping weight precision fixed?**
 
-The newest **1.490 GB** model is **51.02% smaller** than the 3.041 GB original. On fresh English prompts it got **16/24** correct, down from **18/24**. A separate **1.311 GB** build matched the original on a fixed bank after adding seven missing rows. It stops when a new input needs a row it lacks.
+**We reached 50% smaller files at the same bit width. We still measured quality regressions.** Relative to an equally packed original, the new 1.433 GB build saves 50.003% and keeps every token ID. It scored 23/32 against 24/32 on a fresh panel. Its text loss on names rose 5.26%.
+
+[Read the new study](docs/recovery.md) · [Build and run](research/recovery/README.md) · [Results](research/recovery/results/) · [Check the evidence](research/recovery/AUDIT.md)
+
+## What did selective restoration buy?
+
+| Model | On disk | Saved vs same format | Fresh answers | Text loss |
+|---|---:|---:|---:|---:|
+| Original reference | 2.867 GB | — | 46/64 | — |
+| Previous allocation | 1.490 GB | 48.04% | 46/64, one loss and one gain | +1.38% |
+| **Spelling-aware** | **1.520 GB** | **46.97%** | **46/64, all successes kept** | **+0.75%** |
+| Lean | 1.412 GB | 50.74% | 46/64, all successes kept | +1.40% |
+
+The newer 1.433 GB model was designed after these tests. It has its [own 32-question evaluation](research/recovery/results/blind3/summary.csv). Mixing those questions into model selection would inflate the evidence.
+
+![Matched-format storage savings, lost answers and paired text loss intervals](docs/recovery.svg)
+
+## Can a small adapter recover the damage?
+
+A **3,480-byte** rank-four update trained on 64 pronunciation-checked examples improved the lean model from 13 to 19 correct answers on a 24-word pilot. On 96 new words it moved from 64 to 69, against 78 for the original. It fixed nine of 17 pruning-induced mistakes and broke 14 previously correct lean answers. The benefit varied sharply with syllable count. [Training data](research/recovery/specialist/) · [Raw paired results](research/recovery/results/specialist/summary.csv) · [Combined experiment](research/recovery/results/combined/summary.csv)
+
+## Previous English compression study
+
+The previous **1.490 GB** model is **51.02% smaller** than the 3.041 GB original. On fresh English prompts it got **16/24** correct, down from **18/24**. A separate **1.311 GB** build matched the original on a fixed bank after adding seven missing rows. It stops when a new input needs a row it lacks.
 
 [Read the study](docs/compact.md) · [Build and run](research/compact/README.md) · [Raw scores](research/compact/results/confirm/summary.csv) · [Observed replies](research/compact/results/confirm/answers.csv) · [Reproducibility](research/compact/PROTOCOL.md)
 
 ![English model file sizes and scope](docs/english-size.svg)
 
-## What worked
+### What worked in the previous round
 
 Gemma stores an extra 6,160-byte row for each input token. We kept all 262,144 token IDs and the full output layer. Frequent tokens kept their rows. Most others received a 176-byte code and a shared reconstruction matrix. All learned lookup data kept its original Q5_K precision.
 
